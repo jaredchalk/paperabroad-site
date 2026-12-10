@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How we check facts | Paper Abroad</title>
+<meta name="description" content="Our sourcing rules, what &quot;verified,&quot; &quot;archive-confirmed&quot; and &quot;unverified&quot; mean in the state directory, and how we flag facts we could not read directly.">
+<meta name="google-site-verification" content="yPsAaOrW1cIv9s4xU_zHjLFgfgICxxw-B7g1iws469U" />
+
+<link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+<a class="brand" href="../">Paper Abroad</a>
+<nav><a href="../">Home</a><a href="../directory/">State directory</a><a href="../guides/">Guides</a><a href="../calculator/">Fee calculator</a><a href="../how-we-check/" aria-current=page>How we check</a></nav>
+</div></header>
+<main class="wrap">
+<article><h1 id="how-we-check-facts">How we check facts</h1>
+<p><strong>The rule: every fee and every turnaround time on this site must link to an official source and show the date we read it.</strong> If we cannot cite an official page, the number does not go on the site. Our build script refuses to publish a guide that has a dollar amount or a day/week figure without a source tag.</p>
+<h2 id="what-the-labels-mean">What the labels mean</h2>
+<ul>
+<li><strong>"checked 2026-11-26"</strong> next to a fact is the date a person or script read the linked official page and the fact was there.</li>
+<li><strong>[source: domain]</strong> links to the page. Click it, and tell us if it changed.</li>
+<li><strong>⚠ amber flag</strong> means we could not open that page directly because the site blocks automated access. In those cases we relied on the text a search engine showed from the official page, or on another official document (for example, a government form), and the flag says which. Re-check amber facts on the official page before you act on them.</li>
+<li><strong>"Calculated"</strong> means simple arithmetic on facts above it, with shipping and other extras left out.</li>
+</ul>
+<h2 id="the-state-directory-verified-archive-confirmed-and-unverified">The state directory: "verified," "archive-confirmed" and "unverified"</h2>
+<p>For each link in the <a href="../directory/">directory</a> we run an automated check: the page must load (HTTP 200), must not be a bot-challenge, error or "not found" page, and its text must mention the topic ("apostille" for apostille offices; "vital" or "birth" for vital records offices).</p>
+<ul>
+<li><strong>verified</strong> means that live check passed on the date shown. It proves the page exists and is on topic. <strong>It does not prove the office is the right one for your document.</strong> We chose offices from official state pages, but rules differ by state.</li>
+<li><strong>archive-confirmed</strong> means the live check failed (the site blocked automated visitors, or the page appeared to be in maintenance) and we did not try to get around that blocking or complete a captcha. We then opened the latest on-topic snapshot of that official URL in the <a href="https://web.archive.org/">Wayback Machine</a>. The badge shows the snapshot date. This is stronger evidence that the URL is the right official page, but <strong>it is not a live check.</strong> Open the live page in your browser before you rely on it. Snapshots can be months old, and a page can move or go down.</li>
+<li><strong>UNVERIFIED</strong> means the live check failed and we also could not confirm the URL in an archive. Open it in your browser to be sure.</li>
+</ul>
+<h2 id="what-we-do-not-do">What we do not do</h2>
+<ul>
+<li>We do not list fees in the directory, because they change.</li>
+<li>We do not accept payment for placement in the directory or the guides.</li>
+<li>We do not give legal advice.</li>
+</ul>
+<p>Questions about how an affiliate link works? See the <a href="../affiliate-disclosure/">affiliate disclosure</a>.</p></article>
+</main>
+<footer><div class="wrap">
+<p><strong>Paper Abroad</strong> is an independent guide. We are not a government agency and we do not issue apostilles or vital records. <a href="../affiliate-disclosure/">Affiliate disclosure</a> · <a href="../how-we-check/">How we check facts</a></p>
+<p class="small">Not legal advice. Rules and fees change; confirm with the official office before you send anything. Site built 2026-12-08.</p>
+</div></footer>
+</body>
+</html>
