@@ -8,6 +8,14 @@
 <meta name="description" content="Our sourcing rules, what &quot;verified,&quot; &quot;archive-confirmed&quot; and &quot;unverified&quot; mean in the state directory, and how we flag facts we could not read directly.">
 <meta name="google-site-verification" content="yPsAaOrW1cIv9s4xU_zHjLFgfgICxxw-B7g1iws469U" />
 
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-880YQ1VSFN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-880YQ1VSFN');
+</script>
 <link rel="stylesheet" href="../static/style.css">
 </head>
 <body>
@@ -47,5 +55,19 @@
 <p><strong>Paper Abroad</strong> is an independent guide. We are not a government agency and we do not issue apostilles or vital records. <a href="../affiliate-disclosure/">Affiliate disclosure</a> · <a href="../how-we-check/">How we check facts</a> · <a href="mailto:editor@theledgerstar.com">Contact: editor@theledgerstar.com</a></p>
 <p class="small">Not legal advice. Rules and fees change; confirm with the official office before you send anything. Site built 2026-12-09.</p>
 </div></footer>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a') : null;
+  if (!a) return;
+  var rel = a.getAttribute('rel') || '';
+  if (rel.split(/\s+/).indexOf('sponsored') === -1) return;
+  if (typeof gtag !== 'function') return;
+  gtag('event', 'affiliate_click', {
+    link_url: a.href,
+    link_text: (a.textContent || '').trim(),
+    page_path: location.pathname
+  });
+}, true);
+</script>
 </body>
 </html>

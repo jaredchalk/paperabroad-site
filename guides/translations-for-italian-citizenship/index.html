@@ -8,6 +8,14 @@
 <meta name="description" content="Which US documents in an Italian citizenship by descent (jure sanguinis) file need an Italian translation, who may translate them, what a complete translation must include, when a consulate certifies a translation, and what an Italian comune asks for, from official Italian consulate and comune pages.">
 <meta name="google-site-verification" content="yPsAaOrW1cIv9s4xU_zHjLFgfgICxxw-B7g1iws469U" />
 
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-880YQ1VSFN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-880YQ1VSFN');
+</script>
 <link rel="stylesheet" href="../../static/style.css">
 </head>
 <body>
@@ -107,5 +115,19 @@
 <p class="small">Not legal advice. Rules and fees change; confirm with the official office before you send anything. Site built 2026-12-09.</p>
 </div></footer>
 <div class="cta-sticky" data-cta="sticky"><span>Need a certified translation?</span><a class="cta-btn" href="https://globalcertifiedtranslations.com/r/paper-abroad/" rel="sponsored nofollow">Get a quote</a></div>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a') : null;
+  if (!a) return;
+  var rel = a.getAttribute('rel') || '';
+  if (rel.split(/\s+/).indexOf('sponsored') === -1) return;
+  if (typeof gtag !== 'function') return;
+  gtag('event', 'affiliate_click', {
+    link_url: a.href,
+    link_text: (a.textContent || '').trim(),
+    page_path: location.pathname
+  });
+}, true);
+</script>
 </body>
 </html>
