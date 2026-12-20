@@ -79,3 +79,10 @@ a.cta-text{font-weight:700;text-decoration:underline;text-decoration-thickness:2
 .cta-sticky a.cta-btn{padding:9px 14px;white-space:nowrap}
 body:has(.cta-sticky){padding-bottom:76px}
 }
+
+/* calculator result: optional next steps */
+.calc-next{margin:1.6rem 0 1.2rem}
+.calc-next h3{margin:0 0 .4rem}
+.calc-next .cta-box{margin:.6rem 0}
+.calc-next .cta-line{margin:.6rem 0;font-size:.95rem}
+@media(max-width:640px){.calc-next a.cta-btn{display:block;width:100%;text-align:center;box-sizing:border-box}}

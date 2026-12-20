@@ -135,7 +135,8 @@
     hp.appendChild(document.createTextNode("."));
     add(sec, hp);
 
-    /* filing-service box, same markup as the guides */
+    /* optional next steps, below the official links: state vs. federal filing service plus a compact translation link.
+       Markup is built from data/affiliates.json (_cta.calc_result) at build time; nothing is hardcoded here. */
     var tpl = $(isBirth ? "calc-aff-birth" : "calc-aff-fbi");
     if (tpl && tpl.content) sec.appendChild(tpl.content.cloneNode(true));
 
