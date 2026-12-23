@@ -91,3 +91,11 @@ body:has(.cta-sticky){padding-bottom:76px}
 .related h3{margin:.4rem 0 .3rem;font-size:.95rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
 .related ul,.guide-links{margin:0 0 .6rem;padding-left:1.1rem}
 .related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 2rem}
+
+/* AI-search blitz 2026-12-23: short-answer marker and Key facts block */
+section.answer{border-left:4px solid var(--brand);background:#f6fafd;padding:4px 16px;margin:1rem 0;border-radius:0 8px 8px 0}
+section.answer>p:first-child{margin-top:.6rem}
+section.keyfacts{border:1px solid var(--line);border-radius:8px;background:#fff;padding:8px 16px 4px;margin:1rem 0}
+section.keyfacts .kf-label{margin:.3rem 0 .2rem}
+section.keyfacts ul{margin:.2rem 0 .6rem;padding-left:1.1rem}
+section.keyfacts li{margin:.25rem 0}

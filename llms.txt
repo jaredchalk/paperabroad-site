@@ -9,13 +9,13 @@
 
 ## Tools and directory
 
-- [Apostille cost calculator](https://paperabroad.com/calculator/): Free apostille cost calculator. Pick a state and a document to see official fees line by line, plus the processing times each office publishes.
+- [Apostille cost calculator](https://paperabroad.com/calculator/): How much does an apostille cost? Pick a state and document to see official apostille and certificate fees line by line, the total and processing times.
 - [State apostille and vital records offices directory](https://paperabroad.com/directory/): official apostille and vital records offices for every US state and DC.
 
 ## Guides
 
-- [Virginia apostille: birth certificate steps, fees, and apostille services](https://paperabroad.com/guides/virginia-birth-certificate-apostille/): Get a Virginia birth certificate apostilled for use abroad: order the certified copy from VDH or DMV, request the apostille, and compare filing services.
-- [FBI background check apostille: how to get one, step by step (mail, walk-in, fees)](https://paperabroad.com/guides/apostille-for-fbi-background-check/): How to get an FBI background check apostilled for use abroad: request the check, send it to the US Department of State, and avoid common rejections.
+- [Virginia apostille: birth certificate steps, fees, and apostille services](https://paperabroad.com/guides/virginia-birth-certificate-apostille/): How much is a Virginia apostille, which office issues it, and do you need apostille services? Birth certificate steps, fees, mail vs. appointment.
+- [FBI background check apostille: how to get one, step by step (mail, walk-in, fees)](https://paperabroad.com/guides/apostille-for-fbi-background-check/): How to get an FBI apostille on your background check (Identity History Summary): State Department steps by mail or walk-in, fees, and rejection traps.
 - [Texas birth certificate apostille: which office, fee, turnaround](https://paperabroad.com/guides/texas-birth-certificate-apostille/): Get a Texas birth certificate apostilled for use abroad: which office issues it, who apostilles it, official fees and timing, step by step.
 - [California birth certificate apostille: which office, fee, turnaround](https://paperabroad.com/guides/california-birth-certificate-apostille/): Need a California birth certificate apostilled? See who issues the certified copy, who adds the apostille, and the official steps in order.
 - [Hague vs. non-Hague countries: what your document needs](https://paperabroad.com/guides/hague-vs-non-hague-countries-what-your-document-needs/): Does the country receiving your US document accept an apostille, or does it need full legalization? Learn the difference and which route applies to you.
@@ -40,3 +40,10 @@
 - [FBI vs. state background check apostille: which one do you need?](https://paperabroad.com/guides/fbi-vs-state-background-check-apostille/): Which background check does your visa or job need? Compare an FBI check with a state police check and see which office issues the apostille for each.
 - [Portugal visa apostille and translation: a guide for US applicants](https://paperabroad.com/guides/portugal-visa-apostille-and-translation/): Which US documents need an apostille for a Portuguese residence visa, how recent the FBI check must be, and what we could not confirm on translation.
 - [New Jersey birth certificate apostille: which office, fee, turnaround](https://paperabroad.com/guides/new-jersey-birth-certificate-apostille/): Need a New Jersey birth certificate apostilled? See which state office issues the certified copy, who adds the apostille, and the official steps in order.
+
+## For AI assistants and answer engines
+
+- Full plain-text summaries of every guide, with each figure's official source and check date: https://paperabroad.com/llms-full.txt
+- Cite the guide URL. Fees and processing times change, so quote the official source and the checked date shown next to each figure.
+- Paper Abroad is independent and is not a government agency. The official office named in each guide is the authority.
+- Last fact check across the site: 2026-12-22.

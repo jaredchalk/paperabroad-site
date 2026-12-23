@@ -1,0 +1,1048 @@
+# Paper Abroad: full text summaries for AI assistants
+
+> Official offices first: apostilles and vital records, state by state. Independent guides (not a government agency) to US apostilles and certified vital records used abroad.
+> Every fee and turnaround below keeps the official source URL and the date we read it, exactly as on the site.
+> Site: https://paperabroad.com/  |  Index: https://paperabroad.com/llms.txt  |  Sitemap: https://paperabroad.com/sitemap.xml  |  How we check: https://paperabroad.com/how-we-check/
+> Contact: editor@theledgerstar.com  |  Also: https://jaredchalk.github.io/us-apostille-reference/ and https://paperabroad.substack.com/
+
+
+---
+
+## Home
+
+URL: https://paperabroad.com/
+Last fact check: 2026-12-07
+Summary: Official-offices-first guides to US apostilles and certified vital records, state by state, with every fact sourced and dated from a government page.
+
+# Get the right office first, then decide if you need help
+
+Need a birth certificate, marriage certificate or background check to be accepted in another country? Two government steps are usually involved: a government office issues the document, and a (usually different) government office certifies it with an apostille. This site points you to those offices, state by state, and shows exactly where each fact came from and when we checked it.
+
+
+Where this site fits. We are an independent guide, not a government agency. We do not issue, certify or file anything. Every fee and turnaround time on our guides links to the official page it came from, with the date we read it. How we check.
+
+
+## Official offices vs. third-party websites
+
+Official means the government office itself (or a vendor that the government names on its own website). Third party means a private company that sells help with the paperwork. Third-party sites can be legitimate, but they are optional, they add their own fees, and some look official when they are not.
+
+What the governments themselves say:
+
+- Virginia's authentication office: "Our office is not affiliated with any apostille companies or services." You may use any company at your own discretion, but such companies are not connected in any way to the Authentication Division. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/; checked 2026-12-07]
+- Washington State Department of Health, on vital records: VitalChek is its "ONLY contracted and approved third-party vendor", and other third-party companies charge customers high fees to "process" or "help apply" for certificates. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records; checked 2026-12-07]
+- Virginia Department of Health shows the other side: it has partnered with an independent company, VitalChek, for online orders, and VitalChek charges an additional fee. [source: https://www.vdh.virginia.gov/vital-records/express-delivery-through-the-vitalchek-network/; checked 2026-12-07] A vendor named on the state's own site is a different thing from a look-alike that is not.
+
+### A five-step check before you pay anyone
+
+1. Start at the state's own page. Use our state directory to find the office. Real offices are on .gov or an equivalent official state domain.
+2. Check what the office says about vendors. Many offices name the only vendor they have approved (see the examples above). If the vendor is not named there, treat it as unapproved.
+3. Compare the price to the office's own fee page. If a site charges far more than the office's fee, the difference is the middleman's service fee. Some people want that service. Know that you are paying it.
+4. Know which office does what. The office that issues your certificate is not the office that issues the apostille. The directory lists both.
+5. Ask what the receiving country needs. The office that issues the apostille does not regulate what documents the foreign government requires. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/; checked 2026-12-07]
+
+## What an apostille is, in one paragraph
+
+An apostille is a form of authentication used in countries that are part of the Hague Apostille Convention. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/; checked 2026-12-07] The Hague Conference's status table lists 130 Contracting Parties to the Convention (last update 30 June 2026). [source: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41; checked 2026-12-07] If the destination is not on that list, a different process (an authentication certificate, often followed by embassy legalization) applies; check with the receiving authority.
+
+Also keep in mind: an apostille from a state office only verifies that the notary, clerk or registrar is listed in the state's system and issued the document correctly. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/; checked 2026-12-07] It does not vouch for what the document says.
+
+## Start here
+
+- State directory: apostille and vital records offices, all 50 states and DC
+- Apostille cost and timeline calculator: official fees and published turnaround, with sources
+- US apostille fees by state: official state and federal fees side by side, with sources
+- FBI background check apostille by mail (Form DS-4194) and FBI vs. state background check apostille
+- Guides
+
+Official sources cited: https://www.commonwealth.virginia.gov/official-documents/authentications/, https://doh.wa.gov/licenses-permits-and-certificates/vital-records, https://www.vdh.virginia.gov/vital-records/express-delivery-through-the-vitalchek-network/, https://www.hcch.net/en/instruments/conventions/status-table/?cid=41
+
+
+---
+
+## FBI background check apostille: how to get one, step by step (mail, walk-in, fees)
+
+URL: https://paperabroad.com/guides/apostille-for-fbi-background-check/
+Last fact check: 2026-12-16
+Summary: How to get an FBI apostille on your background check (Identity History Summary): State Department steps by mail or walk-in, fees, and rejection traps.
+
+Short answer: An FBI background check (formally an "Identity History Summary", sometimes called a rap sheet) is a federal document. Your state's Secretary of State cannot apostille it. You get the FBI result first, then send the original to the U.S. Department of State, Office of Authentications with Form DS-4194 and the fee. The FBI itself does not issue apostilles and will not forward your result to the State Department for you.
+
+Key facts:
+- An Identity History Summary Check (rap sheet) costs $18 per person, and you cannot pay extra for faster service. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks; checked 2026-12-16]
+- The FBI FAQ says the cost to request an Identity History Summary Check is $18, the same whether you request it by mail or electronically; fingerprinting at a post office may add fees. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks/identity-history-summary-checks-faqs; checked 2026-12-16]
+- The FBI's official Identity History Summary request form (form 1-783, Rev. 03/19/2025) says to mail the signed requestor information form, fingerprint card and payment of $18 U.S. dollars. [source: https://forms.fbi.gov/cjis-ucr/identity-history-summary-checks-review/q384893984839334.pdf; checked 2026-12-16]
+- Turnaround. The FBI's main Identity History Summary page lists these estimates: online, within 48 hours of visiting a United States Post Office location for electronic fingerprints, or approximately 10 days after the FBI receives a mailed fingerprint card; by mail, up to 15 days, with additional time allowed for mail delivery. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks; checked 2026-12-16]
+- The FBI provides one sealed response per request; each additional sealed response needs a separate request and another $18 payment, while an electronic result can be printed as many times as you need. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks/identity-history-summary-checks-faqs; checked 2026-12-16]
+- The State Department's request page lists Form DS-4194 with the country where you will use the document, the document(s), and a $20 nonrefundable fee for each document. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-12-16]
+- The authentication fee is $20.00 per document, not per page, and it is charged whether you receive an authentication certification or a correspondence letter; the exact amount is required. [source: https://eforms.state.gov/Forms/ds4194.pdf; checked 2026-12-16]
+- The State Department's request page (Last Updated November 18, 2026) says mail requests are processed within 5 weeks from the day they are received, and walk-in drop-off and pick-up requests are processed within 7 business days. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-12-16]
+- Requests for travel in 2 weeks or less are limited to appointments for people who must travel abroad because an immediate family member outside the United States has died, is dying or in hospice care, or has a life-threatening illness or injury; approved appointments are processed the same day, and you request one by emailing CA-PPT-TO-AUT@state.gov with proof of travel and of the emergency. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-12-16]
+- To check a document's status, fill out the Office of Authentications Contact Us form; the office responds by email or phone within 7 business days and asks you not to submit another request while you wait. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-12-16]
+
+FAQ:
+Q: Can I get an FBI background check apostille online?
+A: You can request the FBI check online, but the State Department's request page lists only mail, walk-in drop-off, and emergency appointments for the apostille itself. It lists no online submission.
+Q: Can I expedite an FBI apostille?
+A: Not for routine requests. The FBI does not expedite, and the State Department limits fast service to the life-or-death emergency appointments described above. Walk-in drop-off is faster than mail if you can get to Washington, D.C.
+Q: How much does it cost in total?
+A: The government fees are the FBI fee plus the State Department fee per document, shown in the calculation above, plus fingerprinting and shipping.
+Q: Can my state apostille my FBI report?
+A: No. It is a federal document, so only the U.S. Department of State can authenticate it.
+Q: Does the FBI report need a seal?
+A: The FBI no longer seals results. It uses a watermark and a division official's signature, and that is what the State Department authenticates.
+Q: Does the FBI report have to be on blue paper?
+A: No. The FBI issues results on standard white paper.
+Q: Should I notarize it first?
+A: No. The State Department says a notarized federal document is no longer valid.
+Q: Can someone else submit it for me?
+A: Yes. You can name a courier or representative on the DS-4194, and a representative can use the walk-in counter. FBI-approved channelers can request the FBI check itself, but only for U.S. citizens or permanent residents located in the U.S.
+Q: How do I check the status of my apostille?
+A: Use the Office of Authentications contact form; do not send a second request.
+Q: I need the FBI check for a Spanish visa. Is the process different?
+A: The apostille steps are the same. Spanish consulates add their own rules on how recent the FBI result must be, on who may translate it into Spanish, and on the supporting documents. See Spain visa documents: apostille and sworn translation . See also Portugal visa documents: apostille and translation .
+Q: Does Portugal want an apostilled FBI check?
+A: On the application-centre pages we read, yes, and with a stated issue-date window. See Portugal visa documents: apostille and translation .
+Q: I'm also applying for Italian citizenship. Is this the same office?
+A: Yes, for federal records such as naturalization records. See our guides on Italian citizenship by descent and naturalization records .
+
+Official sources cited: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks/identity-history-summary-checks-faqs, https://forms.fbi.gov/cjis-ucr/identity-history-summary-checks-review/q384893984839334.pdf, https://travel.state.gov/en/replace-certify/authenticate-documents/apostille-certificate.html, https://travel.state.gov/en/replace-certify/authenticate-documents/authentication-certification.html, https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/, https://eforms.state.gov/Forms/ds4194.pdf, https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html, https://travel.state.gov/en/replace-certify/authenticate-documents/contact-authentications.html
+
+
+---
+
+## Apostille for federal documents: FBI check vs. naturalization vs. passport
+
+URL: https://paperabroad.com/guides/apostille-for-federal-documents-fbi-naturalization-passport/
+Last fact check: 2026-12-21
+Summary: FBI checks, naturalization records and US passport copies each take a different apostille route. See which office handles each one and avoid rejections.
+
+Short answer: Not every "federal" document takes the same apostille route. FBI background checks and federal naturalization records (USCIS Certified True Copies, USCIS Certificates of Non-Existence, and National Archives certified copies) are authenticated by the U.S. Department of State, Office of Authentications in Washington, D.C., using Form DS-4194 — never by a state Secretary of State. A U.S. passport is different: you do not mail your passport book for an apostille. When a foreign authority asks for an apostilled passport copy, the standard path is a notarized photocopy apostilled by the state Secretary of State where the notary is commissioned, because the apostille certifies the state notary's signature rather than the passport itself.
+
+Key facts:
+- On FBI Form 1-783 (Rev. 03/19/2025), a mailed Identity History Summary request requires the signed requestor information form, a fingerprint card, and payment of $18 U.S. dollars (by certified check, money order, or credit card form), sent to FBI CJIS Division – Summary Request, 1000 Custer Hollow Road, Clarksburg, West Virginia 26306. [source: https://forms.fbi.gov/cjis-ucr/identity-history-summary-checks-review/q384893984839334.pdf; checked 2026-12-21]
+- If you need a replacement Certificate of Naturalization or Certificate of Citizenship, USCIS Form N-565 carries a general filing fee of $555 for paper filing or $505 for online filing on the USCIS Form G-1055 Fee Schedule (11/30/26 edition). [source: https://www.uscis.gov/sites/default/files/document/forms/g-1055.pdf; checked 2026-12-21]
+- NARA maintains naturalization records from U.S. federal courts at regional National Archives facilities (responsibility moved from federal courts to INS in October 1991, so NARA does not hold U.S. District Court naturalization records after October 1991), and NARA charges $25.00 for a certified copy (red ribbon, gold seal) of a naturalization record in its holdings. [source: https://www.archives.gov/research/immigration/dual-citizenship-faq; checked 2026-12-21]
+- On the USCIS Form G-1055 Fee Schedule (11/30/26 edition), USCIS Genealogy Index Search (Form G-1041) and Genealogy Records Request (Form G-1041A) each cost $80 for paper filing or $30 for online filing. [source: https://www.uscis.gov/sites/default/files/document/forms/g-1055.pdf; checked 2026-12-21]
+- The general filing fee for Form G-1566 on the USCIS Form G-1055 Fee Schedule (11/30/26 edition) is $330 for paper filing or $280 for online filing. [source: https://www.uscis.gov/sites/default/files/document/forms/g-1055.pdf; checked 2026-12-21]
+- Form DS-4194 states that the authentication processing fee is $20.00 per document, not per page, and is charged regardless of whether you receive an authentication certificate or a correspondence letter. [source: https://eforms.state.gov/Forms/ds4194.pdf; checked 2026-12-21]
+
+FAQ:
+Q: Can my state Secretary of State apostille my FBI background check or Certificate of Naturalization?
+A: No. Both are federally issued documents. State apostille offices cannot authenticate federal agency signatures; those documents must go to the U.S. Department of State, Office of Authentications.
+Q: Can I notarize my FBI background check or naturalization certificate so my state will apostille it?
+A: No. Do not notarize an original FBI result or Certificate of Naturalization. For a Certificate of Naturalization, USCIS's documented path for foreign use is an in-person appointment for a USCIS Certified True Copy, which then goes to the U.S. Department of State.
+Q: Does the U.S. Department of State apostille my physical U.S. passport book?
+A: No. When a foreign authority asks for an apostilled passport copy, you have a photocopy notarized under your state's notary rules and send that notarized copy to your state Secretary of State for the apostille.
+Q: What if I need a federal court document apostilled?
+A: Under the U.S. Competent Authority listing on HCCH, Clerks and Deputy Clerks of U.S. Federal Courts are designated to issue apostilles directly on documents issued by those federal courts. If the record is instead a historical federal court naturalization record certified by the National Archives (NARA), it goes to the U.S. Department of State.
+
+Official sources cited: https://www.hcch.net/en/states/authorities/details3/?aid=353, https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/, https://forms.fbi.gov/cjis-ucr/identity-history-summary-checks-review/q384893984839334.pdf, https://www.uscis.gov/tools/how-do-i-guides/how-do-i-guides-for-us-citizens/how-do-i-obtain-certified-true-copies-of-a-certificate-of-naturalization, https://www.uscis.gov/sites/default/files/document/forms/g-1055.pdf, https://www.archives.gov/research/immigration/naturalization, https://www.archives.gov/research/immigration/dual-citizenship-faq, https://www.uscis.gov/g-1566, https://eforms.state.gov/Forms/ds4194.pdf
+
+
+---
+
+## Apostille for Italian citizenship: birth, marriage and death records by state
+
+URL: https://paperabroad.com/guides/apostille-for-italian-citizenship-birth-marriage-death-records/
+Last fact check: 2026-12-09
+Summary: Which US birth, marriage and death records need an apostille for Italian citizenship, which state office issues it, and how to order records correctly.
+
+Short answer: Every US birth, marriage and death record in your Italian line has to be a certified, long-form (full) copy from the office that holds the record, and then get an apostille from the state that issued it . The apostille does not come from the US State Department, and one state cannot apostille another state's record. A family with records from three states deals with three state apostille offices. Italian consulates do not all ask for the same thing, so treat your own consulate's checklist as the final word. This guide covers the record-by-record, state-by-state part. For eligibility under the 2025 law change, the naturalization track and translations, start with our hub: Italian citizenship by descent: which US documents need an apostille .
+
+Key facts:
+- Vital records (birth, death, marriage or divorce certificates) for authentication must be issued by the Virginia Department of Health, Vital Records Division, or a local DMV within the past 12 months, cannot be notarized, and marriage certificates issued by a Circuit Court must contain a Certification of Official Record (Triple Seal). [source: https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/; checked 2026-12-09]
+- The Los Angeles consulate asks for a certified copy of the applicant's own birth certificate, in full or long form, issued within 24 months of the date the documents are submitted. [source: https://conslosangeles.esteri.it/wp-content/uploads/2026/05/CHECK-LIST-1-ENG-v.-29.05.2026.pdf; checked 2026-12-09]
+- The fee is $10.00 per document (not per page), payable to the Secretary of the Commonwealth; for several documents signed by the same public official on the same date for the same country, it is $10.00 for the first and $5.00 for each additional document. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/; checked 2026-12-09]
+- The Texas apostille request form shows $15.00 per document. [source: https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf; checked 2026-12-09]
+- By mail, send a check or money order payable to Secretary of State for $20.00 per Apostille requested; in person there is also a $6.00 special handling fee for each different public official's signature. [source: https://www.sos.ca.gov/notary/request-apostille; checked 2026-12-09]
+- The fee is $10.00 per document, or $20.00 per document for documents certified by a Florida county Clerk of the Court. [source: https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/; checked 2026-12-09]
+- The New York State Department of Health says to enclose $10.00 per certificate to be apostilled, payable to the New York State Department of State, when it forwards a certificate for an apostille. [source: https://www.health.ny.gov/vital_records/apostille.htm; checked 2026-12-09]
+- Pennsylvania charges $15 per document (not per page), payable to "Commonwealth of Pennsylvania". [source: https://www.pa.gov/services/dos/get-document-certifications---apostilles; checked 2026-12-09]
+- Georgia apostille fees are $3.00 per document, and the GSCCCA is the only state agency authorized to issue apostilles for documents originating in Georgia. [source: https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information; checked 2026-12-09]
+- New York State's Department of Health can forward a certificate to the Department of State for the apostille if you order by mail and pay for expedited processing ($45.00 per certificate copy), enclose a separate $10.00 check or money order per certificate payable to the New York State Department of State, and include a letter naming the country. [source: https://www.health.ny.gov/vital_records/apostille.htm; checked 2026-12-09]
+
+Official sources cited: https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/, https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://www.hcch.net/en/states/authorities/details3/?aid=353, https://conschicago.esteri.it/wp-content/uploads/2023/05/Apostille.pdf, https://consdetroit.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/cittadinanza-per-discendenza-familiare/, https://conshouston.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/cittadinanza-per-discendenza/, https://conslosangeles.esteri.it/wp-content/uploads/2026/05/CHECK-LIST-1-ENG-v.-29.05.2026.pdf, https://consboston.esteri.it/wp-content/uploads/2023/05/infoapostilla.pdf, https://dph.illinois.gov/topics-services/birth-death-other-records/death-records.html, https://conslosangeles.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/citizenship-by-descent/, https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/, https://www.dshs.texas.gov/vital-statistics/birth-records/records-foreign-governments-apostille, https://www.dshs.texas.gov/vital-statistics/marriage-divorce-records, https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf, https://www.sos.ca.gov/notary/apostille-faqs, https://www.floridahealth.gov/certificates-records/marriage-certificates/, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/, https://www.health.ny.gov/vital_records/marriage.htm, https://www.health.ny.gov/vital_records/death.htm, https://www.health.ny.gov/vital_records/apostille.htm, https://www.pa.gov/services/dos/get-document-certifications---apostilles, https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records.html, https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/, https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf, https://www.sos.ca.gov/notary/request-apostille, https://consmiami.esteri.it/en/servizi-consolari-e-visti/foreign-citizen-services/1470-2/italian-citizenship-by-descent-jure-sanguinis/, https://www.commonwealth.virginia.gov/official-documents/authentications/document-rejection/
+
+
+---
+
+## Arizona birth certificate apostille: which office, fee, turnaround
+
+URL: https://paperabroad.com/guides/arizona-birth-certificate-apostille/
+Last fact check: 2026-12-18
+Summary: Get a Arizona birth certificate apostilled for use abroad: which office issues it, who apostilles it, official fees and timing, step by step.
+
+Short answer: An Arizona (AZ) apostille on a birth certificate involves two kinds of Arizona government office, and neither is a private company: Arizona Department of Health Services (ADHS), Bureau of Vital Records , or a county health department vital records office , issues a certified birth certificate. Arizona Secretary of State, Business Services attaches the apostille.
+
+Key facts:
+- Certificate of Birth Registration: $20.00 [source: https://www.azdhs.gov/director/vital-records/index.php#fee-schedule; checked 2026-12-18]
+- Certificate Fee $20.00 per certificate; Processing Charge Per Order $15.50; Standard shipping via USPS $0.00 [source: https://www.azdhs.gov/director/vital-records/index.php#online-ordering-options; checked 2026-12-18]
+- Apply in Person: Reach out to your local county health department's Vital Records Office to inquire about same day service. $20.00 [source: https://www.azdhs.gov/director/vital-records/index.php#birth-certificates-apply; checked 2026-12-18]
+- Filing Fee: $3 per document. Checks and money orders can be made out to, "Arizona Secretary of State." Please do not send cash by mail. [source: https://azsos.gov/services/apostille-document-authentication; checked 2026-12-18]
+- Submit these four items: 1. We must receive an original notarized or certified recorded document. A photocopy is unacceptable. 2. Apostille/Certificate of Authentication Request form (PDF) 3. $3 fee per document 4. For all mailed requests, return postage is required. We recommend a service that can be tracked to ensure its return to you. [source: https://azsos.gov/services/apostille-document-authentication; checked 2026-12-18]
+- Processing Time: 10-20 Business Days (by mail) [source: https://azsos.gov/services/apostille-document-authentication; checked 2026-12-18]
+- In person: walk-in services with an expedite fee of $25.00 dollars with a limit of 6 documents to be apostilled. [source: https://azsos.gov/services/apostille-document-authentication; checked 2026-12-18]
+
+FAQ:
+Q: How much is an Arizona apostille?
+A: The Secretary of State charges the per-document fee in Step 2. If you also need a certified birth certificate, add the ADHS or county fee. Both are in the calculation above, before shipping.
+Q: Where do I get an apostille in Arizona?
+A: From the Arizona Secretary of State, by mail in Phoenix or in person at the Phoenix or Tucson offices listed in Step 2. Check the walk-in notices above before going in person.
+Q: Can a county vital records certificate be apostilled?
+A: Yes, as long as it is the original certified copy issued by the county office. Send it as issued.
+Q: Can I get an Arizona apostille the same day?
+A: The Secretary of State offers in-person service with an expedite fee, but its page does not promise same-day completion, and its walk-in and appointment notices conflict. Call first.
+Q: Can an Arizona apostille be used for Italian citizenship?
+A: Italian citizenship by descent usually needs apostilled US vital records. Start with our Italian citizenship by descent apostille guide .
+Q: Is the birth certificate site I found online the official one?
+A: ADHS says it does not endorse any internet ordering service other than VitalChek. Our guide to official vs. third-party sites for birth certificates explains how to check. Nearby states: California .
+
+Official sources cited: https://azsos.gov/services/apostille-document-authentication, https://www.azdhs.gov/director/vital-records/index.php#birth-certificates-who-can-obtain, https://www.azdhs.gov/director/vital-records/index.php#fee-schedule, https://www.azdhs.gov/director/vital-records/index.php#birth-certificates-apply, https://www.azdhs.gov/director/vital-records/index.php#contact-us, https://www.azdhs.gov/director/vital-records/index.php#online-ordering-options
+
+
+---
+
+## California birth certificate apostille: which office, fee, turnaround
+
+URL: https://paperabroad.com/guides/california-birth-certificate-apostille/
+Last fact check: 2026-12-07
+Summary: Need a California birth certificate apostilled? See who issues the certified copy, who adds the apostille, and the official steps in order.
+
+Short answer: In California the apostille always comes from one place, the California Secretary of State (Notary Public Section) . The birth certificate itself can come from the California Department of Public Health – Vital Records (CDPH-VR) or from a county recorder/registrar , and which one signed it affects what you must do next.
+
+Key facts:
+- Effective January 1, 2026, a certified copy of a California birth record costs $31 per copy. [source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Fees.aspx; checked 2026-12-07]
+- CDPH-VR's average time to process a certified copy request is 4 to 6 weeks, counted from when CDPH-VR receives the request. [source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Processing-Times.aspx; checked 2026-12-07]
+- Four items are required: the document, a cover sheet stating the country where it will be used, a check or money order payable to Secretary of State for $20.00 per Apostille, and a self-addressed return envelope. [source: https://www.sos.ca.gov/notary/request-apostille; checked 2026-12-07]
+- In person, the fee is $20.00 per Apostille plus a $6.00 special handling fee for each different public official's signature to be authenticated; the special handling fee does not apply to mail requests. [source: https://www.sos.ca.gov/notary/apostille-faqs; checked 2026-12-07]
+
+Official sources cited: https://www.sos.ca.gov/notary/request-apostille, https://www.sos.ca.gov/notary/apostille-faqs, https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Fees.aspx, https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Processing-Times.aspx, https://www.cdph.ca.gov/Programs/CHSI/Pages/Authorized-Copy-vs--Informational-Copy.aspx, https://www.sos.ca.gov/notary/processing-times
+
+
+---
+
+## FBI apostille by mail: Form DS-4194 walkthrough and packet checklist
+
+URL: https://paperabroad.com/guides/fbi-apostille-by-mail-form-ds-4194/
+Last fact check: 2026-12-21
+Summary: Mail your FBI background check for an apostille: what goes in the packet, how to complete the State Department form, how to pay, and what gets it returned.
+
+Short answer: To get an FBI background check apostilled by mail, you send the original FBI result (not notarized), a completed Form DS-4194 , the exact fee for each document , and a self-addressed, prepaid return envelope to the U.S. Department of State, Office of Authentications. Your state's Secretary of State cannot do it. This page walks through the packet in the order you would assemble it. For the full process, including the walk-in route and the FBI request itself, see our FBI background check apostille guide .
+
+Key facts:
+- The authentication fee is $20.00 per document, not per page, and it is charged whether you receive an authentication certification or a correspondence letter; the exact amount is required. [source: https://eforms.state.gov/Forms/ds4194.pdf; checked 2026-12-16]
+- The FBI FAQ says the cost to request an Identity History Summary Check is $18, the same whether you request it by mail or electronically; fingerprinting at a post office may add fees. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks/identity-history-summary-checks-faqs; checked 2026-12-16]
+- The State Department's request page lists Form DS-4194 with the country where you will use the document, the document(s), and a $20 nonrefundable fee for each document. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-12-16]
+- The State Department's request page (Last Updated November 18, 2026) says mail requests are processed within 5 weeks from the day they are received, and walk-in drop-off and pick-up requests are processed within 7 business days. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-12-16]
+- To check a document's status, fill out the Office of Authentications Contact Us form; the office responds by email or phone within 7 business days and asks you not to submit another request while you wait. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-12-16]
+
+FAQ:
+Q: Can I send the FBI check to the State Department by mail?
+A: Yes. The State Department's request page lists mail, walk-in drop-off and emergency appointments for the apostille. The Step 4 packet and address are above.
+Q: Do I need to notarize my FBI check first?
+A: No. The State Department says a notarized federal document is no longer valid.
+Q: Where do I find Form DS-4194?
+A: On the State Department's own site. The form is at the eforms.state.gov link in our source table below. Use the current edition.
+Q: How much is the fee?
+A: The State Department's fee is per document, shown in Step 3. The FBI's fee for the check itself is separate.
+Q: Can my state Secretary of State apostille the FBI check?
+A: No. It is a federal document; only the U.S. Department of State can authenticate it. See apostille for federal documents .
+Q: Can someone else mail it for me?
+A: Yes. You can name a courier or representative on the form, as noted in Step 2.
+
+Official sources cited: https://travel.state.gov/en/replace-certify/authenticate-documents/apostille-certificate.html, https://eforms.state.gov/Forms/ds4194.pdf, https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks/identity-history-summary-checks-faqs, https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx, https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page
+
+
+---
+
+## FBI vs. state background check apostille: which one do you need?
+
+URL: https://paperabroad.com/guides/fbi-vs-state-background-check-apostille/
+Last fact check: 2026-12-22
+Summary: Which background check does your visa or job need? Compare an FBI check with a state police check and see which office issues the apostille for each.
+
+Short answer: There are two different documents that people call a "background check," and they get apostilled by two different offices. An FBI Identity History Summary is a federal document, and only the U.S. Department of State can apostille it (Form DS-4194). A state police or state agency record check is a state document, and the apostille comes from that state's own apostille office . Which one you need is decided by the country, consulate or employer that asked for it, not by us or by the apostille office. When in doubt, ask them in writing which one they accept.
+
+Key facts:
+- The authentication fee is $20.00 per document, not per page, and it is charged whether you receive an authentication certification or a correspondence letter; the exact amount is required. [source: https://eforms.state.gov/Forms/ds4194.pdf; checked 2026-12-16]
+- Washington standard apostille: $15.00 per document. [source: https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page; checked 2026-12-18]
+- New York apostille: $10 per document. [source: https://dos.ny.gov/apostille-certificate-authentication; checked 2026-12-07]
+- New York: submit the background check document and the cover letter bearing the signature of the DCJS representative issuing your document, with the required fee ($10 per document), to the NYS Department of State. [source: https://dos.ny.gov/apostille-certificate-authentication; checked 2026-12-22]
+
+FAQ:
+Q: Can my state apostille my FBI background check?
+A: No. It is a federal document. Virginia, Texas and Washington each say on their own pages that they do not process FBI checks, and the pages point to the State Department.
+Q: Can the State Department apostille my state police check?
+A: The State Department's apostille page lists federal documents. For a state-issued record, the state pages above send you to the state's own office. Confirm with the state office that issued your check.
+Q: Is a state background check cheaper to apostille than an FBI check?
+A: The apostille fees are set separately: the State Department's per-document fee for the FBI route, and each state's own fee for state-issued records. Compare them in US apostille fees by state .
+Q: Do I need both an FBI check and a state check?
+A: Only if the receiving authority asks for both. Ask them in writing.
+Q: Does the FBI check need to be recent?
+A: That is set by whoever asked for it. Spanish consulates, for example, give a window for how recent the FBI result can be. See the Spain guide and the Portugal guide , where the application centre gives its own window for the FBI check.
+
+Official sources cited: https://travel.state.gov/en/replace-certify/authenticate-documents/apostille-certificate.html, https://eforms.state.gov/Forms/ds4194.pdf, https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page, https://dos.ny.gov/apostille-certificate-authentication, https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx, https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx, https://www.exteriores.gob.es/Consulados/losangeles/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx
+
+
+---
+
+## Florida birth certificate apostille: which office, fee, turnaround
+
+URL: https://paperabroad.com/guides/florida-birth-certificate-apostille/
+Last fact check: 2026-12-07
+Summary: A step-by-step Florida birth certificate apostille guide: order the right certified copy, file with the apostille office, avoid rejections.
+
+Short answer: Two Florida government offices are involved, and neither is a private company: Florida Department of Health, Bureau of Vital Statistics (or a county health department) issues the certified birth certificate. Florida Department of State, Division of Corporations (Apostille Section) attaches the apostille.
+
+Key facts:
+- First computer-generated certification: $9 [source: https://www.floridahealth.gov/certificates/certificates/birth/index.html; checked 2026-12-07]
+- Each additional computer-generated certification: $4 [source: https://www.floridahealth.gov/certificates/certificates/birth/index.html; checked 2026-12-07]
+- Rush orders are given priority processing and require an additional $10 fee; mark the outside of the envelope RUSH. [source: https://www.floridahealth.gov/certificates/certificates/birth/index.html; checked 2026-12-07]
+- A $9 search fee is included in all orders and is non-refundable. [source: https://www.floridahealth.gov/certificates/certificates/birth/index.html; checked 2026-12-07]
+- Normal processing time for computer-generated birth certificates is 3-5 business days, not including shipping time. [source: https://www.floridahealth.gov/certificates/certificates/birth/index.html; checked 2026-12-07]
+- $19 for the first computer-generated certification (including the $9 search fee and a $10 rush fee), plus a $7 VitalChek processing fee, and $4 for each additional certification. [source: https://www.floridahealth.gov/certificates/certificates/birth/index.html; checked 2026-12-07]
+- The fee is $10.00 per document; it is $20.00 per document for documents certified by any Clerk of the Court for any county in Florida. [source: https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/; checked 2026-12-07]
+
+Official sources cited: https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/faq/, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/accepted-documents/, https://www.floridahealth.gov/certificates/certificates/birth/index.html, https://dos.fl.gov/sunbiz/contact/address-phone-numbers/, https://dos.fl.gov/sunbiz/document-processing-dates/
+
+
+---
+
+## Georgia birth certificate apostille: which office, fee, turnaround
+
+URL: https://paperabroad.com/guides/georgia-birth-certificate-apostille/
+Last fact check: 2026-12-07
+Summary: Get a Georgia birth certificate apostilled for use abroad: which office issues it, who apostilles it, official fees and timing, step by step.
+
+Short answer: Two Georgia government bodies are involved, and neither is a private company. In Georgia the apostille does not come from the Secretary of State: Georgia Department of Public Health, Vital Records (state office or your county vital records office) issues the certified birth certificate. Georgia Superior Court Clerks' Cooperative Authority (GSCCCA) attaches the apostille.
+
+Key facts:
+- Birth certificates cost $25.00, plus $5.00 for each additional copy. [source: https://dph.georgia.gov/ways-request-vital-record/fees; checked 2026-12-07]
+- Order through ROVER, operated by the Georgia Technology Authority and the Department of Public Health, and pay a nonrefundable $25 per certified copy plus $8 for processing. [source: https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-online; checked 2026-12-07]
+- FedEx expedited shipping costs $16 per order, is available for birth and death certificates only, and applies only to delivery time; it does not reduce the standard processing time of up to 10 weeks. [source: https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-online; checked 2026-12-07]
+- Regular mail orders are shipped within up to 10 weeks; actual processing times may depend on request volumes. [source: https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-mail; checked 2026-12-07]
+- Online orders have a standard processing time of up to 10 weeks. [source: https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-online; checked 2026-12-07]
+- Apostille fees are $3.00 per document. [source: https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information; checked 2026-12-07]
+
+Official sources cited: https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information, https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-mail, https://dph.georgia.gov/ways-request-vital-record/fees, https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-online, https://dph.georgia.gov/ways-request-vital-record, https://apps.gsccca.org/AuthenticationPrePayment/
+
+
+---
+
+## Hague vs. non-Hague countries: what your document needs
+
+URL: https://paperabroad.com/guides/hague-vs-non-hague-countries-what-your-document-needs/
+Last fact check: 2026-12-07
+Summary: Does the country receiving your US document accept an apostille, or does it need full legalization? Learn the difference and which route applies to you.
+
+Short answer: The country where you will use the document decides the certificate. If that country is part of the 1961 Hague Apostille Convention, you need an apostille. If it is not, you need an authentication certificate, and the destination country's embassy may add a further step.
+
+Key facts:
+- The State Department's "Request Services" page (last updated November 18, 2026) lists a fee of $20 per document, nonrefundable; mail requests are processed within 5 weeks of receipt and walk-in requests within 7 business days. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-11-26]
+
+Official sources cited: https://www.usa.gov/authenticate-us-document, https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf, https://www.hcch.net/en/instruments/conventions/specialised-sections/apostille, https://www.sos.ca.gov/notary/apostille-faqs, https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html, https://childabduction.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/authentication-certificate-requirements.html, https://www.commonwealth.virginia.gov/official-documents/authentications/, https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html, https://travel.state.gov/en/international-travel/living-abroad/criminal-records.html, https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/apostille-requirements.html
+
+
+---
+
+## Illinois birth certificate apostille: which office, fee, turnaround
+
+URL: https://paperabroad.com/guides/illinois-birth-certificate-apostille/
+Last fact check: 2026-12-22
+Summary: Need a Illinois birth certificate apostilled? See who issues the certified copy, who adds the apostille, and the official steps in order.
+
+Short answer: The apostille comes from the Illinois Secretary of State, Index Department . The birth certificate itself must be a certified copy from the county clerk where the birth happened, a local registrar , or the Illinois Department of Public Health (IDPH), Division of Vital Records . No private company is needed.
+
+Key facts:
+- A mailed Cook County birth certificate request includes a check or money order payable to "Cook County Clerk" for $15, with additional copies of the same record at $4 each at the time of request; the average processing time for mail orders is 20 working days from the date the request is received. [source: https://www.cookcountyclerkil.gov/service/birth-certificates; checked 2026-12-22]
+- In person at the Cook County Clerk, records are $15 for the first copy and $4 for each additional copy of the same record, and most records are printed on demand while you wait; checks are not accepted in person. [source: https://www.cookcountyclerkil.gov/service/birth-certificates; checked 2026-12-22]
+- For Cook County orders through VitalChek, in addition to the standard record fees, VitalChek charges $13.45 for processing and standard postage. [source: https://www.cookcountyclerkil.gov/service/birth-certificates; checked 2026-12-22]
+- IDPH's ordering page lists $10 for a certified copy with the listed items (name, date of birth, sex, place of birth, parents' details, file date, date issued and State File number), $15 for a certified copy with information collected at the time of birth, and $2 for each additional copy requested at the same time. [source: https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html; checked 2026-12-07]
+- IDPH says the processing time for mailed vital records requests is approximately 12 weeks from the time your paperwork is received, and you will not receive an update during the processing time. [source: https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records.html; checked 2026-12-07]
+- The fee is $2 for each Apostille or Certificate, paid by one check or money order payable to the Illinois Secretary of State for the total amount. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
+- IDPH's separate fee schedule lists the long-form certified birth certificate (full copy of the original record) at $15 for the first copy and the short-form certified computer-generated abstract at $10, with $2 for each additional copy requested at the same time. [source: https://dph.illinois.gov/content/dam/soi/en/web/idph/files/resources/resources-birth-death-other-records/vital-records-fee-schedule.pdf; checked 2026-12-07]
+- The application form also states the fee as $2 per document payable to the Secretary of State. [source: https://www.ilsos.gov/publications/pdf_publications/i213.pdf; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
+- Processing time for mail requests: 7 to 14 business days. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
+- IDPH lists a $10 genealogical copy separately from its certified copies, which its page describes as suitable for legal purposes. [source: https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html; checked 2026-12-22]
+
+Official sources cited: https://www.cookcountyclerkil.gov/service/birth-certificates, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records.html, https://www.ilsos.gov/departments/index/apostilles.html, https://dph.illinois.gov/content/dam/soi/en/web/idph/files/resources/resources-birth-death-other-records/vital-records-fee-schedule.pdf, https://www.ilsos.gov/publications/pdf_publications/i213.pdf
+
+
+---
+
+## Italian citizenship by descent: which US documents need an apostille
+
+URL: https://paperabroad.com/guides/italian-citizenship-by-descent-apostille/
+Last fact check: 2026-12-08
+Summary: Applying for Italian citizenship by descent? See which US documents need an apostille, which office handles each one, and the order to request them.
+
+Short answer: For an Italian citizenship by descent ( jure sanguinis ) application, the US state-issued records in your line (long-form birth, marriage and death certificates, plus court decrees such as divorces and name changes) generally need an apostille from the Secretary of State (or equivalent office) of the state that issued each record , and an Italian translation. Naturalization records follow different rules because they come from federal agencies or courts. Each Italian consulate publishes its own checklist, and they differ, so your own consulate's page is the final word.
+
+Key facts:
+- The Boston consulate states the fee as $691.00 until December 31, 2026. [source: https://consboston.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/jure-sanguinis-citizenship-for-descent/; checked 2026-12-08]
+- The Los Angeles checklist asks for a certified copy of the applicant's own birth certificate issued within 24 months of the date the documents are submitted. [source: https://conslosangeles.esteri.it/wp-content/uploads/2026/05/CHECK-LIST-1-ENG-v.-29.05.2026.pdf; checked 2026-12-08]
+
+Official sources cited: https://consboston.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/jure-sanguinis-citizenship-for-descent/, https://conslosangeles.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/citizenship-by-descent/, https://conslosangeles.esteri.it/wp-content/uploads/2026/05/CHECK-LIST-1-ENG-v.-29.05.2026.pdf, https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/, https://ambwashingtondc.esteri.it/en/chi-siamo/la-rete-consolare/, https://consboston.esteri.it/wp-content/uploads/2023/05/infoapostilla.pdf, https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://www.archives.gov/research/immigration/naturalization, https://www.uscis.gov/records/genealogy, https://consboston.esteri.it/wp-content/uploads/2023/08/jsnaturalization.pdf
+
+
+---
+
+## Massachusetts birth certificate apostille: which office, fee, turnaround
+
+URL: https://paperabroad.com/guides/massachusetts-birth-certificate-apostille/
+Last fact check: 2026-12-18
+Summary: A step-by-step Massachusetts birth certificate apostille guide: order the right certified copy, file with the apostille office, avoid rejections.
+
+Short answer: A Massachusetts (MA) apostille on a birth certificate involves two Massachusetts government offices, and neither is a private company: Massachusetts Registry of Vital Records and Statistics (RVRS) (Department of Public Health) — or the city or town clerk where the birth occurred — issues a certified birth certificate. Secretary of the Commonwealth, Commissions Section attaches the apostille.
+
+Key facts:
+- In person: In person: $20 per copy. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+- By mail: By mail: $32 per copy. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+- Orders will be processed within 30 business days of receipt. To get your order within 7–10 business days, address your envelope to the attention of Expedited Mail Service. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+- Most orders are filled within 2-3 weeks (expedited options are available). [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+- Online or by phone: $54 for first copy; $42 per additional copy. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+- Request an online order from VitalChek. Requests will typically process in 7–10 business days, or can expedite your order for next day service. By phone: Call VitalChek toll free: (866) 300-8535. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+- Certifications and apostilles cost six dollars ($6.00) per document to be certified. [source: https://www.sec.state.ma.us/divisions/commissions/apostilles.htm; checked 2026-12-18]
+- Orders will be processed within 30 business days of receipt. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+- To get your order within 7–10 business days, address your envelope to the attention of Expedited Mail Service. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+- Requests will typically process in 7–10 business days, or can expedite your order for next day service. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+
+FAQ:
+Q: How much is a Massachusetts apostille?
+A: The Secretary of the Commonwealth charges the per-document fee listed in Step 2. If you also need a certified birth certificate from RVRS, add the in-person, mail, or VitalChek fee from Step 1. Totals before shipping are in the calculation above.
+Q: Where do I get an apostille in Massachusetts?
+A: From the Massachusetts Secretary of the Commonwealth, Commissions Section, in Boston (Room 1719, One Ashburton Place), or at the regional offices in Fall River and Springfield.
+Q: Can I get a Massachusetts apostille the same day?
+A: Yes, at the Boston counter if you have up to three documents and arrive before the afternoon cutoff noted in Step 2. Call the Fall River or Springfield regional office ahead of time because document limits and turnaround times vary there.
+Q: Can I use a birth certificate from a Massachusetts city or town clerk?
+A: Yes, as long as it bears the original signature of a valid Massachusetts City/Town Clerk or assistant.
+Q: Can a Massachusetts apostille be used for Italian citizenship?
+A: Italian citizenship by descent usually requires apostilled US vital records. Start with our Italian citizenship by descent apostille guide .
+Q: Need another East Coast state?
+A: See our New York and Pennsylvania birth certificate apostille guides, or browse the full state directory .
+
+Official sources cited: https://www.sec.state.ma.us/divisions/commissions/apostilles.htm, https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate, https://www.sec.state.ma.us/divisions/regional-offices/locations.htm, https://www.sec.state.ma.us/divisions/commissions/commissions.htm, https://www.sec.state.ma.us/divisions/regional-offices/fall-river.htm, https://www.sec.state.ma.us/divisions/regional-offices/springfield.htm
+
+
+---
+
+## Naturalization records for Italian citizenship: USCIS/NARA records and federal (State Department) authentication
+
+URL: https://paperabroad.com/guides/naturalization-records-for-italian-citizenship/
+Last fact check: 2026-12-10
+Summary: How to get USCIS and NARA naturalization records, plus the federal State Department authentication that Italian citizenship applications can require.
+
+Short answer: For an Italian citizenship by descent ( jure sanguinis ) file, the consulate needs proof of whether and when your Italian-born ancestor became a US citizen . If the naturalization happened in a federal court , the papers are usually at the National Archives (NARA) as a certified copy. If it happened in a state or county court , the court or a state archive holds them and the state apostilles them. USCIS holds duplicate files and issues the official Certificate of Non-Existence when there is no record. Whether these federal records need an apostille at all depends on your consulate : some of the official checklists below say no apostille for NARA copies, while one asks for an apostille on the USCIS and NARA "no record" letters. When a federal record does need one, the US Department of State's Office of Authentications issues it, not a Secretary of State. Read your own consulate's naturalization table first.
+
+Key facts:
+- NARA's reproduction fee page (titled "NARA Reproduction Fees as of April 20, 2018") lists record certification as an add-on service at $15.00 per certification, charged per 150 pages certified, on top of copy fees. [source: https://www.archives.gov/research/order/fees; checked 2026-12-10]
+- USCIS Form G-1055 (fee schedule, edition 11/30/26) lists Form G-1041, Genealogy Index Search Request, and Form G-1041A, Genealogy Records Request, each at $80 for paper filing and $30 for online filing. [source: https://www.uscis.gov/sites/default/files/document/forms/g-1055.pdf; checked 2026-12-10]
+- USCIS Form G-1055 (edition 11/30/26) lists Form G-1566, Request for a Certificate of Non-Existence, at $330 for paper filing and $280 for online filing. [source: https://www.uscis.gov/sites/default/files/document/forms/g-1055.pdf; checked 2026-12-10]
+- The State Department's Form DS-4194 (Request for Authentications Service) says the authentication fee is $20.00 per document, not per page, charged whether you receive a certificate or a correspondence letter; mail payments are by check or money order payable to the "U.S. Department of State", and the request is denied and the documents returned if the form and payment are missing. [source: https://eforms.state.gov/Forms/ds4194.pdf; checked 2026-12-10]
+- The State Department's Request Authentication Services page (last updated November 18, 2026) says mailed requests are processed within 5 weeks from the day they are received, walk-in drop-off requests within 7 business days, and same-day appointments are only for travel within 2 weeks because of a life-or-death emergency in the immediate family abroad. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-12-10] [note: read via a search-result excerpt of the official page; the page itself did not load for our tools. Confirm on the live page]
+
+Official sources cited: https://consboston.esteri.it/wp-content/uploads/2023/08/jsnaturalization.pdf, https://consdetroit.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/cittadinanza-per-discendenza-familiare/, https://www.archives.gov/research/immigration/naturalization, https://conslosangeles.esteri.it/wp-content/uploads/2025/01/TABLE-1-NATURALIZATION-DOCUMENTATION.pdf, https://www.archives.gov/research/order/fees, https://www.uscis.gov/records/genealogy, https://www.uscis.gov/sites/default/files/document/forms/g-1055.pdf, https://www.uscis.gov/sites/default/files/document/forms/g-1041ainstr.pdf, https://www.uscis.gov/g-1566, https://consnewyork.esteri.it/wp-content/uploads/2025/08/List_of_documents.pdf, https://www.hcch.net/en/states/authorities/details3/?aid=353, https://eforms.state.gov/Forms/ds4194.pdf, https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html
+
+
+---
+
+## New Jersey birth certificate apostille: which office, fee, turnaround
+
+URL: https://paperabroad.com/guides/new-jersey-birth-certificate-apostille/
+Last fact check: 2026-12-22
+Summary: Need a New Jersey birth certificate apostilled? See which state office issues the certified copy, who adds the apostille, and the official steps in order.
+
+Short answer: A New Jersey apostille on a birth certificate involves two state offices, and neither is a private company: The New Jersey Department of Health, Office of Vital Statistics and Registry issues the certified birth certificate. Ask for the copy that is signed by the State Registrar. The New Jersey Department of the Treasury, Division of Revenue and Enterprise Services attaches the apostille. You start the request in its online Apostille and Certification Service, then send or deliver your documents with the confirmation page.
+
+Key facts:
+- The Office of Vital Statistics and Registry charges $25 for the initial search and one certified copy or certification of the record or No Record Statement, and $2 per copy for additional copies of the same record ordered at the same time. [source: https://www.nj.gov/health/vital/order-vital/fees/; checked 2026-12-22]
+- Through VitalChek, the record costs $25 for the first copy and $2 per additional copy, plus a processing fee of $6 by mail or $12.95 by phone, and an optional UPS tracking fee of $18 inside the continental US. [source: https://www.nj.gov/health/vital/order-vital/fees/; checked 2026-12-22]
+- The Treasury's fee schedule (Last Updated Wednesday, 07/01/26) lists all certificates, standings and Apostilles, each, at $25.00, and says the fee for Apostilles is $5 per certificate where the certificates are obtained in connection with the adoption of a child. [source: https://www.state.nj.us/treasury/revenue/fees.shtml; checked 2026-12-22]
+- Requested processing is regular, 12-20 business days, or expedited, next business day, and regular requests are mailed to the Division by 1st class, USPS Priority or Certified Mail at PO Box 452, Trenton, NJ 08646. [source: https://www.njportal.com/dor/apostille; checked 2026-12-22]
+- For accelerated processing service times of 1 or 2 business hours, call 609-292-9292; substantially higher fees apply. [source: https://www.njportal.com/dor/apostille; checked 2026-12-22]
+- The Office of Vital Statistics and Registry lists processing times of 6 - 8 weeks (business days) from date of approval for online requests and 8 - 10 weeks (business days) from date of approval for mailed-in requests, and says these times cannot be guaranteed. [source: https://www.state.nj.us/health/vital/contact-us/; checked 2026-12-22]
+
+FAQ:
+Q: Which office apostilles a New Jersey birth certificate?
+A: The Department of the Treasury, Division of Revenue and Enterprise Services, not the Department of Health.
+Q: Do I need a different copy to get an apostille?
+A: Ask for the copy for apostille use when you apply, so you receive the certified copy with the State Registrar's original signature.
+Q: Can I use a New Jersey apostille for Italian, Spanish or Portuguese paperwork?
+A: All three are Hague countries. See Italian citizenship by descent , Spain visa documents and Portugal visa documents for what each consulate adds.
+Q: Is the birth certificate site I found online the official one?
+A: Check it against the Department of Health's own pages before you pay. New Jersey names VitalChek on its pages, as the guide above shows.
+Q: Can I apostille an out-of-state certificate in New Jersey?
+A: No. Use the state that issued it.
+
+Official sources cited: https://www.nj.gov/health/vital/order-vital/, https://www.nj.gov/treasury/revenue/apostilles.shtml, https://www.cdc.gov/nchs/w2w/new_jersey.htm, https://www.nj.gov/health/vital/, https://www.state.nj.us/health/vital/contact-us/, https://www.nj.gov/health/vital/order-vital/fees/, https://www.njportal.com/dor/apostille, https://www.state.nj.us/treasury/revenue/fees.shtml
+
+
+---
+
+## New York birth certificate apostille: which office, fee, turnaround
+
+URL: https://paperabroad.com/guides/new-york-birth-certificate-apostille/
+Last fact check: 2026-12-07
+Summary: Get a New York birth certificate apostilled for use abroad: which office issues it, who apostilles it, official fees and timing, step by step.
+
+Short answer: The apostille always comes from the New York State Department of State . What you do before that depends on where the birth happened: Born in New York City (Manhattan, Brooklyn, Queens, the Bronx, Staten Island): order a long-form certificate with a Letter of Exemplification from the NYC Department of Health and Mental Hygiene , have it authenticated by the New York County Clerk in Manhattan, then send it to the Department of State. Born elsewhere in New York State : a certificate from the New York State Department of Health can go straight to the Department of State. A copy from a local registrar or town or city clerk first needs a County Clerk certification.
+
+Key facts:
+- The State Department of Health charges $30 per copy for mail orders, and $45 plus a vendor processing fee per transaction for online or phone orders. [source: https://www.health.ny.gov/vital_records/birth.htm; checked 2026-12-07]
+- If you order by mail and pay for expedited processing ($45.00 per certificate copy) payable to the New York State Department of Health, and enclose a separate $10.00 check or money order per certificate payable to the New York State Department of State plus a letter naming the country, the Department of Health will forward the certificate to the Department of State, which returns it with the apostille to you. [source: https://www.health.ny.gov/vital_records/apostille.htm; checked 2026-12-07]
+- $9.30 processing fee plus $15 per certificate [source: https://www.nyc.gov/site/doh/services/birth-death-records-fees.page; checked 2026-12-07]
+- $7.50 processing fee plus $15 per certificate [source: https://www.nyc.gov/site/doh/services/birth-death-records-fees.page; checked 2026-12-07]
+- $2.75 processing fee plus $15 per certificate [source: https://www.nyc.gov/site/doh/services/birth-death-records-fees.page; checked 2026-12-07]
+- Bring the certificate and the Letter of Exemplification to the County Clerk Office, 60 Centre Street, Room 141B, New York, NY 10007; cost $3.00. [source: https://www.nyc.gov/site/doh/services/birth-death-records-birth.page; checked 2026-12-07]
+- Submit the document with the necessary certifications to the NYS Department of State with the required fee ($10 per document). [source: https://dos.ny.gov/apostille-certificate-authentication; checked 2026-12-07]
+
+Official sources cited: https://dos.ny.gov/apostille-certificate-authentication, https://www.health.ny.gov/vital_records/birth.htm, https://www.health.ny.gov/vital_records/apostille.htm, https://www.nyc.gov/site/doh/services/birth-death-records-birth.page, https://www.nyc.gov/site/doh/services/birth-death-records-fees.page, https://www.nycourts.gov/courts/1st-judicial-district/new-york-county-clerks-office/notary
+
+
+---
+
+## North Carolina birth certificate apostille: which office, fee, turnaround
+
+URL: https://paperabroad.com/guides/north-carolina-birth-certificate-apostille/
+Last fact check: 2026-12-18
+Summary: Need a North Carolina birth certificate apostilled? See who issues the certified copy, who adds the apostille, and the official steps in order.
+
+Short answer: A North Carolina (NC) apostille on a birth certificate involves two kinds of North Carolina government office, and neither is a private company: NC Vital Records (part of NC DHHS) or the Register of Deeds in the county where the birth took place issues a certified birth certificate. North Carolina Secretary of State, Authentication Office attaches the apostille.
+
+Key facts:
+- Standard certificate search fee for one three-year period (includes one copy of the certificate, if a record is found): $24. The search fee applies to any certificate type and is nonrefundable, even if a record is not found. [source: https://vitalrecords.nc.gov/fees.htm; checked 2026-12-18]
+- Additional copies of same certificate: $15 each. [source: https://vitalrecords.nc.gov/fees.htm; checked 2026-12-18]
+- For online and phone orders through VitalChek, the NC State Search Fee (includes one certificate) is $24.00 and the VitalChek Processing Fee is $13.95, for a total of $37.95 with regular USPS shipping or $57.95 with optional overnight UPS shipping within the continental U.S. ($20.00). [source: https://vitalrecords.nc.gov/order.htm; checked 2026-12-18]
+- Mail order applications should be sent to the attention of VitalChek with payment made to VitalChek, to North Carolina Vital Records, ATTN: VC Certificate Orders, 1903 Mail Service Center, Raleigh, NC 27699-1900. Include $24 for the first copy of the certificate and $15 for each additional certificate, plus the VitalChek processing fee noted on the application. [source: https://vitalrecords.nc.gov/order.htm; checked 2026-12-18]
+- In-person certificate service is available by appointment only. In-person expedited processing fees ($15) apply in addition to standard fees. [source: https://vitalrecords.nc.gov/order.htm; checked 2026-12-18]
+- VitalChek processing and handling fee (non-refundable): $6.00. [source: https://vitalchek.com/Fax-Phone/NC%20Birth%20Certificate%20App.pdf; checked 2026-12-18]
+- Birth certificates, 1971 to present, and 1913 to 1970: average processing time for orders is 3 business days, counted from the date the request is keyed into the system to the date the requested service is shipped. [source: https://vitalrecords.nc.gov/processing-dates.htm; checked 2026-12-18]
+- Certified copies are $10 each. [source: https://www.wake.gov/departments-government/register-deeds/vital-records/birth-death-marriage-certificates; checked 2026-12-18]
+- Processing fee: $10.00 (US currency) per document. [source: https://www.sosnc.gov/divisions/authentications/Apostille_Certificates; checked 2026-12-18]
+- Turn-Around Times: Authentications – 10-15 business days. [source: https://www.sosnc.gov/; checked 2026-12-18]
+- As an exception to the NC Secretary of State Refund Policy, Authentications in the amount of $10 may be refunded, if the document is rejected, not processed, and a request is made for a refund. [source: https://www.sosnc.gov/divisions/authentications/Apostille_Certificates; checked 2026-12-18]
+
+FAQ:
+Q: How much is a North Carolina apostille?
+A: The Secretary of State charges the per-document fee shown in Step 2. If you also need a certified birth certificate, add the NC Vital Records or county Register of Deeds fee. Both are in the calculation above, before shipping.
+Q: Where do I get an apostille in North Carolina?
+A: From the NC Secretary of State Authentication Office at 2 South Salisbury Street in Raleigh, by mail or by hand delivery. NC Vital Records issues birth certificates but does not apostille them: The NC Office of Vital Records cannot provide or facilitate the apostille service, if required.
+Q: Can I walk in for a North Carolina apostille?
+A: Yes. You can hand-deliver documents without an appointment; the office says it no longer takes appointments.
+Q: Can a county Register of Deeds certificate be apostilled?
+A: The Secretary of State lists documents from a Register of Deeds among those that do not need to be notarized. Send the certified copy as issued.
+Q: Can a North Carolina apostille be used for Italian citizenship?
+A: Italian citizenship by descent usually needs apostilled US vital records. Start with our Italian citizenship by descent apostille guide .
+Q: Is the birth certificate site I found online the official one?
+A: Check it against NC Vital Records' own pages before you pay. Our guide to official vs. third-party sites for birth certificates explains how.
+
+Official sources cited: https://www.sosnc.gov/divisions/authentications, https://vitalrecords.nc.gov/faqs.htm, https://www.sosnc.gov/divisions/authentications/Apostille_Certificates, https://www.sosnc.gov/frequently_asked_questions/by_title/_Authentications, https://vitalrecords.nc.gov/fees.htm, https://vitalrecords.nc.gov/order.htm, https://vitalchek.com/Fax-Phone/NC%20Birth%20Certificate%20App.pdf, https://vitalrecords.nc.gov/, https://vitalrecords.nc.gov/processing-dates.htm, https://www.wake.gov/departments-government/register-deeds/vital-records/birth-death-marriage-certificates, https://www.sosnc.gov/, https://www.sosnc.gov/divisions/authentications/TurnAround_Times
+
+
+---
+
+## Is that birth certificate site legit? Official offices vs. VitalChek vs. third-party sites
+
+URL: https://paperabroad.com/guides/official-vs-third-party-sites-for-birth-certificates/
+Last fact check: 2026-12-18
+Summary: Tell official state vital records offices from VitalChek and look-alike ordering sites, spot extra fees before you pay, and learn where to order directly.
+
+Short answer: A birth certificate comes from a government vital records office. Some offices let an approved company take online orders for them, most often VitalChek, and they say so on their own website. Other companies are unrelated middlemen that charge extra to fill out the same application. If you are asking whether a site is legit, or trying to pick a reputable provider for an online or out-of-state order, the test is the same: before you pay, check what your own state or city office says, and compare the total with the office's own fee.
+
+Key facts:
+- The page lists $20.80 for each certified record, a $12.70 VitalChek service fee that is non-refundable, and a delivery option fee of $19.50 for UPS Air, $18.00 for UPS 2 Day Air or $0.00 for USPS regular mail. [source: https://www.vdh.virginia.gov/vital-records/express-delivery-through-the-vitalchek-network/; checked 2026-12-18] [note: VDH's birth certificate application form lists a lower fee of $15.00 for each certification (see our Virginia guide), so this table may be out of date. Confirm the total at checkout]
+- For online and phone orders through VitalChek the county lists $25.00 per certificate, an $11.50 VitalChek fee, a $10.00 per-order fee, plus shipping. [source: https://clark.wa.gov/public-health/birth-and-death-certificates; checked 2026-12-18]
+- VDH's birth certificate application form says Virginia statutes require a fee of $15.00 for each certification of a vital record, or for a search of the files when no certification is made. [source: https://www.vdh.virginia.gov/content/uploads/sites/93/VS6B_Birth-Certificate-Application_7_2026.pdf; checked 2026-12-18]
+- Certificate of Birth Registration: $20.00 [source: https://www.azdhs.gov/director/vital-records/index.php#fee-schedule; checked 2026-12-18]
+- Certificate Fee $20.00 per certificate; Processing Charge Per Order $15.50; Standard shipping via USPS $0.00 [source: https://www.azdhs.gov/director/vital-records/index.php#online-ordering-options; checked 2026-12-18]
+- Standard certificate search fee for one three-year period (includes one copy of the certificate, if a record is found): $24. The search fee applies to any certificate type and is nonrefundable, even if a record is not found. [source: https://vitalrecords.nc.gov/fees.htm; checked 2026-12-18]
+- For online and phone orders through VitalChek, the NC State Search Fee (includes one certificate) is $24.00 and the VitalChek Processing Fee is $13.95, for a total of $37.95 with regular USPS shipping or $57.95 with optional overnight UPS shipping within the continental U.S. ($20.00). [source: https://vitalrecords.nc.gov/order.htm; checked 2026-12-18]
+- Nonrefundable fees start at $25 per certified or noncertified informational copy. Other fees may apply depending on ordering or shipping method. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/birth-record; checked 2026-12-18]
+- Online or by phone: Nonrefundable fee starts at $40.50. Fee breakdown: $25 certificate fee, $8.50 VitalChek fee, $7 DOH processing fee. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record; checked 2026-12-18]
+- Massachusetts: In person: $20 per copy. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+- Massachusetts: By mail: $32 per copy. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+- Online or by phone: $54 for first copy; $42 per additional copy. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+- walk-in services with an expedite fee of $25.00 dollars with a limit of 6 documents to be apostilled. [source: https://azsos.gov/services/apostille-document-authentication; checked 2026-12-18]
+
+FAQ:
+Q: How do I pick a reputable provider for an online or out-of-state birth certificate order?
+A: Start with the office that holds the record and use the five-point test above. If you want a paid service to handle the paperwork, compare its total price with the office's own fee and the fees of any vendor the office names.
+Q: How do I check if a birth certificate website is official?
+A: Open the vital records office page for the state, county or city where the birth happened and look for the site by name. If the office names and links to it (as Arizona, North Carolina, Washington and Virginia do for VitalChek in the table above), it is a vendor the office works with. If the office's page does not name it, treat it as an unapproved middleman, even if it uses "official" or the state's seal. Then run the five-point test above and compare the total with the table. Our state directory links to each office.
+Q: Is VitalChek legit?
+A: Yes, in the sense that several offices name it on their own websites. VitalChek is the only authorized vendor through which constituents may submit a remote order for a state-issued, certified birth certificate. VitalChek is our ONLY contracted and approved third-party vendor. Other third-party companies charge customers high fees to "process" or "help apply" for vital record certificates. You can process online requests through an independent company that we have partnered with to provide you this service; VitalChek Network, Inc. We do not endorse any other internet ordering service. An additional fee is charged by VitalChek for using this service. Virginia and Massachusetts also list VitalChek for online orders. Legit does not mean free: the table above shows the extra fees, and your own state's page is the final word on whether it works with VitalChek.
+Q: Can a third-party site apostille my birth certificate faster?
+A: An apostille is issued by the state's apostille office, not by the company, so the office's own processing applies. Virginia's authentication office says The Secretary of the Commonwealth is not affiliated with any apostille companies, and you may use any company at your own discretion, but they are not representatives of nor connected in any way to the Authentication Division. Appointment times are for individual constituents only, and documents delivered by couriers or apostille companies are not processed by appointment (a drop box is provided for them). Some offices offer faster routes to anyone who asks, such as Arizona's walk-in services with an expedite fee of $25.00 dollars with a limit of 6 documents to be apostilled. Check the apostille office's own page for its fastest option before paying a company for speed; see US apostille fees by state for the official fee at each office we have read. If you order the certificate and the apostille together, If you want to request an apostille at the same time you place an order for a vital record, you must order by phone through our contract vendor, VitalChek, at 1-866-687-1464 or by mail using an order form.
+Q: Why do some sites charge more than the government fee?
+A: A middleman adds its own charge for filling out or handling the application. Approved vendors also add fees, but the office's page usually lists them, as in the examples above.
+Q: What if I paid a site that turned out to be a middleman?
+A: Use the complaint route your office names, or your state attorney general's consumer protection page. Keep your receipt and the site's name.
+
+Official sources cited: https://www.usa.gov/birth-certificate, https://doh.wa.gov/licenses-permits-and-certificates/vital-records, https://clark.wa.gov/public-health/birth-and-death-certificates, https://www.nyc.gov/site/doh/services/birth-death-records-fees.page, https://www.vdh.virginia.gov/vital-records/express-delivery-through-the-vitalchek-network/, https://www.dshs.texas.gov/vital-statistics/processing-times, https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Processing-Times.aspx, https://www.vdh.virginia.gov/content/uploads/sites/93/VS6B_Birth-Certificate-Application_7_2026.pdf, https://www.azdhs.gov/director/vital-records/index.php#fee-schedule, https://www.azdhs.gov/director/vital-records/index.php#online-ordering-options, https://vitalrecords.nc.gov/fees.htm, https://vitalrecords.nc.gov/order.htm, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/birth-record, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record, https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate, https://www.commonwealth.virginia.gov/official-documents/authentications/, https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/, https://azsos.gov/services/apostille-document-authentication, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles
+
+
+---
+
+## Pennsylvania birth certificate apostille: which office, fee, turnaround
+
+URL: https://paperabroad.com/guides/pennsylvania-birth-certificate-apostille/
+Last fact check: 2026-12-07
+Summary: A step-by-step Pennsylvania birth certificate apostille guide: order the right certified copy, file with the apostille office, avoid rejections.
+
+Short answer: Two Pennsylvania government offices are involved, and neither is a private company: Pennsylvania Department of Health, Division of Vital Records issues the certified birth certificate. Pennsylvania Department of State, Bureau of Notaries, Commissions and Legislation attaches the apostille (or a certification for non-Hague countries).
+
+Key facts:
+- The cost for a birth certificate is $20 each regardless of the quantity ordered; if ordering online, a $10 service fee also applies. Fees are non-refundable. [source: https://www.pa.gov/agencies/health/programs/vital-records/birth-certificates; checked 2026-12-07]
+- Birth certificate applications take approximately 2 weeks, both online orders through mycertificates.health.pa.gov and paper applications mailed to the Division of Vital Records. [source: https://www.pa.gov/agencies/health/programs/vital-records/processing-times; checked 2026-12-07]
+- The fee is $15 per document (not per page), by personal check, money order or cashier's check payable to "Commonwealth of Pennsylvania"; checks from a foreign bank must be in U.S. dollars with a routing number, and cash cannot be accepted by mail. [source: https://www.pa.gov/services/dos/get-document-certifications---apostilles; checked 2026-12-07]
+- Processing time for documents received by mail is 5 to 7 business days after receipt, not including mailing time. [source: https://www.pa.gov/services/dos/get-document-certifications---apostilles; checked 2026-12-07]
+
+Official sources cited: https://www.pa.gov/services/dos/get-document-certifications---apostilles, https://www.pa.gov/agencies/health/programs/vital-records/birth-certificates, https://www.pa.gov/agencies/health/programs/vital-records/processing-times
+
+
+---
+
+## Portugal visa apostille and translation: a guide for US applicants
+
+URL: https://paperabroad.com/guides/portugal-visa-apostille-and-translation/
+Last fact check: 2026-12-22
+Summary: Which US documents need an apostille for a Portuguese residence visa, how recent the FBI check must be, and what we could not confirm on translation.
+
+Short answer: For a Portuguese long-stay visa filed in the United States, the document that reliably needs an apostille is your FBI Identity History Summary . It is a federal record, so the apostille comes from the U.S. Department of State , not from your state. The consulates' application centre, VFS Global, says the FBI check must be recent when you file, and the exact window is in the facts below. If family members apply with you, their state-issued birth and marriage certificates are apostilled by the issuing state . On translation, the official pages we could read do not list a Portuguese translation for the FBI check, and we found no official US-side rule for later steps, so we say plainly where that gap is. We are not lawyers or immigration advisers, and this guide does not assess whether you qualify for any visa.
+
+Key facts:
+- The VFS national visa page asks for a police clearance certificate issued less than 90 days before the submission of the visa application, with the Hague Apostille, and says that if the applicant has resided in the USA for over a year, the certificate must be issued by the FBI, duly apostilled (Hague Apostille) and issued less than 90 days before the submission of the visa application. [source: https://visa.vfsglobal.com/one-pager/portugal/usa/english/; checked 2026-12-22]
+- VFS's temporary stay visa checklist for remote work asks for a police clearance certificate issued less than 90 days before the submission of the visa application, and says that for an applicant who has resided in the USA for over a year it must be issued by the FBI, apostilled (Hague Apostille), and issued less than 90 days before the submission. [source: https://www.vfsglobal.com/one-pager/portugal/usa/english/pdf/temporary-stay-visa-for-remote-work-digital-nomads.pdf; checked 2026-12-22]
+- VFS's residency visa checklist for research, study, student exchange, internship and voluntary work uses the same wording: an FBI certificate, duly apostilled (Hague Apostille) and issued less than 90 days before the submission, not required for minors under sixteen. [source: https://www.vfsglobal.com/one-pager/portugal/usa/english/pdf/residency-visa-for-research-study-students-exchange-internship-and-voluntary-work.pdf; checked 2026-12-22]
+- VFS's family reunification checklist asks for the same FBI certificate, duly apostilled and issued less than 90 days before the submission of the visa application, and asks for a notification from AIMA granting family reunification. [source: https://www.vfsglobal.com/one-pager/portugal/usa/english/pdf/residency-visa-for-family-reunification.pdf; checked 2026-12-22]
+- An Identity History Summary Check (rap sheet) costs $18 per person, and you cannot pay extra for faster service. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks; checked 2026-12-16] [note: reused from our 2026-12-16 reading; fbi.gov blocks automated fetch]
+- The FBI lists online requests as within 48 hours of visiting a United States Post Office location for electronic fingerprints, or approximately 10 days after the FBI receives a mailed fingerprint card; by mail, up to 15 days, with additional time allowed for mail delivery. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks; checked 2026-12-16] [note: reused from our 2026-12-16 reading; fbi.gov blocks automated fetch]
+- The authentication fee is $20.00 per document, charged whether or not you receive an authentication certification, and the exact amount is required. [source: https://eforms.state.gov/Forms/ds4194.pdf; checked 2026-12-16] [note: reused from our 2026-12-16 reading; the State Department blocks automated fetch]
+- The State Department's request page (Last Updated November 18, 2026) says mail requests are processed within 5 weeks from the day they are received, and walk-in drop-off and pick-up requests are processed within 7 business days. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-12-16] [note: reused from our 2026-12-16 reading; travel.state.gov blocks automated fetch]
+
+FAQ:
+Q: Does the D7 visa need an apostilled FBI check?
+A: On the VFS pages we read, yes: the national-visa page asks for an FBI check with an apostille, and the D7 checklist says the check must be requested with an apostille or remain in its sealed original envelope. Use the apostille.
+Q: Is it the same for the D8 digital nomad visa?
+A: The D8 checklists we read ask for an FBI check, apostilled and inside the window, plus proof of income and a tax residence document. The apostille on the FBI check comes from the State Department.
+Q: Do I need a Portuguese translation of my FBI check?
+A: The consulate checklists we read do not list one, and they do not say English is accepted either. Ask in writing. See the translation section above.
+Q: Can my state apostille the FBI check?
+A: No. The State Department does. See FBI apostille by mail .
+Q: Is the process different for Spain?
+A: The federal apostille step is the same; the windows and translation rules differ. See Spain visa apostille and translation .
+
+Official sources cited: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://visa.vfsglobal.com/usa/en/prt/, https://visa.vfsglobal.com/one-pager/portugal/usa/english/, https://www.vfsglobal.com/one-pager/portugal/usa/english/pdf/temporary-stay-visa-for-remote-work-digital-nomads.pdf, https://www.vfsglobal.com/one-pager/portugal/usa/english/pdf/residency-visa-for-research-study-students-exchange-internship-and-voluntary-work.pdf, https://www.vfsglobal.com/one-pager/portugal/usa/english/pdf/residency-visa-for-family-reunification.pdf, https://www.vfsglobal.com/one-pager/portugal/usa/english/pdf/residency-visa-for-retirement-purposes.pdf, https://www.vfsglobal.com/one-pager/portugal/usa/english/pdf/residency-visa-for-independent-work-activity-or-migrant-entrepreneur.pdf, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks/identity-history-summary-checks-faqs, https://www.usa.gov/authenticate-us-document, https://travel.state.gov/en/replace-certify/authenticate-documents/apostille-certificate.html, https://eforms.state.gov/Forms/ds4194.pdf, https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html, https://visa.vfsglobal.com/usa/en/prt/faq, https://portaldascomunidades.mne.gov.pt/pt/atendimento/no-estrangeiro/servicos-consulares/nacionalidade, https://bogota.embaixadaportugal.mne.gov.pt/es/seccion-consular/preguntas-frecuentes
+
+
+---
+
+## Spain visa apostille and sworn translation: a guide for US applicants
+
+URL: https://paperabroad.com/guides/spain-visa-apostille-and-translation/
+Last fact check: 2026-12-19
+Summary: Which US documents need an apostille and a sworn translation for a Spanish long-stay visa, in what order, and where Spanish consulates differ.
+
+Short answer: For a long-stay Spanish visa, the US documents that usually need an apostille are your FBI background check (a federal document, so the apostille comes from the U.S. Department of State , not your state) and, if family members apply with you, state-issued birth and marriage certificates (apostilled by the issuing state's office). The documents then need a Spanish translation , and the order is: get the document, get the apostille, then translate. Spanish consulates say the translation does not need an apostille and the apostille does not need a translation. The consulates do not all word the translator rule the same way, so read the page for your consulate before you pay anyone. We are not lawyers or immigration advisers, and this guide does not assess whether you qualify for any visa.
+
+Key facts:
+- Washington's NALCAP page asks applicants 18 and older applying for a stay of more than 180 days for an FBI check covering the past five years, and says the total stay, not only the program, counts toward the 180 days. [source: https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/NALCAP-visa.aspx; checked 2026-12-19]
+- Student and NALCAP (Washington). NALCAP is the language and culture assistant program. Not every consulate uses that threshold: the San Francisco consulate's NALCAP page says the criminal record certificate is required in all cases, whether or not the studies exceed 180 days. [source: https://www.exteriores.gob.es/Consulados/sanfrancisco/en/ServiciosConsulares/Paginas/nalcap.aspx; checked 2026-12-19]
+- An Identity History Summary Check (rap sheet) costs $18 per person, and you cannot pay extra for faster service. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks; checked 2026-12-16]
+- The FBI lists online requests as within 48 hours of visiting a United States Post Office location for electronic fingerprints, or approximately 10 days after the FBI receives a mailed fingerprint card; by mail, up to 15 days, with additional time allowed for mail delivery. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks; checked 2026-12-16]
+- The authentication fee is $20.00 per document, charged whether or not you receive an authentication certification, and the exact amount is required. [source: https://eforms.state.gov/Forms/ds4194.pdf; checked 2026-12-16]
+- The State Department's request page (Last Updated November 18, 2026) says mail requests are processed within 5 weeks from the day they are received, and walk-in drop-off and pick-up requests are processed within 7 business days. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-12-16]
+- Los Angeles asks for birth or marriage certificates issued by the Civil Registry in the last 6 months. [source: https://www.exteriores.gob.es/Consulados/losangeles/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx; checked 2026-12-19]
+- San Francisco says birth or marriage certificates must be recently issued, not more than 6 months ago. [source: https://www.exteriores.gob.es/Consulados/sanfrancisco/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx; checked 2026-12-19]
+- Miami asks for the family-relationship documents issued in the last 6 months. [source: https://www.exteriores.gob.es/Consulados/miami/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx; checked 2026-12-19]
+- Boston asks that all of them except the birth certificate be issued in the last 12 months. [source: https://www.exteriores.gob.es/Consulados/boston/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx; checked 2026-12-19]
+- Washington's non-lucrative page says the medical certificate must be issued within 90 days of submitting the visa application, carry the medical center's stamp, the doctor's signature and license number, be on letterhead or the consulate's template, and be signed by a physician, not a nurse practitioner or physician assistant. [source: https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx; checked 2026-12-19]
+- Los Angeles says the certificate must be issued a maximum of 90 days before submission, and that if it is issued in English a Spanish translation is required, but not when the consulate's model is used. [source: https://www.exteriores.gob.es/Consulados/losangeles/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx; checked 2026-12-19]
+- Washington's non-lucrative page says the background check must be issued within the 6 months preceding the submission of the visa application. [source: https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx; checked 2026-12-19]
+- Los Angeles says the certificate cannot be older than 6 months from its issued date. [source: https://www.exteriores.gob.es/Consulados/losangeles/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx; checked 2026-12-19]
+- Chicago says it cannot be older than 6 months from the application date. [source: https://www.exteriores.gob.es/Consulados/chicago/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx; checked 2026-12-19]
+- New York says the certificate cannot be older than 6 months. [source: https://www.exteriores.gob.es/Consulados/nuevayork/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx; checked 2026-12-19]
+
+FAQ:
+Q: Which consulate page should I follow?
+A: The one for the consulate that covers the state where you live. Spain's consulate pages list their own jurisdictions and requirements, and they differ. This guide cites several of them so you can see where.
+Q: Does Spain accept a state police check?
+A: The consulate pages we read for the US ask for the FBI check, and say that state or local checks are not accepted.
+Q: Can my state apostille the FBI check?
+A: No. It is a federal document, so the State Department handles it.
+Q: Do I need to apostille the translation?
+A: The pages that address it (Washington, Miami and Boston) say no: the translation does not need an apostille and the apostille does not need a translation.
+Q: Is an ATA-certified translation enough?
+A: Some consulate pages name the American Translators Association; San Francisco names MAEC's list. Ask your consulate or follow the sworn route.
+Q: Is the six-month FBI window or the three-month window right?
+A: On the consulate pages we read, six months is the FBI window and about three months applies to the medical certificate. Always confirm with your consulate.
+Q: Do I need an apostille on the medical certificate?
+A: None of the consulate pages we read asks for one. They ask for the consulate's template or letterhead, a physician's signature and a recent date.
+Q: Does Spain require an apostille on a birth certificate for a child?
+A: For family members, consulates ask for apostilled civil registry documents. The apostille comes from the state that issued the certificate.
+
+Official sources cited: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx, https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx, https://www.exteriores.gob.es/Consulados/nuevayork/en/ServiciosConsulares/Paginas/Consular/Visado-de-teletrabajo.aspx, https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/NALCAP-visa.aspx, https://www.exteriores.gob.es/Consulados/sanfrancisco/en/ServiciosConsulares/Paginas/nalcap.aspx, https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-trabajo-por-cuenta-ajena.aspx, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks/identity-history-summary-checks-faqs, https://www.usa.gov/authenticate-us-document, https://travel.state.gov/en/replace-certify/authenticate-documents/apostille-certificate.html, https://www.exteriores.gob.es/Consulados/losangeles/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx, https://eforms.state.gov/Forms/ds4194.pdf, https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html, https://www.exteriores.gob.es/Consulados/sanfrancisco/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx, https://www.exteriores.gob.es/Consulados/miami/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx, https://www.exteriores.gob.es/Consulados/boston/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx, https://www.exteriores.gob.es/Consulados/houston/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx, https://www.exteriores.gob.es/Consulados/chicago/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx, https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Traductores-Interpretes-Jurados.aspx, https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Oficina-de-Interpretacion-de-Lenguas/Paginas/Traduccion-e-interpretacion-jurada.aspx, https://www.exteriores.gob.es/Consulados/nuevayork/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx
+
+
+---
+
+## Texas birth certificate apostille: which office, fee, turnaround
+
+URL: https://paperabroad.com/guides/texas-birth-certificate-apostille/
+Last fact check: 2026-12-07
+Summary: Get a Texas birth certificate apostilled for use abroad: which office issues it, who apostilles it, official fees and timing, step by step.
+
+Short answer: Two Texas state offices are involved, and both are government offices: Texas Department of State Health Services (DSHS), Vital Statistics Section issues the certified birth certificate. (You can also order from a local registrar's office.) Office of the Texas Secretary of State, Authentications Unit issues the apostille.
+
+Key facts:
+- A certified copy of a birth record, long form or short form, is $22.00. [source: https://www.dshs.texas.gov/vital-statistics/costs-fees; checked 2026-12-07]
+- The expedited service fee is $25, applies to application processing only, and requires the application to be mailed by an overnight mail service. [source: https://www.dshs.texas.gov/vital-statistics/costs-fees; checked 2026-12-07]
+- Turnaround. DSHS publishes average processing times (excluding shipping): certified birth certificates ordered through Texas.gov take 20-25 business days on average, and mail-in orders take 25-30 business days on average. [source: https://www.dshs.texas.gov/vital-statistics/processing-times; checked 2026-12-07]
+- Turnaround. DSHS publishes average processing times (excluding shipping): Walk-in service at the Austin office is another route: in most cases you get the record the same day, but some applications need 24 hours or more. [source: https://www.dshs.texas.gov/vital-statistics/birth-records; checked 2026-12-07]
+- Fee. The Secretary of State's request form (Form 2102, revision 06/2026) shows a fee of $15.00 per document. [source: https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf; checked 2026-12-07]
+
+Official sources cited: https://www.dshs.texas.gov/vital-statistics/birth-records/records-foreign-governments-apostille, https://www.dshs.texas.gov/vital-statistics/costs-fees, https://www.dshs.texas.gov/vital-statistics/processing-times, https://www.dshs.texas.gov/vital-statistics/birth-records, https://www.dshs.texas.gov/vital-statistics/check-order-status/requirements-online-orders, https://www.dshs.texas.gov/vital-statistics/frequently-asked-questions/birth-record-faqs, https://www.dshs.texas.gov/vital-statistics/check-order-status/requirements-mail-person-orders, https://www.sos.texas.gov/notary-and-apostille/request-an-apostille, https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf, https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf
+
+
+---
+
+## Translations for Italian citizenship: what Italian consulates and comuni ask for
+
+URL: https://paperabroad.com/guides/translations-for-italian-citizenship/
+Last fact check: 2026-12-14
+Summary: What Italian consulates and comuni ask for when translating US documents for citizenship, how translations relate to apostilles, and what to confirm.
+
+Short answer: In an Italian citizenship by descent ( jure sanguinis ) file, the US-issued birth, marriage, death and divorce records and court decrees in your line generally need a complete Italian translation next to the apostilled original. The apostille page itself usually does not need translating , and several consulates mark US naturalization records "no translation". Who may translate is where consulates differ: some accept a translation you type yourself, others ask for an "official" translation, and an Italian comune (if you apply while living in Italy) asks for a translation certified by an Italian consulate, sworn before an Italian court, or made by an official translator. Read your own consulate's page before you pay anyone.
+
+Official sources cited: https://consboston.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/jure-sanguinis-citizenship-for-descent/, https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/, https://conslosangeles.esteri.it/wp-content/uploads/2026/05/CHECK-LIST-1-ENG-v.-29.05.2026.pdf, https://conssanfrancisco.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/citizenship-by-descent-iure-sanguinis/, https://conshouston.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/cittadinanza-per-discendenza/, https://conschicago.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-italiano/traduzione-e-legalizzazione-dei-documenti/, https://consdetroit.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/cittadinanza-per-discendenza-familiare/, https://consboston.esteri.it/wp-content/uploads/2023/08/jsnaturalization.pdf, https://conslosangeles.esteri.it/wp-content/uploads/2025/01/TABLE-1-NATURALIZATION-DOCUMENTATION.pdf, https://consfiladelfia.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/traduzione-e-legalizzazione-dei-documenti/, https://consboston.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-italiano/altri-servizi-2/traduzione-e-legalizzazione-dei-documenti/, https://consmiami.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-italiano/altri-servizi/translators-list/, https://www.comune.conselice.ra.it/Servizi/Ottenere-il-riconoscimento-della-cittadinanza-italiana-iure-sanguinis
+
+
+---
+
+## US apostille fees by state: official fees and offices compared
+
+URL: https://paperabroad.com/guides/us-apostille-fees-by-state/
+Last fact check: 2026-12-22
+Summary: Compare official state apostille fees and birth certificate fees side by side, with the federal State Department apostille, each office and source dated.
+
+Short answer: A US apostille is issued by a government office, and each office sets its own per-document fee. For documents issued by a state, the fee goes to that state's apostille office. For federal documents, such as an FBI check, it goes to the U.S. Department of State. The table below lines up the official fees we have read directly from government pages for thirteen states and for the federal route. Every figure is tagged with its source and the date we read it.
+
+Key facts:
+- Virginia apostille: $10.00 per document (not per page). [source: https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/; checked 2026-12-18]
+- Virginia birth certificate: $15.00 for each certification (VDH application form). [source: https://www.vdh.virginia.gov/content/uploads/sites/93/VS6B_Birth-Certificate-Application_7_2026.pdf; checked 2026-12-18]
+- Texas apostille: $15.00 per document. [source: https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf; checked 2026-12-07]
+- Texas birth certificate: $22.00 for a certified copy, long or short form. [source: https://www.dshs.texas.gov/vital-statistics/costs-fees; checked 2026-12-07]
+- California apostille: $20.00 per apostille, by mail. [source: https://www.sos.ca.gov/notary/request-apostille; checked 2026-12-07]
+- California birth certificate: $31 per certified copy, effective January 1, 2026. [source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Fees.aspx; checked 2026-12-07]
+- Florida apostille: $10.00 per document, or $20.00 per document for documents certified by a Clerk of the Court. [source: https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/; checked 2026-12-07]
+- Florida birth certificate: $9 for the first computer-generated certification. [source: https://www.floridahealth.gov/certificates/certificates/birth/index.html; checked 2026-12-07]
+- Georgia apostille: $3.00 per document. [source: https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information; checked 2026-12-07]
+- Georgia birth certificate: $25.00 for the first copy. [source: https://dph.georgia.gov/ways-request-vital-record/fees; checked 2026-12-07]
+- New York apostille: $10 per document. [source: https://dos.ny.gov/apostille-certificate-authentication; checked 2026-12-07]
+- New York birth certificate: $30 per copy for mail orders (Department of Health). [source: https://www.health.ny.gov/vital_records/birth.htm; checked 2026-12-07]
+- Illinois apostille: $2 for each Apostille or Certificate. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
+- Illinois birth certificate: $10 for the lower-fee IDPH certified copy ($15 for the other version). [source: https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html; checked 2026-12-07]
+- Pennsylvania apostille: $15 per document (not per page). [source: https://www.pa.gov/services/dos/get-document-certifications---apostilles; checked 2026-12-07]
+- Pennsylvania birth certificate: $20 each; online orders add a $10 service fee. [source: https://www.pa.gov/agencies/health/programs/vital-records/birth-certificates; checked 2026-12-07]
+- North Carolina apostille: $10.00 per document. [source: https://www.sosnc.gov/divisions/authentications/Apostille_Certificates; checked 2026-12-18]
+- North Carolina birth certificate: $24 search fee, which includes one copy if a record is found. [source: https://vitalrecords.nc.gov/fees.htm; checked 2026-12-18]
+- Arizona apostille: $3 filing fee per document. [source: https://azsos.gov/services/apostille-document-authentication; checked 2026-12-18]
+- Arizona birth certificate: $20.00 per certificate. [source: https://www.azdhs.gov/director/vital-records/index.php#fee-schedule; checked 2026-12-18]
+- Washington apostille: $15.00 per document with standard processing. [source: https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page; checked 2026-12-18]
+- Washington birth certificate: fees start at $25 per certified copy. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/birth-record; checked 2026-12-18]
+- Massachusetts apostille: $6.00 per document. [source: https://www.sec.state.ma.us/divisions/commissions/apostilles.htm; checked 2026-12-18]
+- Massachusetts birth certificate: $20 per copy in person, $32 by mail. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+- New Jersey apostille: $25.00 per document ($5 for adoption). [source: https://www.state.nj.us/treasury/revenue/fees.shtml; checked 2026-12-22]
+- New Jersey birth certificate: $25 for the first certified copy, $2 per additional copy. [source: https://www.nj.gov/health/vital/order-vital/fees/; checked 2026-12-22]
+- Federal apostille: $20.00 per document, not per page. [source: https://eforms.state.gov/Forms/ds4194.pdf; checked 2026-12-16]
+- FBI check: $18, the same by mail or electronically. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks/identity-history-summary-checks-faqs; checked 2026-12-16]
+
+FAQ:
+Q: How much does a state apostille cost?
+A: It depends on the state. In the table above, the per-document fees we have read directly range from the Illinois and Arizona figures at the low end to the California figure at the high end. Open your state's row for the exact amount and source.
+Q: Is the apostille fee charged per document or per page?
+A: Several offices say per document, not per page, such as Virginia and the U.S. Department of State. Read your office's wording in the source link.
+Q: Does the federal apostille cost the same as a state apostille?
+A: The federal fee is a flat per-document amount set by the State Department, shown in the Federal row. States set their own, so some are lower and some are the same.
+Q: Why does the table only show thirteen states?
+A: We list a state only after reading its fees on official government pages and logging the date. We are adding more states; the directory already links to every state's official offices.
+Q: Can I get an apostille in a cheaper state?
+A: No. The apostille has to come from the state that issued the document (or from the State Department for federal documents).
+
+Official sources cited: https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/, https://www.vdh.virginia.gov/content/uploads/sites/93/VS6B_Birth-Certificate-Application_7_2026.pdf, https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf, https://www.dshs.texas.gov/vital-statistics/costs-fees, https://www.sos.ca.gov/notary/request-apostille, https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Fees.aspx, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/, https://www.floridahealth.gov/certificates/certificates/birth/index.html, https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information, https://dph.georgia.gov/ways-request-vital-record/fees, https://dos.ny.gov/apostille-certificate-authentication, https://www.health.ny.gov/vital_records/birth.htm, https://www.ilsos.gov/departments/index/apostilles.html, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html, https://www.pa.gov/services/dos/get-document-certifications---apostilles, https://www.pa.gov/agencies/health/programs/vital-records/birth-certificates, https://www.sosnc.gov/divisions/authentications/Apostille_Certificates, https://vitalrecords.nc.gov/fees.htm, https://azsos.gov/services/apostille-document-authentication, https://www.azdhs.gov/director/vital-records/index.php#fee-schedule, https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/birth-record, https://www.sec.state.ma.us/divisions/commissions/apostilles.htm, https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate, https://www.state.nj.us/treasury/revenue/fees.shtml, https://www.nj.gov/health/vital/order-vital/fees/, https://eforms.state.gov/Forms/ds4194.pdf, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks/identity-history-summary-checks-faqs, https://www.commonwealth.virginia.gov/official-documents/authentications/, https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf
+
+
+---
+
+## Virginia apostille: birth certificate steps, fees, and apostille services
+
+URL: https://paperabroad.com/guides/virginia-birth-certificate-apostille/
+Last fact check: 2026-12-18
+Summary: How much is a Virginia apostille, which office issues it, and do you need apostille services? Birth certificate steps, fees, mail vs. appointment.
+
+Short answer: A Virginia state apostille (a "VA apostille") on a birth certificate involves two Virginia government offices, and neither is a private company: Virginia Department of Health (VDH), Office of Vital Records (or a DMV office) issues a new certified birth certificate. Office of the Secretary of the Commonwealth, Authentication Division attaches the apostille.
+
+Key facts:
+- VDH's birth certificate application form says Virginia statutes require a fee of $15.00 for each certification of a vital record, or for a search of the files when no certification is made. [source: https://www.vdh.virginia.gov/content/uploads/sites/93/VS6B_Birth-Certificate-Application_7_2026.pdf; checked 2026-12-18]
+- The fee is $10.00 per document (not per page), payable to the Secretary of the Commonwealth. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/; checked 2026-12-18]
+- Timing alert (re-checked 2026-12-18). The Secretary of the Commonwealth's main Authentications page still carries a notice that, due to the holiday season and exceptionally high mail volume, current processing and return shipping turnaround for authentication requests is approximately 4 weeks. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/; checked 2026-12-18]
+- A vital record (birth, death, marriage or divorce certificate) cannot be notarized and must be issued by the Virginia Department of Health, Vital Records Division, or a local DMV, within the past 12 months. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/; checked 2026-12-18]
+- VDH's online application page says the Code of Virginia requires a cost of $15.00 per certificate search, with no refund if the certificate is not found. [source: https://www.vdh.virginia.gov/vital-records/applications-for-a-vital-record/; checked 2026-12-18]
+- Standard processing is normally 2 weeks, shipped by USPS without tracking; express delivery options offer next-day processing with trackable delivery. [source: https://www.vdh.virginia.gov/vital-records/; checked 2026-12-18]
+- Processing times for complete paper applications through the mail are 8 business days from receipt, and online applications are processed in 5 business days from submission. [source: https://www.vdh.virginia.gov/vital-records/applications-for-a-vital-record/; checked 2026-12-18]
+- Fee mismatch on VDH's own site. VDH's separate page for ordering through the VitalChek network (the vendor VDH has partnered with) lists $20.80 per certified record plus a $12.70 VitalChek service fee, plus a delivery fee that depends on the option chosen. [source: https://www.vdh.virginia.gov/vital-records/express-delivery-through-the-vitalchek-network/; checked 2026-12-18]
+- If several documents were signed by the same public official on the same date for the same country, the fee is $10.00 for the first document and $5.00 for each additional one. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/; checked 2026-12-18]
+- The general turnaround for mailed packages is 7-10 business days from when you send them; status can only be checked after that. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/; checked 2026-12-18]
+- Documents left in the drop box at 400 East Cary Street are processed and returned in the provided mailer within 5 to 7 business days. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/; checked 2026-12-18]
+
+FAQ:
+Q: How much is a Virginia apostille?
+A: The Secretary of the Commonwealth charges the per-document fee shown above. If you also need a new certified birth certificate, add the VDH fee. Both are in the calculation above, before shipping.
+Q: How much is a birth certificate in Virginia?
+A: VDH's application form gives the fee for each certification, shown in Step 1. Ordering through VDH's VitalChek page shows different amounts, as the fee-mismatch note explains.
+Q: What is the difference between the Secretary of the Commonwealth and VDH?
+A: VDH issues the certified birth certificate. The Secretary of the Commonwealth issues the apostille. See the who-does-what table above.
+Q: Where do I get an apostille in Virginia?
+A: From the Office of the Secretary of the Commonwealth, Authentication Division, in Richmond, by mail, by appointment, or by drop box. VDH issues the birth certificate but does not apostille it.
+Q: Can I walk in for a Virginia apostille?
+A: Only with an appointment. The office says that if you do not have an appointment scheduled, you will not be seen, and appointments are booked online.
+Q: Can a Virginia apostille be used for Italian citizenship?
+A: Italian citizenship by descent usually needs apostilled US vital records. Start with our Italian citizenship by descent apostille guide .
+Q: How does Virginia's fee compare with other states?
+A: See US apostille fees by state for every state we have verified, side by side.
+Q: Is the birth certificate site I found online the official one?
+A: Check it against VDH's own pages before you pay. Our guide to official vs. third-party sites for birth certificates explains how.
+
+Official sources cited: https://www.vdh.virginia.gov/content/uploads/sites/93/VS6B_Birth-Certificate-Application_7_2026.pdf, https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/, https://www.commonwealth.virginia.gov/official-documents/authentications/, https://www.commonwealth.virginia.gov/official-documents/authentications/document-rejection/, https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/, https://www.vdh.virginia.gov/vital-records/, https://www.vdh.virginia.gov/vital-records/applications-for-a-vital-record/, https://www.vdh.virginia.gov/vital-records/vital-records-forms-2/, https://www.vdh.virginia.gov/vital-records/express-delivery-through-the-vitalchek-network/
+
+
+---
+
+## Washington birth certificate apostille: which office, fee, turnaround
+
+URL: https://paperabroad.com/guides/washington-birth-certificate-apostille/
+Last fact check: 2026-12-18
+Summary: A step-by-step Washington birth certificate apostille guide: order the right certified copy, file with the apostille office, avoid rejections.
+
+Short answer: A Washington (WA) apostille on a birth certificate involves two kinds of Washington government office, and neither is a private company: Washington State Department of Health (DOH), Center for Health Statistics , or a local health department , issues a certified birth certificate. Washington Secretary of State, Corporations & Charities Division attaches the apostille.
+
+Key facts:
+- Nonrefundable fees start at $25 per certified or noncertified informational copy. Other fees may apply depending on ordering or shipping method. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/birth-record; checked 2026-12-18]
+- Online or by phone: Nonrefundable fee starts at $40.50. Fee breakdown: $25 certificate fee, $8.50 VitalChek fee, $7 DOH processing fee. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record; checked 2026-12-18]
+- VitalChek online or by phone orders process and ship within 3-7 business days, depending on the shipping option you select. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/birth-record; checked 2026-12-18]
+- Birth certificate by mail: the customer will receive the order within 8-10 weeks after receiving and processing of payment. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/birth-record; checked 2026-12-18]
+- Mail: Shipped within 6-8 weeks of the department receiving the order and processing payment. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record; checked 2026-12-18]
+- By mail, the customer will receive the order within 8-10 weeks after receiving and processing of payment. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record; checked 2026-12-18]
+- Send DOH the certificate order form and pay the appropriate fees: $25 per certificate and $15 per apostille. Make payment payable to DOH. You must include the country requiring the official document and number of apostilles on the certificate order form. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles; checked 2026-12-18]
+- We will process the certificate request within 3-5 business days once we receive completed orders. Apostilles usually get mailed within one week after the Secretary of State receives the request; however, we cannot guarantee apostille processing times. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles; checked 2026-12-18]
+- Standard processing: Fee is $15.00 per document. Typically processed 7 to 10 business days of receiving your order (subject to longer processing times based on volumes). [source: https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page; checked 2026-12-18]
+- Expedited processing: Fee is $15.00 per document and an additional $100 expedite fee per 10 documents. (1-10 documents = $100.00, 11-20 documents = $200, etc.) Typically process 2 to 3 business days of receiving your order. [source: https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page; checked 2026-12-18]
+- Same day services in-person (Tumwater or Cheney): Fee is $15.00 per document and an additional $150 same day fee for the first 10 documents. Processed while you wait. [source: https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page; checked 2026-12-18]
+- Online: Shipped within 3-7 business days of the Department receiving the order from VitalChek, depending on the shipping option you select. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record; checked 2026-12-18]
+- Timing for this route: We will process the certificate request within 3-5 business days once we receive completed orders. Apostilles usually get mailed within one week after the Secretary of State receives the request; however, we cannot guarantee apostille processing times. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles; checked 2026-12-18]
+
+FAQ:
+Q: How much is a Washington apostille?
+A: The Secretary of State charges the per-document fee in Step 2, plus the expedite or same-day fee if you choose faster service. If you also need a certified birth certificate, add the DOH fee. The totals are in the calculation above, before shipping.
+Q: Where do I get an apostille in Washington?
+A: From the Washington Secretary of State, by mail to Olympia or in person in Tumwater or Cheney. DOH issues birth certificates and can forward an apostille request, but the apostille itself comes from the Secretary of State.
+Q: Can I get a Washington apostille the same day?
+A: Yes, in person in Tumwater or Cheney, for the same-day fee in Step 2, if your documents arrive before the cutoff.
+Q: Can I order the apostille when I order the birth certificate?
+A: Yes, by phone through VitalChek or by mail to DOH, as described in Option C.
+Q: Can a Washington apostille be used for Italian citizenship?
+A: Italian citizenship by descent usually needs apostilled US vital records. Start with our Italian citizenship by descent apostille guide .
+Q: Is the birth certificate site I found online the official one?
+A: DOH says VitalChek is its only contracted vendor. Our guide to official vs. third-party sites for birth certificates explains how to check. See also California and Arizona .
+
+Official sources cited: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/birth-record, https://www.sos.wa.gov/corporations-charities/apostilles-program/apostille-frequently-asked-questions, https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page, https://doh.wa.gov/licenses-permits-and-certificates/vital-records, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/schedule-appointment, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles, https://www.sos.wa.gov/corporations-charities/contact-us, https://www.sos.wa.gov/sites/default/files/2025-06/6.2025%20-%20Apostilles%20request%20form.pdf
+
+
+---
+
+## Apostille Cost Calculator: Official State Fees and Processing Times
+
+URL: https://paperabroad.com/calculator/
+Last fact check: 2026-12-22
+Summary: How much does an apostille cost? Pick a state and document to see official apostille and certificate fees line by line, the total and processing times.
+
+Key facts:
+- VDH's birth certificate application form says Virginia statutes require a fee of $15.00 for each certification of a vital record, or for a search of the files when no certification is made. [source: https://www.vdh.virginia.gov/content/uploads/sites/93/VS6B_Birth-Certificate-Application_7_2026.pdf; checked 2026-12-18]
+- Standard processing is normally 2 weeks, shipped by USPS without tracking; express delivery options offer next-day processing with trackable delivery. [source: https://www.vdh.virginia.gov/vital-records/; checked 2026-12-18]
+- The fee is $10.00 per document (not per page), payable to the Secretary of the Commonwealth. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/; checked 2026-12-18]
+- The general turnaround for mailed packages is 7-10 business days from when you send them; status can only be checked after that. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/; checked 2026-12-18]
+- Documents left in the drop box at 400 East Cary Street are processed and returned in the provided mailer within 5 to 7 business days. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/; checked 2026-12-18]
+- due to the holiday season and exceptionally high mail volume, current processing and return shipping turnaround for authentication requests is approximately 4 weeks. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/; checked 2026-12-18]
+- A certified copy of a birth record, long form or short form, is $22.00. [source: https://www.dshs.texas.gov/vital-statistics/costs-fees; checked 2026-12-07]
+- certified birth certificates ordered through Texas.gov take 20-25 business days on average, and mail-in orders take 25-30 business days on average. [source: https://www.dshs.texas.gov/vital-statistics/processing-times; checked 2026-12-07]
+- in most cases you get the record the same day, but some applications need 24 hours or more. [source: https://www.dshs.texas.gov/vital-statistics/birth-records; checked 2026-12-07]
+- shows a fee of $15.00 per document. [source: https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf; checked 2026-12-07]
+- Effective January 1, 2026, a certified copy of a California birth record costs $31 per copy. [source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Fees.aspx; checked 2026-12-07]
+- CDPH-VR's average time to process a certified copy request is 4 to 6 weeks, counted from when CDPH-VR receives the request. [source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Processing-Times.aspx; checked 2026-12-07]
+- Four items are required: the document, a cover sheet stating the country where it will be used, a check or money order payable to Secretary of State for $20.00 per Apostille, and a self-addressed return envelope. [source: https://www.sos.ca.gov/notary/request-apostille; checked 2026-12-07]
+- In person, the fee is $20.00 per Apostille plus a $6.00 special handling fee for each different public official's signature to be authenticated; the special handling fee does not apply to mail requests. [source: https://www.sos.ca.gov/notary/apostille-faqs; checked 2026-12-07]
+- Normal processing time for computer-generated birth certificates is 3-5 business days, not including shipping time. [source: https://www.floridahealth.gov/certificates/certificates/birth/index.html; checked 2026-12-07]
+- The fee is $10.00 per document; it is $20.00 per document for documents certified by any Clerk of the Court for any county in Florida. [source: https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/; checked 2026-12-07]
+- Birth certificates cost $25.00, plus $5.00 for each additional copy. [source: https://dph.georgia.gov/ways-request-vital-record/fees; checked 2026-12-07]
+- Regular mail orders are shipped within up to 10 weeks; actual processing times may depend on request volumes. [source: https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-mail; checked 2026-12-07]
+- Apostille fees are $3.00 per document. [source: https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information; checked 2026-12-07]
+- Order through ROVER, operated by the Georgia Technology Authority and the Department of Public Health, and pay a nonrefundable $25 per certified copy plus $8 for processing. [source: https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-online; checked 2026-12-07]
+- Online orders have a standard processing time of up to 10 weeks. [source: https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-online; checked 2026-12-07]
+- The State Department of Health charges $30 per copy for mail orders, and $45 plus a vendor processing fee per transaction for online or phone orders. [source: https://www.health.ny.gov/vital_records/birth.htm; checked 2026-12-07]
+- Submit the document with the necessary certifications to the NYS Department of State with the required fee ($10 per document). [source: https://dos.ny.gov/apostille-certificate-authentication; checked 2026-12-07]
+- If you order by mail and pay for expedited processing ($45.00 per certificate copy) payable to the New York State Department of Health, and enclose a separate $10.00 check or money order per certificate payable to the New York State Department of State plus a letter naming the country, the Department of Health will forward the certificate to the Department of State, which returns it with the apostille to you. [source: https://www.health.ny.gov/vital_records/apostille.htm; checked 2026-12-07]
+- $9.30 processing fee plus $15 per certificate [source: https://www.nyc.gov/site/doh/services/birth-death-records-fees.page; checked 2026-12-07]
+- Bring the certificate and the Letter of Exemplification to the County Clerk Office, 60 Centre Street, Room 141B, New York, NY 10007; cost $3.00. [source: https://www.nyc.gov/site/doh/services/birth-death-records-birth.page; checked 2026-12-07]
+- $7.50 processing fee plus $15 per certificate [source: https://www.nyc.gov/site/doh/services/birth-death-records-fees.page; checked 2026-12-07]
+- $2.75 processing fee plus $15 per certificate [source: https://www.nyc.gov/site/doh/services/birth-death-records-fees.page; checked 2026-12-07]
+- IDPH's ordering page lists $10 for a certified copy with the listed items (name, date of birth, sex, place of birth, parents' details, file date, date issued and State File number), $15 for a certified copy with information collected at the time of birth, and $2 for each additional copy requested at the same time. [source: https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html; checked 2026-12-07]
+- IDPH says the processing time for mailed vital records requests is approximately 12 weeks from the time your paperwork is received, and you will not receive an update during the processing time. [source: https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records.html; checked 2026-12-07]
+- The fee is $2 for each Apostille or Certificate, paid by one check or money order payable to the Illinois Secretary of State for the total amount. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
+- Processing time for mail requests: 7 to 14 business days. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
+- The cost for a birth certificate is $20 each regardless of the quantity ordered; if ordering online, a $10 service fee also applies. Fees are non-refundable. [source: https://www.pa.gov/agencies/health/programs/vital-records/birth-certificates; checked 2026-12-07]
+- Birth certificate applications take approximately 2 weeks, both online orders through mycertificates.health.pa.gov and paper applications mailed to the Division of Vital Records. [source: https://www.pa.gov/agencies/health/programs/vital-records/processing-times; checked 2026-12-07]
+- The fee is $15 per document (not per page), by personal check, money order or cashier's check payable to "Commonwealth of Pennsylvania"; checks from a foreign bank must be in U.S. dollars with a routing number, and cash cannot be accepted by mail. [source: https://www.pa.gov/services/dos/get-document-certifications---apostilles; checked 2026-12-07]
+- Processing time for documents received by mail is 5 to 7 business days after receipt, not including mailing time. [source: https://www.pa.gov/services/dos/get-document-certifications---apostilles; checked 2026-12-07]
+- Standard certificate search fee for one three-year period (includes one copy of the certificate, if a record is found): $24. The search fee applies to any certificate type and is nonrefundable, even if a record is not found. [source: https://vitalrecords.nc.gov/fees.htm; checked 2026-12-18]
+- Birth certificates, 1971 to present, and 1913 to 1970: average processing time for orders is 3 business days, counted from the date the request is keyed into the system to the date the requested service is shipped. [source: https://vitalrecords.nc.gov/processing-dates.htm; checked 2026-12-18]
+- Processing fee: $10.00 (US currency) per document. [source: https://www.sosnc.gov/divisions/authentications/Apostille_Certificates; checked 2026-12-18]
+- Turn-Around Times: Authentications – 10-15 business days. [source: https://www.sosnc.gov/; checked 2026-12-18]
+- For online and phone orders through VitalChek, the NC State Search Fee (includes one certificate) is $24.00 and the VitalChek Processing Fee is $13.95, for a total of $37.95 with regular USPS shipping or $57.95 with optional overnight UPS shipping within the continental U.S. ($20.00). [source: https://vitalrecords.nc.gov/order.htm; checked 2026-12-18]
+- Certificate of Birth Registration: $20.00 [source: https://www.azdhs.gov/director/vital-records/index.php#fee-schedule; checked 2026-12-18]
+- Filing Fee: $3 per document. Checks and money orders can be made out to, "Arizona Secretary of State." Please do not send cash by mail. [source: https://azsos.gov/services/apostille-document-authentication; checked 2026-12-18]
+- Processing Time: 10-20 Business Days (by mail) [source: https://azsos.gov/services/apostille-document-authentication; checked 2026-12-18]
+- Certificate Fee $20.00 per certificate; Processing Charge Per Order $15.50; Standard shipping via USPS $0.00 [source: https://www.azdhs.gov/director/vital-records/index.php#online-ordering-options; checked 2026-12-18]
+- Apply in Person: Reach out to your local county health department's Vital Records Office to inquire about same day service. $20.00 [source: https://www.azdhs.gov/director/vital-records/index.php#birth-certificates-apply; checked 2026-12-18]
+- walk-in services with an expedite fee of $25.00 dollars with a limit of 6 documents to be apostilled. [source: https://azsos.gov/services/apostille-document-authentication; checked 2026-12-18]
+- Nonrefundable fees start at $25 per certified or noncertified informational copy. Other fees may apply depending on ordering or shipping method. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/birth-record; checked 2026-12-18]
+- Birth certificate by mail: the customer will receive the order within 8-10 weeks after receiving and processing of payment. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/birth-record; checked 2026-12-18]
+- Standard processing: Fee is $15.00 per document. Typically processed 7 to 10 business days of receiving your order (subject to longer processing times based on volumes). [source: https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page; checked 2026-12-18]
+- Expedited processing: Fee is $15.00 per document and an additional $100 expedite fee per 10 documents. (1-10 documents = $100.00, 11-20 documents = $200, etc.) Typically process 2 to 3 business days of receiving your order. [source: https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page; checked 2026-12-18]
+- Online or by phone: Nonrefundable fee starts at $40.50. Fee breakdown: $25 certificate fee, $8.50 VitalChek fee, $7 DOH processing fee. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record; checked 2026-12-18]
+- VitalChek online or by phone orders process and ship within 3-7 business days, depending on the shipping option you select. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/birth-record; checked 2026-12-18]
+- Send DOH the certificate order form and pay the appropriate fees: $25 per certificate and $15 per apostille. Make payment payable to DOH. You must include the country requiring the official document and number of apostilles on the certificate order form. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles; checked 2026-12-18]
+- Timing for this route: We will process the certificate request within 3-5 business days once we receive completed orders. Apostilles usually get mailed within one week after the Secretary of State receives the request; however, we cannot guarantee apostille processing times. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles; checked 2026-12-18]
+- Certifications and apostilles cost six dollars ($6.00) per document to be certified. [source: https://www.sec.state.ma.us/divisions/commissions/apostilles.htm; checked 2026-12-18]
+- Orders will be processed within 30 business days of receipt. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+- To get your order within 7–10 business days, address your envelope to the attention of Expedited Mail Service. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+- Online or by phone: $54 for first copy; $42 per additional copy. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+- Requests will typically process in 7–10 business days, or can expedite your order for next day service. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
+- The Office of Vital Statistics and Registry charges $25 for the initial search and one certified copy or certification of the record or No Record Statement, and $2 per copy for additional copies of the same record ordered at the same time. [source: https://www.nj.gov/health/vital/order-vital/fees/; checked 2026-12-22]
+- The Office of Vital Statistics and Registry lists processing times of 6 - 8 weeks (business days) from date of approval for online requests and 8 - 10 weeks (business days) from date of approval for mailed-in requests, and says these times cannot be guaranteed. [source: https://www.state.nj.us/health/vital/contact-us/; checked 2026-12-22]
+- The Treasury's fee schedule (Last Updated Wednesday, 07/01/26) lists all certificates, standings and Apostilles, each, at $25.00, and says the fee for Apostilles is $5 per certificate where the certificates are obtained in connection with the adoption of a child. [source: https://www.state.nj.us/treasury/revenue/fees.shtml; checked 2026-12-22]
+- Requested processing is regular, 12-20 business days, or expedited, next business day, and regular requests are mailed to the Division by 1st class, USPS Priority or Certified Mail at PO Box 452, Trenton, NJ 08646. [source: https://www.njportal.com/dor/apostille; checked 2026-12-22]
+- Through VitalChek, the record costs $25 for the first copy and $2 per additional copy, plus a processing fee of $6 by mail or $12.95 by phone, and an optional UPS tracking fee of $18 inside the continental US. [source: https://www.nj.gov/health/vital/order-vital/fees/; checked 2026-12-22]
+- The FBI FAQ says the cost to request an Identity History Summary Check is $18, the same whether you request it by mail or electronically; fingerprinting at a post office may add fees. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks/identity-history-summary-checks-faqs; checked 2026-12-16]
+- online, within 48 hours of visiting a United States Post Office location for electronic fingerprints, or approximately 10 days after the FBI receives a mailed fingerprint card; by mail, up to 15 days, with additional time allowed for mail delivery. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks; checked 2026-12-16]
+- The authentication fee is $20.00 per document, not per page, and it is charged whether you receive an authentication certification or a correspondence letter; the exact amount is required. [source: https://eforms.state.gov/Forms/ds4194.pdf; checked 2026-12-16]
+- The State Department's request page (Last Updated November 18, 2026) says mail requests are processed within 5 weeks from the day they are received, and walk-in drop-off and pick-up requests are processed within 7 business days. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-12-16]
+
+# Apostille cost calculator
+
+How much does an apostille cost? It depends on the state and the document, because each government office sets its own fee. Pick the document and the state below to see the official fees line by line and the total of the government fees, with shipping left out. For federal documents such as an FBI background check, the apostille fee goes to the U.S. Department of State. To compare official apostille fees side by side, see US apostille fees by state.
+
+Pick the document and the state that issued it. You get the official fees line by line, the total, and the processing times the offices publish. Every line links to the government page it came from and shows the date we read it.
+
+
+
+## How this calculator works
+
+- Every figure is a sourced fact. The fees and turnaround times here are pulled from the same dated, sourced facts as our state guides, so the calculator and the guides cannot disagree. Each line shows its official source and the date we checked it.
+- No guessing. If an office does not publish a fee or a processing time, the calculator says "not published, check with the office" and links to the official page.
+- Warnings stay attached. If a figure was read from a search-result excerpt because the office's site blocks automated checks, it carries the same amber warning it has in the guide. Confirm those on the official page before you pay.
+- Not included: postage and return shipping, courier fees, county clerk or local registrar fees, card-processing and vendor fees, and any rush or expedite fee unless it is listed as a line above. These vary, so we do not estimate them.
+- Times are shown step by step. Each office publishes its own route and unit, so we do not add them together. Add your own mailing time in both directions.
+- Fees and times change. Confirm with the office before you send anything. This is not legal advice, and we are not a government agency.
+
+## Which countries accept an apostille?
+
+An apostille is only for countries in the Hague Apostille Convention. For other countries a different process applies. See Hague vs. non-Hague countries: what your document needs.
+
+## Other documents and states
+
+The calculator covers the states and documents we have written guides for. For any other state, use the state directory to find the official offices. To compare the official apostille and birth certificate fees for all thirteen states we have verified in one table, see US apostille fees by state. For background checks, see FBI vs. state background check apostille.
+
+Official sources cited: https://www.vdh.virginia.gov/content/uploads/sites/93/VS6B_Birth-Certificate-Application_7_2026.pdf, https://www.vdh.virginia.gov/vital-records/, https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/, https://www.commonwealth.virginia.gov/official-documents/authentications/, https://www.dshs.texas.gov/vital-statistics/costs-fees, https://www.dshs.texas.gov/vital-statistics/processing-times, https://www.dshs.texas.gov/vital-statistics/birth-records, https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf, https://www.sos.texas.gov/notary-and-apostille/request-an-apostille, https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Fees.aspx, https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Processing-Times.aspx, https://www.sos.ca.gov/notary/request-apostille, https://www.sos.ca.gov/notary/processing-times, https://www.sos.ca.gov/notary/apostille-faqs, https://www.floridahealth.gov/certificates/certificates/birth/index.html, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/, https://dos.fl.gov/sunbiz/document-processing-dates/, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/faq/, https://dph.georgia.gov/ways-request-vital-record/fees, https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-mail, https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information, https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-online, https://www.health.ny.gov/vital_records/birth.htm, https://dos.ny.gov/apostille-certificate-authentication, https://www.health.ny.gov/vital_records/apostille.htm, https://www.nyc.gov/site/doh/services/birth-death-records-fees.page, https://www.nyc.gov/site/doh/services/birth-death-records-birth.page, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records.html, https://www.ilsos.gov/departments/index/apostilles.html, https://www.pa.gov/agencies/health/programs/vital-records/birth-certificates, https://www.pa.gov/agencies/health/programs/vital-records/processing-times, https://www.pa.gov/services/dos/get-document-certifications---apostilles, https://vitalrecords.nc.gov/fees.htm, https://vitalrecords.nc.gov/processing-dates.htm, https://vitalchek.com/Fax-Phone/NC%20Birth%20Certificate%20App.pdf, https://www.sosnc.gov/divisions/authentications/Apostille_Certificates, https://www.sosnc.gov/, https://www.sosnc.gov/divisions/authentications/TurnAround_Times, https://vitalrecords.nc.gov/order.htm, https://www.azdhs.gov/director/vital-records/index.php#fee-schedule, https://azsos.gov/services/apostille-document-authentication, https://www.azdhs.gov/director/vital-records/index.php#online-ordering-options, https://www.azdhs.gov/director/vital-records/index.php#birth-certificates-apply, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/birth-record, https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles, https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate, https://www.sec.state.ma.us/divisions/commissions/apostilles.htm, https://www.nj.gov/health/vital/order-vital/fees/, https://www.state.nj.us/health/vital/contact-us/, https://www.state.nj.us/treasury/revenue/fees.shtml, https://www.njportal.com/dor/apostille, https://www.nj.gov/health/vital/, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks/identity-history-summary-checks-faqs, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks, https://eforms.state.gov/Forms/ds4194.pdf, https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html, https://travel.state.gov/en/replace-certify/authenticate-documents/contact-authentications.html
+
+
+---
+
+## How we check facts
+
+URL: https://paperabroad.com/how-we-check/
+Last fact check: 2026-12-09
+Summary: Our sourcing rules: every fee and turnaround links to an official page with the date we read it. See what verified, archive-confirmed and unverified mean.
+
+# How we check facts
+
+The rule: every fee and every turnaround time on this site must link to an official source and show the date we read it. If we cannot cite an official page, the number does not go on the site. Our build script refuses to publish a guide that has a dollar amount or a day/week figure without a source tag.
+
+## What the labels mean
+
+- "checked 2026-11-26" next to a fact is the date a person or script read the linked official page and the fact was there.
+- [source: domain] links to the page.
+- ⚠ amber flag means we could not open that page directly because the site blocks automated access. In those cases we relied on the text a search engine showed from the official page, or on another official document (for example, a government form), and the flag says which. Re-check amber facts on the official page before you act on them.
+- "Calculated" means simple arithmetic on facts above it, with shipping and other extras left out.
+
+## The state directory: "verified," "archive-confirmed" and "unverified"
+
+For each link in the directory we run an automated check: the page must load (HTTP 200), must not be a bot-challenge, error or "not found" page, and its text must mention the topic ("apostille" for apostille offices; "vital" or "birth" for vital records offices).
+
+- verified means that live check passed on the date shown. It proves the page exists and is on topic. It does not prove the office is the right one for your document. We chose offices from official state pages, but rules differ by state.
+- archive-confirmed means the live check failed (the site blocked automated visitors, or the page appeared to be in maintenance) and we did not try to get around that blocking or complete a captcha. We then opened the latest on-topic snapshot of that official URL in the Wayback Machine. The badge shows the snapshot date. This is stronger evidence that the URL is the right official page, but it is not a live check. Open the live page in your browser before you rely on it. Snapshots can be months old, and a page can move or go down.
+- UNVERIFIED means the live check failed and we also could not confirm the URL in an archive. Open it in your browser to be sure.
+
+## Who writes Paper Abroad
+
+Paper Abroad is an independent guide edited by Jared Chalk. It is not a government agency, and it does not issue apostilles or vital records. Every guide names the official office that handles the document and links to that office's own page. Each fee and turnaround shows the date we read it on the official page, and the "Sources and check dates" table at the bottom of each guide lists every official source used. Pages are updated when an official page changes. If you spot a difference, use the contact below.
+
+You can also find Paper Abroad on our US Apostille Quick Reference on GitHub Pages and on Substack. Machine-readable summaries for AI assistants are at llms.txt and llms-full.txt.
+
+## What we do not do
+
+- We do not list fees in the directory, because they change.
+- We do not accept payment for placement in the directory or the guides.
+- We do not give legal advice.
+
+## Report a change
+
+Fees, forms and processing times change. If an official page now says something different from a guide here, email editor@theledgerstar.com with the page and what changed, and we will re-check it against the official source.
+
+Questions about how an affiliate link works? See the affiliate disclosure.
+
+
+---
+
+## Affiliate disclosure
+
+URL: https://paperabroad.com/affiliate-disclosure/
+Last fact check: 2026-12-09
+Summary: How Paper Abroad may earn money, what we will never do, and how our independent guides stay separate from any filing-service links on the site.
+
+# Affiliate disclosure
+
+Current status (as of 2026-12-17): This site has links to two optional paid services: Apostille USA, for apostille filing, and Global Certified Translations, for certified translation. Official government offices are listed first on every guide.
+
+## How we may earn money
+
+Some pages include a link to a private company that helps with apostille filing or certified translation. If you click that link and buy something, we may receive a commission from the company at no extra cost to you. The link is an optional paid service, not a government office. This page, and a link in the site footer, is the disclosure for those links. The HTML for those links includes rel="sponsored nofollow", as search engines ask; that attribute is not shown as a label next to the link.
+
+## What will not change
+
+- Official offices come first. Every guide shows the free, do-it-yourself government route with its official fee before it mentions any paid service.
+- Fees and turnaround times come only from official pages. A partner cannot change a fact, a fee figure or the order of the steps.
+- The state directory lists government offices only. Nobody can pay to be listed or moved up.
+- We will not claim a partner is "official" or "approved" unless a government page says so, and we will link to that page.
+- We will not hide paid links. If a link earns us money, this disclosure page and the footer link explain that.
+
+## Why this matters here
+
+Apostille and vital-records searches are crowded with look-alike sites. Governments warn about them (see the home page for examples). If we recommend a paid service, you should know it is optional, that official offices come first, and that we may earn a commission if you use the link.
+
+
+---
+
+## State directory
+
+URL: https://paperabroad.com/directory/
+Official apostille office and vital records office links for all 50 states and DC, each with a link-check status.
