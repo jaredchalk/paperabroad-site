@@ -161,6 +161,18 @@ Key facts:
 - Georgia apostille fees are $3.00 per document, and the GSCCCA is the only state agency authorized to issue apostilles for documents originating in Georgia. [source: https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information; checked 2026-12-09]
 - New York State's Department of Health can forward a certificate to the Department of State for the apostille if you order by mail and pay for expedited processing ($45.00 per certificate copy), enclose a separate $10.00 check or money order per certificate payable to the New York State Department of State, and include a letter naming the country. [source: https://www.health.ny.gov/vital_records/apostille.htm; checked 2026-12-09]
 
+FAQ:
+Q: Who apostilles US birth, marriage and death records for Italian citizenship?
+A: The state that issued the record. Birth, marriage and death certificates are state or county records, so they go to a state office, not the US State Department. The Chicago consulate's apostille sheet says the Apostille is attached by the office of the Secretary of State of the state in which the document was issued.
+Q: Do Italian consulates want long-form birth and marriage certificates?
+A: Generally yes. The Los Angeles consulate's checklist says in-line relatives' vital records must be certified originals, long form, legalized by the Apostille and accompanied by an Italian translation, and that long-form certificates must be requested because they are not the standard issued certificate.
+Q: Can one state apostille another state's record?
+A: No. A family with records from three states deals with three state apostille offices. The record goes to the state where the event was recorded, not where the person lives now.
+Q: Where do marriage and death records come from?
+A: Not always the state vital records office. Marriage records are often held by a county court or clerk instead, and the apostille office will only accept a certificate signed by an official it recognizes. The state table in Step 3 shows examples.
+Q: Does the apostille need an Italian translation?
+A: The Houston consulate notes the Apostille itself does not require translation, while the vital records issued abroad do need an Italian translation. See Translations for Italian citizenship .
+
 Official sources cited: https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/, https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://www.hcch.net/en/states/authorities/details3/?aid=353, https://conschicago.esteri.it/wp-content/uploads/2023/05/Apostille.pdf, https://consdetroit.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/cittadinanza-per-discendenza-familiare/, https://conshouston.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/cittadinanza-per-discendenza/, https://conslosangeles.esteri.it/wp-content/uploads/2026/05/CHECK-LIST-1-ENG-v.-29.05.2026.pdf, https://consboston.esteri.it/wp-content/uploads/2023/05/infoapostilla.pdf, https://dph.illinois.gov/topics-services/birth-death-other-records/death-records.html, https://conslosangeles.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/citizenship-by-descent/, https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/, https://www.dshs.texas.gov/vital-statistics/birth-records/records-foreign-governments-apostille, https://www.dshs.texas.gov/vital-statistics/marriage-divorce-records, https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf, https://www.sos.ca.gov/notary/apostille-faqs, https://www.floridahealth.gov/certificates-records/marriage-certificates/, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/, https://www.health.ny.gov/vital_records/marriage.htm, https://www.health.ny.gov/vital_records/death.htm, https://www.health.ny.gov/vital_records/apostille.htm, https://www.pa.gov/services/dos/get-document-certifications---apostilles, https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records.html, https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/, https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf, https://www.sos.ca.gov/notary/request-apostille, https://consmiami.esteri.it/en/servizi-consolari-e-visti/foreign-citizen-services/1470-2/italian-citizenship-by-descent-jure-sanguinis/, https://www.commonwealth.virginia.gov/official-documents/authentications/document-rejection/
 
 
@@ -215,6 +227,18 @@ Key facts:
 - CDPH-VR's average time to process a certified copy request is 4 to 6 weeks, counted from when CDPH-VR receives the request. [source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Processing-Times.aspx; checked 2026-12-07]
 - Four items are required: the document, a cover sheet stating the country where it will be used, a check or money order payable to Secretary of State for $20.00 per Apostille, and a self-addressed return envelope. [source: https://www.sos.ca.gov/notary/request-apostille; checked 2026-12-07]
 - In person, the fee is $20.00 per Apostille plus a $6.00 special handling fee for each different public official's signature to be authenticated; the special handling fee does not apply to mail requests. [source: https://www.sos.ca.gov/notary/apostille-faqs; checked 2026-12-07]
+
+FAQ:
+Q: Where do I get a California apostille?
+A: From the California Secretary of State, Notary Public Section. It is the one place that issues the apostille, whether the birth certificate came from CDPH-VR or a county office.
+Q: What is the California Secretary of State apostille address?
+A: By mail, USPS goes to the Notary Public Section P.O. Box in Sacramento, and FedEx, UPS and DHL go to the Notary Public Section street address on 11th Street in Sacramento. Both addresses are in Step 2.
+Q: Can I get a California apostille in person the same day?
+A: Yes. The Sacramento and Los Angeles offices provide in-person, same-day service, and in-person submissions there are typically processed within 30 minutes, with a recommendation to arrive by 4:30 p.m. to guarantee service. In person, the fee is the per-Apostille fee plus a special handling fee for each different public official's signature.
+Q: Does it matter whether CDPH or the county signed my birth certificate?
+A: Yes. The Secretary of State can issue an Apostille for the signatures of county clerks, county recorders and the State Registrar (CDPH). If the certificate carries the signature of a Health Officer or County Registrar, you may first need county clerk certification or a certified copy from the county recorder or CDPH.
+Q: Can someone else request a California apostille for me?
+A: Yes. Any individual can request an Apostille on behalf of themselves or anyone else, and the requester does not need to be related to the person named in the document.
 
 Official sources cited: https://www.sos.ca.gov/notary/request-apostille, https://www.sos.ca.gov/notary/apostille-faqs, https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Fees.aspx, https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Processing-Times.aspx, https://www.cdph.ca.gov/Programs/CHSI/Pages/Authorized-Copy-vs--Informational-Copy.aspx, https://www.sos.ca.gov/notary/processing-times
 
@@ -303,6 +327,18 @@ Key facts:
 - $19 for the first computer-generated certification (including the $9 search fee and a $10 rush fee), plus a $7 VitalChek processing fee, and $4 for each additional certification. [source: https://www.floridahealth.gov/certificates/certificates/birth/index.html; checked 2026-12-07]
 - The fee is $10.00 per document; it is $20.00 per document for documents certified by any Clerk of the Court for any county in Florida. [source: https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/; checked 2026-12-07]
 
+FAQ:
+Q: Which office apostilles a Florida birth certificate?
+A: The Florida Department of State, Division of Corporations (Apostille Section). The Florida Secretary of State is the only competent authority authorized to issue notarial and apostille certifications in Florida, and the Division of Corporations issues these certifications.
+Q: What birth certificate does Florida accept for an apostille?
+A: Submit a birth certificate from the Florida Bureau of Vital Statistics signed by the State Registrar, or a birth certificate from a County Health Department signed by the State Registrar. An original certified copy is required; a photocopy is not acceptable.
+Q: How much is a Florida apostille?
+A: The Department of State charges the per-document fee in Step 2. The Bureau of Vital Statistics or county health department fee for the certificate is separate. Both are in the calculation above, before shipping, rush or courier costs.
+Q: Can I get a Florida apostille in person?
+A: Yes. Walk-in requests are taken only at the Tallahassee address in the turnaround section, and most requests may be completed while you wait, Monday through Friday, except state holidays.
+Q: Can I expedite a Florida apostille?
+A: No. The office does not offer expedited services, and requests are processed in the order received. Check the Document Processing Dates page on the day you mail.
+
 Official sources cited: https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/faq/, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/accepted-documents/, https://www.floridahealth.gov/certificates/certificates/birth/index.html, https://dos.fl.gov/sunbiz/contact/address-phone-numbers/, https://dos.fl.gov/sunbiz/document-processing-dates/
 
 
@@ -324,6 +360,16 @@ Key facts:
 - Online orders have a standard processing time of up to 10 weeks. [source: https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-online; checked 2026-12-07]
 - Apostille fees are $3.00 per document. [source: https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information; checked 2026-12-07]
 
+FAQ:
+Q: Which office issues a Georgia apostille?
+A: The Georgia Superior Court Clerks' Cooperative Authority (GSCCCA), not the Secretary of State. The GSCCCA is the only state agency authorized to issue apostilles for documents originating in the State of Georgia. For countries that are not part of the Apostille Convention, the authentication is a Great Seal Certification, which only the Georgia Secretary of State can issue.
+Q: How much is a Georgia apostille?
+A: The GSCCCA charges the per-document fee in Step 2. Add the Vital Records fee for the birth certificate; both are in the calculation above, before postage.
+Q: Can I get a Georgia apostille in person?
+A: Yes. Documents may be brought to the GSCCCA office in Atlanta or mailed. Walk-in office hours are listed in the turnaround table, with no appointment necessary, but the GSCCCA does not promise same-day service for walk-ins.
+Q: Does a Georgia birth certificate need to be notarized for an apostille?
+A: No. Birth certificates must be official certified copies with the signature and seal of the issuing Georgia state or county official, and these documents are never notarized.
+
 Official sources cited: https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information, https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-mail, https://dph.georgia.gov/ways-request-vital-record/fees, https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-online, https://dph.georgia.gov/ways-request-vital-record, https://apps.gsccca.org/AuthenticationPrePayment/
 
 
@@ -340,6 +386,18 @@ Short answer: The country where you will use the document decides the certificat
 Key facts:
 - The State Department's "Request Services" page (last updated November 18, 2026) lists a fee of $20 per document, nonrefundable; mail requests are processed within 5 weeks of receipt and walk-in requests within 7 business days. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-11-26]
 
+FAQ:
+Q: How do I know if I need an apostille or an authentication certificate?
+A: The country where you will use the document determines whether you need an apostille or an authentication certificate. If that country is part of the 1961 Hague Apostille Convention, you need an apostille; if it is not, you need an authentication certificate, and the destination country's embassy may add a further step.
+Q: Where can I check whether a country is in the Hague Apostille Convention?
+A: On the official HCCH status table linked in Step 1. Check the entry-into-force (EIF) date, and watch for the "A**" mark, which in HCCH's table legend means "Objection" next to an accession.
+Q: Who apostilles a US birth certificate for a Hague country?
+A: Documents such as vital records issued by a U.S. state need an apostille from that state's secretary of state (or the state's equivalent office); federal documents need an apostille from the U.S. Department of State.
+Q: What does a state document need for a non-Hague country?
+A: The usual order is: first get your state document authenticated by the state that issued it, and then submit your request for authentication services to the U.S. Department of State with Form DS-4194, fees and documents. A non-Hague country may also want the authentication of the foreign embassy after all the U.S. authentications.
+Q: Does an apostille prove my document is correct?
+A: No. The Apostille certifies the authenticity of the public official's signature, the capacity in which the official acted and, when appropriate, the identity of the seal or stamp, and it does not validate the contents of the document.
+
 Official sources cited: https://www.usa.gov/authenticate-us-document, https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf, https://www.hcch.net/en/instruments/conventions/specialised-sections/apostille, https://www.sos.ca.gov/notary/apostille-faqs, https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html, https://childabduction.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/authentication-certificate-requirements.html, https://www.commonwealth.virginia.gov/official-documents/authentications/, https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html, https://travel.state.gov/en/international-travel/living-abroad/criminal-records.html, https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/apostille-requirements.html
 
 
@@ -349,7 +407,7 @@ Official sources cited: https://www.usa.gov/authenticate-us-document, https://ww
 
 URL: https://paperabroad.com/guides/illinois-birth-certificate-apostille/
 Last fact check: 2026-12-22
-Summary: Need a Illinois birth certificate apostilled? See who issues the certified copy, who adds the apostille, and the official steps in order.
+Summary: Need an Illinois birth certificate apostilled? See who issues the certified copy, who adds the apostille, and the official steps in order.
 
 Short answer: The apostille comes from the Illinois Secretary of State, Index Department . The birth certificate itself must be a certified copy from the county clerk where the birth happened, a local registrar , or the Illinois Department of Public Health (IDPH), Division of Vital Records . No private company is needed.
 
@@ -364,6 +422,16 @@ Key facts:
 - The application form also states the fee as $2 per document payable to the Secretary of State. [source: https://www.ilsos.gov/publications/pdf_publications/i213.pdf; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
 - Processing time for mail requests: 7 to 14 business days. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
 - IDPH lists a $10 genealogical copy separately from its certified copies, which its page describes as suitable for legal purposes. [source: https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html; checked 2026-12-22]
+
+FAQ:
+Q: How much is an Illinois apostille?
+A: The Index Department charges the per-document fee in Step 2, paid by one check or money order payable to the Illinois Secretary of State. The certified birth certificate is a separate fee from the county clerk or IDPH; see the calculation above.
+Q: Do I get the birth certificate from the Cook County Clerk or IDPH?
+A: For an apostille, a birth certificate must be a certified copy from the county clerk, local registrar, or Illinois Department of Public Health. If the birth was in Cook County, the Cook County Clerk is the local option the Illinois Secretary of State accepts. IDPH is the state-level option by mail.
+Q: What is the difference between an apostille and a Certificate of Authority?
+A: Apostilles are issued for documents for use in countries that are part of the Hague Apostille Convention; Certificates of Authority are issued for countries that are not. See our Hague vs non-Hague guide .
+Q: Can I get an Illinois birth certificate apostille in Chicago?
+A: Yes. The Index Department takes in-person requests at the Chicago office, the Springfield office or select DMV+ locations, and in most cases documents are processed while you wait, first-come, first-served. Mail requests go to the Index Department's Chicago address in Step 2.
 
 Official sources cited: https://www.cookcountyclerkil.gov/service/birth-certificates, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records.html, https://www.ilsos.gov/departments/index/apostilles.html, https://dph.illinois.gov/content/dam/soi/en/web/idph/files/resources/resources-birth-death-other-records/vital-records-fee-schedule.pdf, https://www.ilsos.gov/publications/pdf_publications/i213.pdf
 
@@ -381,6 +449,18 @@ Short answer: For an Italian citizenship by descent ( jure sanguinis ) applicati
 Key facts:
 - The Boston consulate states the fee as $691.00 until December 31, 2026. [source: https://consboston.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/jure-sanguinis-citizenship-for-descent/; checked 2026-12-08]
 - The Los Angeles checklist asks for a certified copy of the applicant's own birth certificate issued within 24 months of the date the documents are submitted. [source: https://conslosangeles.esteri.it/wp-content/uploads/2026/05/CHECK-LIST-1-ENG-v.-29.05.2026.pdf; checked 2026-12-08]
+
+FAQ:
+Q: Which US documents need an apostille for Italian citizenship by descent?
+A: The US state-issued records in your line (long-form birth, marriage and death certificates, plus court decrees such as divorces and name changes) generally need an apostille from the Secretary of State (or equivalent office) of the state that issued each record, and an Italian translation. Naturalization records follow different rules.
+Q: Which consulate do I apply to?
+A: You apply where you live, not where your ancestor lived. Applications must be submitted at the Italian consulate or embassy responsible for the applicant's place of residence, and residents of Italy should contact their comune.
+Q: Why does an apostille work for Italy?
+A: Italy and the United States are both parties to the Hague Apostille Convention, so a single apostille from the issuing state is the legalization step.
+Q: Do naturalization records get a state apostille?
+A: Not if they are federal records. The National Archives does not have authority to issue an apostille; the US Department of State can issue an apostille on a copy of a document certified by the National Archives. See Naturalization records for Italian citizenship .
+Q: Will the consulate return my original documents?
+A: The Los Angeles consulate says it will not return original documents, except original certificates of American naturalization or citizenship. Check your own consulate's rules.
 
 Official sources cited: https://consboston.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/jure-sanguinis-citizenship-for-descent/, https://conslosangeles.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/citizenship-by-descent/, https://conslosangeles.esteri.it/wp-content/uploads/2026/05/CHECK-LIST-1-ENG-v.-29.05.2026.pdf, https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/, https://ambwashingtondc.esteri.it/en/chi-siamo/la-rete-consolare/, https://consboston.esteri.it/wp-content/uploads/2023/05/infoapostilla.pdf, https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://www.archives.gov/research/immigration/naturalization, https://www.uscis.gov/records/genealogy, https://consboston.esteri.it/wp-content/uploads/2023/08/jsnaturalization.pdf
 
@@ -441,6 +521,18 @@ Key facts:
 - The State Department's Form DS-4194 (Request for Authentications Service) says the authentication fee is $20.00 per document, not per page, charged whether you receive a certificate or a correspondence letter; mail payments are by check or money order payable to the "U.S. Department of State", and the request is denied and the documents returned if the form and payment are missing. [source: https://eforms.state.gov/Forms/ds4194.pdf; checked 2026-12-10]
 - The State Department's Request Authentication Services page (last updated November 18, 2026) says mailed requests are processed within 5 weeks from the day they are received, walk-in drop-off requests within 7 business days, and same-day appointments are only for travel within 2 weeks because of a life-or-death emergency in the immediate family abroad. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-12-10] [note: read via a search-result excerpt of the official page; the page itself did not load for our tools. Confirm on the live page]
 
+FAQ:
+Q: Where are my ancestor's naturalization records?
+A: It depends on the court. The National Archives holds naturalization records from Federal courts dated before October 1991; records from state or local courts are often at state archives or county historical societies, and records from October 1991 on are with USCIS.
+Q: Does a NARA naturalization record need an apostille?
+A: It depends on your consulate. Los Angeles marks NARA certified copies "NO Apostille or translation needed", and neither the Los Angeles list nor the list Houston links asks for an apostille on a NARA certified copy of a naturalization. When a federal record does need one, the US Department of State's Office of Authentications issues it.
+Q: What if my ancestor never naturalized?
+A: USCIS issues a Certificate of Non-Existence when the records it searches for do not exist. A NARA negative search letter is not proof of no naturalization: it shows only that the record was not found in NARA's holdings, not that it does not exist.
+Q: Who apostilles a county or state court naturalization record?
+A: The state's Secretary of State (or equivalent). These are state-level documents, so the apostille comes from the same office that apostilles birth certificates.
+Q: Do naturalization records need an Italian translation?
+A: Boston's naturalization table marks each naturalization and non-naturalization document "No translation." Los Angeles and the list Houston links say the same for US naturalization records.
+
 Official sources cited: https://consboston.esteri.it/wp-content/uploads/2023/08/jsnaturalization.pdf, https://consdetroit.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/cittadinanza-per-discendenza-familiare/, https://www.archives.gov/research/immigration/naturalization, https://conslosangeles.esteri.it/wp-content/uploads/2025/01/TABLE-1-NATURALIZATION-DOCUMENTATION.pdf, https://www.archives.gov/research/order/fees, https://www.uscis.gov/records/genealogy, https://www.uscis.gov/sites/default/files/document/forms/g-1055.pdf, https://www.uscis.gov/sites/default/files/document/forms/g-1041ainstr.pdf, https://www.uscis.gov/g-1566, https://consnewyork.esteri.it/wp-content/uploads/2025/08/List_of_documents.pdf, https://www.hcch.net/en/states/authorities/details3/?aid=353, https://eforms.state.gov/Forms/ds4194.pdf, https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html
 
 
@@ -495,6 +587,16 @@ Key facts:
 - $2.75 processing fee plus $15 per certificate [source: https://www.nyc.gov/site/doh/services/birth-death-records-fees.page; checked 2026-12-07]
 - Bring the certificate and the Letter of Exemplification to the County Clerk Office, 60 Centre Street, Room 141B, New York, NY 10007; cost $3.00. [source: https://www.nyc.gov/site/doh/services/birth-death-records-birth.page; checked 2026-12-07]
 - Submit the document with the necessary certifications to the NYS Department of State with the required fee ($10 per document). [source: https://dos.ny.gov/apostille-certificate-authentication; checked 2026-12-07]
+
+FAQ:
+Q: Which office apostilles a New York birth certificate?
+A: The New York State Department of State. It only authenticates public documents issued in New York State which are signed by a New York State official or county clerk.
+Q: Is a New York City birth certificate handled differently?
+A: Yes. For a birth in New York City, order a long form birth certificate with a Letter of Exemplification by selecting "Apostille/Authentication" as the request reason, have it authenticated by the New York County Clerk in Manhattan, then send it to the Department of State.
+Q: Do I need a County Clerk certification?
+A: It depends on who issued the certificate. Birth certificates issued by the New York State Department of Health and bearing the signature of the Director of Vital Statistics or NYS Registrar do not require a County Clerk certification. Birth certificates issued by a local or county official or county Department of Health must first be certified by the County Clerk of the county where the document was issued.
+Q: Can I get a New York apostille the same day?
+A: Walk-in same-day apostille service is available at New York City, Albany, Binghamton, Buffalo and Utica, limited to a set number of documents per customer. Drop-off requests at Albany and New York City are not treated as a priority and are processed by receipt date.
 
 Official sources cited: https://dos.ny.gov/apostille-certificate-authentication, https://www.health.ny.gov/vital_records/birth.htm, https://www.health.ny.gov/vital_records/apostille.htm, https://www.nyc.gov/site/doh/services/birth-death-records-birth.page, https://www.nyc.gov/site/doh/services/birth-death-records-fees.page, https://www.nycourts.gov/courts/1st-judicial-district/new-york-county-clerks-office/notary
 
@@ -596,6 +698,16 @@ Key facts:
 - Birth certificate applications take approximately 2 weeks, both online orders through mycertificates.health.pa.gov and paper applications mailed to the Division of Vital Records. [source: https://www.pa.gov/agencies/health/programs/vital-records/processing-times; checked 2026-12-07]
 - The fee is $15 per document (not per page), by personal check, money order or cashier's check payable to "Commonwealth of Pennsylvania"; checks from a foreign bank must be in U.S. dollars with a routing number, and cash cannot be accepted by mail. [source: https://www.pa.gov/services/dos/get-document-certifications---apostilles; checked 2026-12-07]
 - Processing time for documents received by mail is 5 to 7 business days after receipt, not including mailing time. [source: https://www.pa.gov/services/dos/get-document-certifications---apostilles; checked 2026-12-07]
+
+FAQ:
+Q: Which office apostilles a Pennsylvania birth certificate?
+A: The Pennsylvania Department of State, Bureau of Notaries, Commissions and Legislation, in Harrisburg. The Department of Health, Division of Vital Records, issues the certified birth certificate.
+Q: Does a Pennsylvania birth certificate need to be notarized for an apostille?
+A: No. Birth certificates do not require notarization. The document must be an original, not a photocopy, signed by the proper Pennsylvania official and containing their official seal.
+Q: How much is a Pennsylvania apostille?
+A: The Department of State charges the per-document fee in Step 2. Add the Department of Health fee for the birth certificate; both are in the calculation above, before postage.
+Q: Can I get a Pennsylvania apostille in person?
+A: Yes. Walk-ins are taken at the North Office Building in Harrisburg and processed while you wait, but note that the building's public entrance closes earlier than the office hours. The Department says the fastest, easiest way to get documents authenticated is to visit its office there.
 
 Official sources cited: https://www.pa.gov/services/dos/get-document-certifications---apostilles, https://www.pa.gov/agencies/health/programs/vital-records/birth-certificates, https://www.pa.gov/agencies/health/programs/vital-records/processing-times
 
@@ -701,6 +813,20 @@ Key facts:
 - Turnaround. DSHS publishes average processing times (excluding shipping): Walk-in service at the Austin office is another route: in most cases you get the record the same day, but some applications need 24 hours or more. [source: https://www.dshs.texas.gov/vital-statistics/birth-records; checked 2026-12-07]
 - Fee. The Secretary of State's request form (Form 2102, revision 06/2026) shows a fee of $15.00 per document. [source: https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf; checked 2026-12-07]
 
+FAQ:
+Q: How much does a Texas apostille cost?
+A: The Secretary of State's request form shows the per-document fee in Step 2. If you also need a certified birth certificate, add the DSHS fee from Step 1. Both are in the calculation above, before any expedited fee, notary fee for a mail-in DSHS application, or shipping.
+Q: Where do I send a Texas apostille request?
+A: By mail to the Office of the Texas Secretary of State, Authentications Unit, at the P.O. Box address in Step 2. Walk-in and appointment service uses the physical address on West 15th Street in Austin.
+Q: Can I get a Texas apostille the same day?
+A: In person, yes: the Secretary of State says to bring your documents and your payment to the Austin office by appointment or walk-in for same-day service. Walk-in service is Monday and Friday; Tuesday, Wednesday and Thursday are by appointment only. The office does not publish a mail-in processing time.
+Q: Does my Texas birth certificate need to be a certified copy?
+A: Yes. DSHS says to request a certified copy of the birth record and indicate "Apostille" as the reason for the request. The Secretary of State can apostille original certified copies of birth or death certificates issued by the city, county or state.
+Q: Do I need to notarize a Texas birth certificate for an apostille?
+A: No. The Secretary of State says recordable documents, such as birth and death certificates, cannot be notarized or turned into certified copies by a notary public. A mail order for the certificate does require your DSHS application to be signed in front of a notary, which is a separate rule.
+Q: Can a company get my Texas apostille faster?
+A: No company is needed: the route above is the government's own, and Texas DSHS also directs people to order directly through Texas.gov. If you want help, compare any service's total price with the official fees calculated above.
+
 Official sources cited: https://www.dshs.texas.gov/vital-statistics/birth-records/records-foreign-governments-apostille, https://www.dshs.texas.gov/vital-statistics/costs-fees, https://www.dshs.texas.gov/vital-statistics/processing-times, https://www.dshs.texas.gov/vital-statistics/birth-records, https://www.dshs.texas.gov/vital-statistics/check-order-status/requirements-online-orders, https://www.dshs.texas.gov/vital-statistics/frequently-asked-questions/birth-record-faqs, https://www.dshs.texas.gov/vital-statistics/check-order-status/requirements-mail-person-orders, https://www.sos.texas.gov/notary-and-apostille/request-an-apostille, https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf, https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf
 
 
@@ -713,6 +839,18 @@ Last fact check: 2026-12-14
 Summary: What Italian consulates and comuni ask for when translating US documents for citizenship, how translations relate to apostilles, and what to confirm.
 
 Short answer: In an Italian citizenship by descent ( jure sanguinis ) file, the US-issued birth, marriage, death and divorce records and court decrees in your line generally need a complete Italian translation next to the apostilled original. The apostille page itself usually does not need translating , and several consulates mark US naturalization records "no translation". Who may translate is where consulates differ: some accept a translation you type yourself, others ask for an "official" translation, and an Italian comune (if you apply while living in Italy) asks for a translation certified by an Italian consulate, sworn before an Italian court, or made by an official translator. Read your own consulate's page before you pay anyone.
+
+FAQ:
+Q: Which documents need an Italian translation for Italian citizenship?
+A: The US-issued birth, marriage, death and divorce records and court decrees in your line generally need a complete Italian translation next to the apostilled original. Consulates differ in wording, so read your own consulate's checklist.
+Q: Does the apostille itself need to be translated?
+A: Usually not. The Chicago consulate's translation page and Detroit's citizenship page both say the Apostille does not need to be translated.
+Q: Can I translate the documents myself?
+A: At some consulates, yes. Chicago says the translation may be prepared by the applicant or by any other person able to translate the document accurately into Italian, and Philadelphia says self-produced translations are acceptable if they are complete, accurate and typewritten. Boston and San Francisco ask for "official" translations without defining the word.
+Q: What must a complete translation include?
+A: Everything on the page. Chicago says the translation must include all elements appearing on the original document, including text, stamps, headings, annotations and certifications.
+Q: Are translation rules different if I apply at a comune in Italy?
+A: Yes, comuni tend to be stricter. The Comune di Conselice says translations must be declared to conform to the foreign-language original either by the Italian consular authority, by a translation sworn before a court in Italy, or by an official translator if one exists in the country of origin.
 
 Official sources cited: https://consboston.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/jure-sanguinis-citizenship-for-descent/, https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/, https://conslosangeles.esteri.it/wp-content/uploads/2026/05/CHECK-LIST-1-ENG-v.-29.05.2026.pdf, https://conssanfrancisco.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/citizenship-by-descent-iure-sanguinis/, https://conshouston.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/cittadinanza-per-discendenza/, https://conschicago.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-italiano/traduzione-e-legalizzazione-dei-documenti/, https://consdetroit.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/cittadinanza-per-discendenza-familiare/, https://consboston.esteri.it/wp-content/uploads/2023/08/jsnaturalization.pdf, https://conslosangeles.esteri.it/wp-content/uploads/2025/01/TABLE-1-NATURALIZATION-DOCUMENTATION.pdf, https://consfiladelfia.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/traduzione-e-legalizzazione-dei-documenti/, https://consboston.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-italiano/altri-servizi-2/traduzione-e-legalizzazione-dei-documenti/, https://consmiami.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-italiano/altri-servizi/translators-list/, https://www.comune.conselice.ra.it/Servizi/Ottenere-il-riconoscimento-della-cittadinanza-italiana-iure-sanguinis
 
