@@ -99,3 +99,33 @@ section.keyfacts{border:1px solid var(--line);border-radius:8px;background:#fff;
 section.keyfacts .kf-label{margin:.3rem 0 .2rem}
 section.keyfacts ul{margin:.2rem 0 .6rem;padding-left:1.1rem}
 section.keyfacts li{margin:.25rem 0}
+
+/* Cover letter templates, checklist tool, and sortable fee index */
+.calc-field input[type=text],.calc-field input[type=number],.calc-field textarea{font:inherit;width:100%;padding:9px 10px;border:1px solid #9aa7b5;border-radius:6px;background:#fff;color:var(--ink)}
+.calc-field textarea{min-height:78px;resize:vertical}
+.tpl-meta{border:1px solid var(--line);background:#f6fafd;border-radius:8px;padding:12px 16px;margin:1rem 0}
+.tpl-meta p{margin:.4rem 0}
+.tpl-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:1rem 0 .6rem}
+.btn{font:inherit;font-weight:700;padding:9px 16px;border-radius:7px;border:1px solid var(--brand);background:var(--brand);color:#fff;cursor:pointer}
+.btn:hover,.btn:focus-visible{background:#0e3b5c}
+.btn.btn-sec{background:#fff;color:var(--brand)}
+.btn.btn-sec:hover,.btn.btn-sec:focus-visible{background:#eef5fb}
+.letter-box{white-space:pre-wrap;font:15px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:8px;padding:20px;margin:.6rem 0 1.2rem;overflow-x:auto}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:1rem 0 1.4rem}
+.stat-card{border:1px solid var(--line);background:#fff;border-radius:8px;padding:12px 14px}
+.stat-card .stat-k{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.03em;margin:0 0 4px}
+.stat-card .stat-v{font-size:1.35rem;font-weight:800;color:var(--brand);margin:0 0 4px}
+.stat-card .stat-d{font-size:13px;color:var(--muted);margin:0}
+th.sortable{cursor:pointer;user-select:none;white-space:nowrap}
+th.sortable:hover{background:#e3ecf5}
+th.sortable::after{content:" ↕";font-size:11px;color:var(--muted)}
+th.sortable[aria-sort=ascending]::after{content:" ▲";color:var(--brand)}
+th.sortable[aria-sort=descending]::after{content:" ▼";color:var(--brand)}
+.chk-list{list-style:none;padding:0;margin:.8rem 0}
+.chk-list li{border:1px solid var(--line);background:#fff;border-radius:8px;padding:12px 14px;margin:.6rem 0}
+.chk-list .chk-title{font-weight:700;display:block;margin-bottom:4px}
+@media print{
+  header.top,footer,.prelaunch,.calc-form,.tpl-meta,.tpl-actions,.cta-box,.cta-line,.cta-sticky,.related,.sources,.meta,article>h1,article>p,article>h2,article>ul{display:none!important}
+  .tpl-app{display:block!important}
+  .letter-box{display:block!important;border:none!important;padding:0!important;margin:0!important;font:12pt/1.5 Georgia,serif!important;color:#000!important}
+}

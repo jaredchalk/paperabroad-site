@@ -49,7 +49,7 @@ Also keep in mind: an apostille from a state office only verifies that the notar
 ## Start here
 
 - State directory: apostille and vital records offices, all 50 states and DC
-- Apostille cost and timeline calculator: official fees and published turnaround, with sources
+- Apostille cost and timeline calculator · Document checklist by country · Cover letter templates: official fees and published turnaround, with sources
 - US apostille fees by state: official state and federal fees side by side, with sources
 - FBI background check apostille by mail (Form DS-4194) and FBI vs. state background check apostille
 - Guides
@@ -1534,6 +1534,33 @@ Official sources cited: https://health.mo.gov/vital-records-registries/vital-rec
 
 ---
 
+## Missouri marriage certificate apostille: office, fee, steps
+
+URL: https://paperabroad.com/guides/missouri-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need a Missouri marriage certificate apostilled? Get an actual certified copy from the County Recorder of Deeds, then submit it to the Secretary of State.
+
+Short answer: Getting a Missouri marriage certificate apostilled involves two separate offices, and the state vital records office does not issue the actual marriage certificate : The County Recorder of Deeds in the Missouri county where your marriage license was obtained issues an actual certified copy of the original marriage certificate (state vital records only issues a brief Certified Statement Relating to Marriage). The Missouri Secretary of State attaches the apostille.
+
+Key facts:
+- Missouri DHSS charges $15.00 for a Certified Statement Relating to Marriage. [source: https://health.mo.gov/vital-records-registries/vital-records/notice-fees; checked 2026-12-23]
+- Under Missouri Revised Statutes section 28.160, the Secretary of State's statutory fee for countersigning and sealing certificates of official character is $10.00. [source: https://revisor.mo.gov/main/OneSection.aspx?section=28.160; checked 2026-12-23] [note: Confirm current cover sheet, mailing address, and payment methods directly on sos.mo.gov because automated checks were blocked.]
+
+FAQ:
+Q: Does Missouri Vital Records issue certified marriage certificates?
+A: No. The state Bureau of Vital Records issues only a Certified Statement Relating to Marriage (for marriages reported since July of nineteen forty-eight). For a certified copy of the actual marriage certificate, contact the County Recorder of Deeds where the license was obtained.
+Q: How much does a Missouri marriage certificate cost?
+A: County Recorder of Deeds fees vary by county. If you need a state Certified Statement Relating to Marriage from DHSS, the official state fee is listed above.
+Q: How much does a Missouri apostille cost?
+A: The statutory Secretary of State fee under Missouri law is listed above; confirm current payment methods and any mailing instructions on sos.mo.gov before sending.
+Q: Can I apostille a marriage certificate issued before statewide reporting began?
+A: Yes, provided you obtain a certified copy from the County Recorder of Deeds in the Missouri county where the license was issued.
+
+Official sources cited: https://health.mo.gov/vital-records-registries/vital-records/order-copy-vital-record, https://health.mo.gov/vital-records-registries/vital-records/notice-fees, https://revisor.mo.gov/main/OneSection.aspx?section=28.160
+
+
+---
+
 ## Montana birth certificate apostille: which office, fee, turnaround
 
 URL: https://paperabroad.com/guides/montana-birth-certificate-apostille/
@@ -1565,6 +1592,33 @@ Q: Is the birth certificate site I found online the official one?
 A: Check it against Vital Records' own pages before you pay. Montana warns about other third-party companies.
 
 Official sources cited: https://dphhs.mt.gov/vitalrecords/, https://dphhs.mt.gov/vitalrecords/BirthDeathCertificates, https://dphhs.mt.gov/vitalrecords/Apostilles, https://sosmt.gov/apostilles-authentications/apostilles/, https://dphhs.mt.gov/assets/Statistics/VitalStats/BirthCertificateApplication.pdf
+
+
+---
+
+## Montana marriage certificate apostille: office, fee, steps
+
+URL: https://paperabroad.com/guides/montana-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need a Montana marriage certificate apostilled? Order a certified copy from the county Clerk of District Court, then send it to the Secretary of State.
+
+Short answer: Getting a Montana marriage certificate apostilled takes two offices, and the state vital records office does not issue marriage certificates : The Clerk of District Court in the Montana county where your marriage license was purchased issues the certified marriage certificate. The Montana Secretary of State attaches the universal apostille/authentication certificate.
+
+Key facts:
+- Montana Vital Records does not issue certified marriage certificates, but it maintains a statewide index back to 1943 and can perform a search ($10.00 for up to 5 years searched, plus $1.00 for each additional year) to help locate the county where the record is filed. [source: https://dphhs.mt.gov/vitalrecords/MarriageAndDivorce; checked 2026-12-23]
+- The Montana Secretary of State charges $10 per document for an apostille or authentication, regardless of the number of pages. [source: https://sosmt.gov/apostilles-authentications/apostilles/; checked 2026-12-23]
+
+FAQ:
+Q: Can I get a certified Montana marriage certificate from the state Vital Records office?
+A: No. Montana DPHHS Vital Records does not issue certified marriage certificates; only the Clerk of District Court in the county where the license was purchased can issue one.
+Q: What if my Montana marriage certificate is more than five years old?
+A: The Montana Secretary of State recommends ordering a fresh certified copy if your marriage certificate was issued more than five years ago.
+Q: How much does a Montana marriage certificate apostille cost?
+A: County Clerk of District Court copy fees vary by county, and the Montana Secretary of State charges the per-document apostille fee listed above.
+Q: Do I need to notarize a Montana marriage certificate before sending it for an apostille?
+A: No. The Secretary of State directly verifies the original signature of the Clerk of District Court.
+
+Official sources cited: https://dphhs.mt.gov/vitalrecords/MarriageAndDivorce, https://sosmt.gov/apostilles-authentications/apostilles/
 
 
 ---
@@ -1639,6 +1693,33 @@ Official sources cited: https://dhhs.ne.gov/Pages/Vital-Records.aspx, https://pu
 
 ---
 
+## Nebraska marriage certificate apostille: office, fee, steps
+
+URL: https://paperabroad.com/guides/nebraska-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need a Nebraska marriage certificate apostilled? Order a certified copy from Nebraska DHHS Vital Records, then submit it to the Secretary of State.
+
+Short answer: Getting a Nebraska marriage certificate apostilled takes two state offices in Lincoln: The Nebraska Department of Health and Human Services (DHHS), Office of Vital Records issues certified marriage certificates (for older pre-statewide marriages, contact the county where the license was filed). The Nebraska Secretary of State attaches the apostille.
+
+Key facts:
+- Nebraska DHHS Office of Vital Records charges a non-refundable search fee of $16.00 for each certified marriage certificate, by mail (Vital Records, P.O. Box 95065, Lincoln, NE 68509-5065) or in person at 301 Centennial Mall South, First Floor, Lincoln, NE 68509. [source: https://dhhs.ne.gov/Pages/Vital-Records-Service-Options.aspx; checked 2026-12-23]
+- The Nebraska Secretary of State charges $10 per document for an Apostille or Authentication, regardless of the number of pages. [source: https://sos.nebraska.gov/business-services/apostilles-and-authentications; checked 2026-12-23]
+
+FAQ:
+Q: How far back do Nebraska state marriage records go?
+A: Nebraska DHHS Office of Vital Records holds marriage records starting in nineteen oh-nine. For earlier marriages, contact the county where the license was filed.
+Q: How much does a Nebraska marriage certificate apostille cost?
+A: DHHS charges the per-certificate fee listed above, and the Secretary of State charges the per-document apostille fee listed above.
+Q: Do I need to notarize my Nebraska marriage certificate?
+A: No. Order an original certified copy from Nebraska Vital Records (or the issuing county clerk) and send it directly to the Secretary of State.
+Q: What happens if I send the wrong payment to the Nebraska Secretary of State?
+A: The office states that overpayments or underpayments will delay processing and may cause the documents to be returned unprocessed.
+
+Official sources cited: https://dhhs.ne.gov/Pages/Vital-Records-Family-History.aspx, https://dhhs.ne.gov/Pages/Vital-Records.aspx, https://dhhs.ne.gov/Pages/Vital-Records-Service-Options.aspx, https://sos.nebraska.gov/business-services/apostilles-and-authentications
+
+
+---
+
 ## Nevada birth certificate apostille: which office, fee, turnaround
 
 URL: https://paperabroad.com/guides/nevada-birth-certificate-apostille/
@@ -1667,6 +1748,34 @@ Q: Can Nevada apostille a birth certificate from another state?
 A: No. Only the state that issued the birth certificate can apostille it.
 
 Official sources cited: https://www.nvsos.gov/businesses/apostille/fees, https://www.nvsos.gov/sos/businesses/apostille, https://www.dpbh.nv.gov/programs/birth-death-marriage-divorce-records/
+
+
+---
+
+## Nevada marriage certificate apostille: office, fee, steps
+
+URL: https://paperabroad.com/guides/nevada-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need a Nevada marriage certificate apostilled? Order a certified copy from the County Recorder where the license was bought, then send to Nevada SOS.
+
+Short answer: Getting a Nevada marriage certificate apostilled takes two offices, and Nevada's state Vital Records office does not issue certified marriage certificates : The County Recorder in the Nevada county where your marriage license was purchased (such as Clark County for Las Vegas or Washoe County for Reno) issues the certified marriage certificate. The Nevada Secretary of State attaches the apostille.
+
+Key facts:
+- The Nevada Office of Vital Records does not issue certified marriage certificates; it can only perform a verification search for marriages occurring after 1968 until September 2005 for $10.00 per name searched. [source: https://www.dpbh.nv.gov/programs/birth-death-marriage-divorce-records/marriage-and-divorce-records-home/; checked 2026-12-23]
+- The Nevada Secretary of State charges $20.00 per document for an Apostille or Certification, and regular processing takes approximately 2 weeks. [source: https://www.nvsos.gov/businesses/apostille/fees; checked 2026-12-23]
+- Nevada Secretary of State offers expedited apostille processing in addition to the $20.00 base fee: 24-hour expedite is $75 per official authenticated through December 31, 2026 (increasing to $125 on January 1, 2027), 4-hour expedite ($125) is discontinued January 1, 2027, 2-hour expedite is $500, and 1-hour expedite is $1,000. [source: https://www.nvsos.gov/businesses/apostille/fees; checked 2026-12-23]
+
+FAQ:
+Q: Can I get a Nevada marriage certificate from the state Vital Records office in Carson City?
+A: No. Nevada marriage certificates are issued only by the County Recorder in the county where the marriage license was purchased.
+Q: How do I apostille a Las Vegas marriage certificate?
+A: Order a certified copy of your marriage certificate from the Clark County Recorder, then submit that certified copy to the Nevada Secretary of State for the apostille.
+Q: How much does a Nevada marriage certificate apostille cost?
+A: County Recorder copy fees vary by county, and the Nevada Secretary of State charges the per-document apostille fee listed above (plus optional expedite fees if needed).
+Q: Can I apostille the decorative certificate from my Nevada wedding chapel?
+A: No. You must use an official certified copy issued by the County Recorder.
+
+Official sources cited: https://www.dpbh.nv.gov/programs/birth-death-marriage-divorce-records/marriage-and-divorce-records-home/, https://www.nvsos.gov/businesses/apostille/fees, https://www.nvsos.gov/businesses/apostille
 
 
 ---
@@ -1702,6 +1811,33 @@ Q: Is the birth certificate site I found online the official one?
 A: Check it against the Division of Vital Records Administration's own pages before you pay. Our guide to official vs. third-party sites for birth certificates explains how.
 
 Official sources cited: https://www.sos.nh.gov/apostilles-and-certificates, https://www.sos.nh.gov/vital-records-0/purchasing-correcting-vital-records/request-certificates, https://www.sos.nh.gov/vital-records-0, https://www.sos.nh.gov/vital-records-0/faqs, https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/apostille-request-form.pdf
+
+
+---
+
+## New Hampshire marriage certificate apostille: office, steps
+
+URL: https://paperabroad.com/guides/new-hampshire-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need a New Hampshire marriage certificate apostilled? Request a certified copy from DVRA or a city or town clerk, then submit to the Secretary of State.
+
+Short answer: Getting a New Hampshire marriage certificate apostilled involves offices inside the New Hampshire Department of State: The Division of Vital Records Administration (DVRA) or any New Hampshire city or town clerk issues a certified marriage certificate. The New Hampshire Secretary of State in Concord attaches the apostille.
+
+Key facts:
+- The New Hampshire vital record fee is $15 for the first certified copy (payable whether or not a record is found, plus any credit card fee) and $10 for each additional copy of the same record issued at the same time. [source: https://www.sos.nh.gov/vital-records-0/purchasing-correcting-vital-records/request-certificates; checked 2026-12-23] [note: read from the Wayback Machine snapshot of 2026-11-09 because sos.nh.gov blocked our automated check; check the live page]
+- The New Hampshire Secretary of State charges $10 per document for an apostille or certificate, payable in cash or by check made payable to the State of New Hampshire. [source: https://www.sos.nh.gov/apostilles-and-certificates; checked 2026-12-23] [note: read from the Wayback Machine snapshot of 2025-07-03 because sos.nh.gov blocked our automated check; check the live page]
+
+FAQ:
+Q: Where do I get a New Hampshire marriage certificate for an apostille?
+A: You can request a certified copy from the Division of Vital Records Administration (DVRA) or from any New Hampshire city or town clerk. Tell the clerk the copy is for an apostille.
+Q: How much does a New Hampshire marriage certificate apostille cost?
+A: The official vital record fee and the Secretary of State per-document apostille fee are listed above; confirm current amounts on sos.nh.gov before mailing.
+Q: Can I get a New Hampshire apostille in person?
+A: Yes. The Secretary of State's Office at the New Hampshire State House in Concord accepts walk-in requests during posted weekday hours.
+Q: Can I photocopy my New Hampshire marriage certificate and have it notarized?
+A: No. New Hampshire law prohibits photocopying vital records; always submit an original certified copy issued by DVRA or a city/town clerk.
+
+Official sources cited: https://www.sos.nh.gov/vital-records-0/purchasing-correcting-vital-records/request-certificates, https://www.sos.nh.gov/vital-records-0, https://www.sos.nh.gov/apostilles-and-certificates
 
 
 ---
@@ -1797,6 +1933,32 @@ Q: Can I apostille an out-of-state certificate in New Mexico?
 A: Use the state that issued the record. Find its office in our directory .
 
 Official sources cited: https://www.nmhealth.org/about/erd/bvrhs/vrp/birth/, https://www.nmhealth.org/about/erd/bvrhs/vrp/, https://www.sos.nm.gov/notary-and-apostille/apostille-authentications/
+
+
+---
+
+## New Mexico marriage certificate apostille: office, fee, steps
+
+URL: https://paperabroad.com/guides/new-mexico-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need a New Mexico marriage certificate apostilled? Get a certified copy from the County Clerk who issued the license, then send to the Secretary of State.
+
+Short answer: Getting a New Mexico marriage certificate apostilled takes two offices, and marriage certificates are issued at the county level : The County Clerk in the New Mexico county where your marriage license was issued and recorded provides the certified copy. The New Mexico Secretary of State in Santa Fe attaches the apostille.
+
+Key facts:
+- The statutory fee for a New Mexico apostille or Certificate of Appointment is $3.00 per document. [source: https://www.sos.nm.gov/notary-and-apostille/apostille-authentications/; checked 2026-12-23]
+
+FAQ:
+Q: Does the New Mexico Bureau of Vital Records issue marriage certificates?
+A: No. Certified copies of New Mexico marriage certificates are issued by the County Clerk in the county where the marriage license was issued and recorded.
+Q: How much does a New Mexico marriage certificate apostille cost?
+A: County Clerk copy fees vary by county, and the New Mexico Secretary of State charges the statutory per-document apostille fee listed above.
+Q: Do I need to notarize my New Mexico marriage certificate?
+A: No. The Secretary of State directly authenticates the signature of the New Mexico County Clerk who certified the record.
+Q: What if my destination country is not in the Hague Convention?
+A: Name the destination country on your request so the Secretary of State issues a Certificate of Appointment instead of an Apostille.
+
+Official sources cited: https://www.sos.nm.gov/notary-and-apostille/apostille-authentications/
 
 
 ---
@@ -1992,6 +2154,32 @@ Official sources cited: https://www.hhs.nd.gov/vital/birth, https://www.hhs.nd.g
 
 ---
 
+## North Dakota marriage certificate apostille: office, steps
+
+URL: https://paperabroad.com/guides/north-dakota-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need a North Dakota marriage certificate apostilled? Order a certified copy from the issuing county, then submit to the Secretary of State in Bismarck.
+
+Short answer: Getting a North Dakota marriage certificate apostilled takes two offices, and marriage certificates are issued only by the county : The county office (County Recorder, Clerk of Court, or County Treasurer, depending on the county) where your marriage license was originally purchased and filed issues the certified marriage certificate. The North Dakota Secretary of State in Bismarck attaches the apostille.
+
+Key facts:
+- The North Dakota Secretary of State charges $10 per authentication plus $5 per record search (one record search fee per unique official or notary signature being authenticated). [source: https://www.sos.nd.gov/notary-apostille/apostille-and-certification; checked 2026-12-23]
+
+FAQ:
+Q: Can I order a North Dakota marriage certificate from the state Vital Records office?
+A: No. All certified copies of North Dakota marriage records must be obtained from the county where the license was originally purchased and filed.
+Q: How much does a North Dakota marriage certificate apostille cost?
+A: County copy fees vary by county. The North Dakota Secretary of State charges the per-authentication fee plus the per-official-signature record search fee listed above.
+Q: Can the North Dakota Secretary of State check my marriage certificate before I mail it?
+A: Yes. The Secretary of State recommends emailing your document and contact information to sosnotary@nd.gov for pre-review before mailing the originals.
+Q: Do I need to notarize my county-certified marriage certificate?
+A: No. Submit the original certified copy issued by the county office directly to the Secretary of State.
+
+Official sources cited: https://www.hhs.nd.gov/vital/marriage, https://www.sos.nd.gov/notary-apostille/apostille-and-certification
+
+
+---
+
 ## Is that birth certificate site legit? Official offices vs. VitalChek vs. third-party sites
 
 URL: https://paperabroad.com/guides/official-vs-third-party-sites-for-birth-certificates/
@@ -2120,6 +2308,32 @@ Official sources cited: https://oklahoma.gov/sos/businesses/business-services/ap
 
 ---
 
+## Oklahoma marriage certificate apostille: office, fee, steps
+
+URL: https://paperabroad.com/guides/oklahoma-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need an Oklahoma marriage certificate apostilled? Order a County Court Clerk copy dated within the past year, then submit to the Secretary of State.
+
+Short answer: Getting an Oklahoma marriage certificate apostilled takes two offices, and Oklahoma enforces a strict recent-issue rule : The County Court Clerk in the Oklahoma county where your marriage license was issued provides a certified copy — and it must be dated within the past year . The Oklahoma Secretary of State in Oklahoma City attaches the apostille.
+
+Key facts:
+- The Oklahoma Secretary of State's statutory fee for an Apostille is $25.00 per certified document ($10.00 per Apostille for international adoption proceedings), and the statutory fee for a non-Hague Authentication is $20.00 per document. [source: https://oklahoma.gov/sos/businesses/business-services/apostilles.html; checked 2026-12-23]
+
+FAQ:
+Q: Can I apostille an Oklahoma marriage certificate I got several years ago?
+A: No. The Oklahoma Secretary of State requires marriage licenses and court-certified documents to be dated within the past year. Order a fresh certified copy from the County Court Clerk first.
+Q: Where do I get a certified copy of an Oklahoma marriage certificate?
+A: From the County Court Clerk in the Oklahoma county where the marriage license was issued.
+Q: How much does an Oklahoma marriage certificate apostille cost?
+A: County Court Clerk copy fees vary by county, and the Oklahoma Secretary of State charges the statutory Apostille or Authentication fee listed above.
+Q: Can I pay the Oklahoma Secretary of State with a personal check?
+A: No. Mail requests must be paid by cashier's check, money order, or business check payable to the Oklahoma Secretary of State.
+
+Official sources cited: https://oklahoma.gov/sos/businesses/business-services/apostilles.html
+
+
+---
+
 ## Oregon birth certificate apostille: which office, fee, turnaround
 
 URL: https://paperabroad.com/guides/oregon-birth-certificate-apostille/
@@ -2149,6 +2363,33 @@ Q: Can Oregon apostille a birth certificate from another state?
 A: No. Each state only apostilles records issued in that state.
 
 Official sources cited: https://sos.oregon.gov/business/pages/how-to-get-authentication-apostille.aspx, https://www.oregon.gov/oha/ph/birthdeathcertificates/pages/vitalrecordsfees.aspx, https://sos.oregon.gov/business/pages/delivery-options.aspx
+
+
+---
+
+## Oregon marriage certificate apostille: office, fee, steps
+
+URL: https://paperabroad.com/guides/oregon-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need an Oregon marriage certificate apostilled? Order a certified copy from Oregon Health Authority or the county, then send to the Secretary of State.
+
+Short answer: Getting an Oregon marriage certificate apostilled takes two offices: The Oregon Health Authority (OHA) Center for Health Statistics (or the issuing Oregon county , if the county clerk's printed name is on the certification) issues an original certified marriage certificate. The Oregon Secretary of State Corporation Division in Salem attaches the apostille.
+
+Key facts:
+- Oregon Health Authority charges a $25.00 nonrefundable initial record search fee (which includes the first certified marriage certificate) and $25.00 for each additional certified copy ordered; optional online/phone orders through VitalChek add a $7.00 expedite fee and a $15.50 VitalChek vendor and ID verification fee ($47.50 total for the first certificate). [source: https://www.oregon.gov/oha/ph/birthdeathcertificates/pages/vitalrecordsfees.aspx; checked 2026-12-23]
+- The Oregon Secretary of State charges $10 for each apostille or authentication; each document requires its own apostille, though one Request for Authentication Form can cover multiple documents. [source: https://sos.oregon.gov/business/pages/how-to-get-authentication-apostille.aspx; checked 2026-12-23]
+
+FAQ:
+Q: Can I apostille an Oregon marriage certificate issued by a county?
+A: Yes, provided it is an original certified copy and includes the printed name of the clerk certifying the copy.
+Q: How much does an Oregon marriage certificate apostille cost?
+A: OHA charges the official search/certificate fee listed above, and the Oregon Secretary of State charges the per-document apostille fee listed above.
+Q: Who is allowed to order a recent Oregon marriage certificate?
+A: Oregon restricts access to marriage records for half a century after the marriage date; eligible applicants (such as spouses and immediate relatives) must be adults and provide proof of ID and eligibility.
+Q: Can I send a photocopy of my Oregon marriage certificate?
+A: No. The Secretary of State only authenticates original certified copies.
+
+Official sources cited: https://sos.oregon.gov/business/pages/how-to-get-authentication-apostille.aspx, https://www.oregon.gov/oha/ph/birthdeathcertificates/pages/ordermarriagecertificate.aspx, https://www.oregon.gov/oha/ph/birthdeathcertificates/pages/vitalrecordsfees.aspx
 
 
 ---
@@ -2279,6 +2520,34 @@ Official sources cited: https://health.ri.gov/records, https://health.ri.gov/vit
 
 ---
 
+## Rhode Island marriage certificate apostille: office, steps
+
+URL: https://paperabroad.com/guides/rhode-island-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need a Rhode Island marriage certificate apostilled? Order from State Vital Records (city or town copies cannot be apostilled), then send to SOS.
+
+Short answer: Getting a Rhode Island marriage certificate apostilled takes two state offices, and city or town clerk copies are not accepted : The Rhode Island Department of Health (RIDOH), Center for Vital Records (State Office in Cranston) issues the certified marriage certificate — vital records issued by a city or town cannot be apostilled . The Rhode Island Department of State in Providence attaches the apostille.
+
+Key facts:
+- At the RIDOH Center for Vital Records in Cranston, certified copies cost $22 for the first copy in person ($25 for the first copy by mail) and $18 for each extra copy purchased the same day, with optional rush service for an extra $7; a search of one name for two consecutive years is included ($2 per additional year searched). [source: https://health.ri.gov/vital-records/requesting-vital-record-state; checked 2026-12-23]
+- The Rhode Island Department of State requires documents with an original signature and/or seal, a completed request form, and $5 per document payable by check or money order to RI Department of State (do not send cash by mail). [source: https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles/GetApostille/SubmissionProcess; checked 2026-12-23]
+- Submit your document, fee, and request form in person or by mail to RI Department of State, Business Services Division/Apostille, 148 West River Street, Providence, RI 02904; legalization requests are processed within 3-5 business days of receipt and returned by USPS first-class mail unless you enclose a prepaid DHL, FedEx, or UPS label. [source: https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles/GetApostille/SubmissionProcess; checked 2026-12-23]
+
+FAQ:
+Q: Can I apostille a Rhode Island marriage certificate issued by a city or town clerk?
+A: No. The Rhode Island Department of Health explicitly states that vital records issued by a city or town cannot be apostilled; you must order from the State Office of Vital Records in Cranston.
+Q: How much does a Rhode Island marriage certificate apostille cost?
+A: RIDOH charges the in-person or mail vital record fee listed above, and the Rhode Island Department of State charges the per-document apostille fee listed above.
+Q: How long does a Rhode Island apostille take?
+A: The Rhode Island Department of State lists a turnaround of a few business days from receipt (exact figure above) and provides online status tracking.
+Q: Can RIDOH send my marriage certificate straight to the Secretary of State?
+A: Yes. You can ask the RI Department of Health to forward the vital record directly to the RI Department of State for legalization; email notaries@sos.ri.gov for instructions.
+
+Official sources cited: https://health.ri.gov/vital-records, https://health.ri.gov/vital-records/requesting-vital-record-state, https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles/GetApostille/SubmissionProcess
+
+
+---
+
 ## South Carolina birth certificate apostille: which office, fee, turnaround
 
 URL: https://paperabroad.com/guides/south-carolina-birth-certificate-apostille/
@@ -2312,6 +2581,34 @@ Official sources cited: https://dph.sc.gov/public/vital-records/birth-certificat
 
 ---
 
+## South Carolina marriage certificate apostille: office, steps
+
+URL: https://paperabroad.com/guides/south-carolina-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need a South Carolina marriage certificate apostilled? Order from SC DPH Vital Records or the county Probate Court, then send to the Secretary of State.
+
+Short answer: Getting a South Carolina marriage certificate apostilled takes two offices, and the year of your marriage determines which office holds the record : The South Carolina Department of Public Health (DPH), Vital Records Division (formerly DHEC) issues certified marriage certificates for mid-twentieth-century through recent state-indexed years, while the County Probate Court that issued the marriage license covers earlier and newest marriages (and is also accepted by the Secretary of State). The South Carolina Secretary of State in Columbia attaches the apostille.
+
+Key facts:
+- South Carolina DPH charges a $12 nonrefundable records search fee per record (which includes 1 certified copy if found), or $17 for an expedited records search (plus $3 for each additional copy; VitalChek online orders add a $12.85 vendor fee). [source: https://dph.sc.gov/public/vital-records/about-vital-records/fees-vital-records-birth-death-etc; checked 2026-12-23]
+- The South Carolina Secretary of State charges $5.00 for each document, payable by personal or company check, money order made payable to the Secretary of State's Office, or cash. [source: https://sos.sc.gov/services-and-filings/apostilles; checked 2026-12-23]
+- Submit the South Carolina Authentication Cover Letter, the certified vital record, a self-addressed stamped return envelope, and $5.00 per document by mail, UPS/FedEx, or hand delivery (8:30 a.m. to 4:30 p.m.) to SC Secretary of State's Office, Attn: Authentications, 1205 Pendleton Street, Suite 525, Columbia, SC 29201. [source: https://sos.sc.gov/services-and-filings/apostilles; checked 2026-12-23]
+
+FAQ:
+Q: Can I apostille a South Carolina marriage certificate from a County Probate Court?
+A: Yes. The South Carolina Secretary of State explicitly accepts certified copies of marriage licenses from either the County Probate Court or the State Vital Records Division.
+Q: What years of marriage records does South Carolina State Vital Records hold?
+A: SC DPH Vital Records holds records for the date window listed above; for earlier or more recent marriages, order from the County Probate Court that issued the license.
+Q: How much does a South Carolina marriage certificate apostille cost?
+A: SC DPH charges the standard or expedited search fee listed above (county Probate Court fees vary), and the Secretary of State charges the per-document apostille fee listed above.
+Q: Can I submit a South Carolina apostille request in person?
+A: Yes. Hand delivery is accepted at the Secretary of State's Office in Columbia during posted weekday hours.
+
+Official sources cited: https://dph.sc.gov/public/vital-records/marriage-certificates, https://sos.sc.gov/services-and-filings/apostilles/certification-vital-records, https://dph.sc.gov/public/vital-records/about-vital-records/fees-vital-records-birth-death-etc, https://sos.sc.gov/services-and-filings/apostilles
+
+
+---
+
 ## South Dakota birth certificate apostille: which office, fee, turnaround
 
 URL: https://paperabroad.com/guides/south-dakota-birth-certificate-apostille/
@@ -2341,6 +2638,33 @@ Q: Can South Dakota apostille a birth certificate from another state?
 A: No. Documents issued by other states or the federal government must be authenticated by the issuing jurisdiction.
 
 Official sources cited: https://sdsos.gov/general-services/apostilles-authentications.aspx, https://doh.sd.gov/licensing-and-records/vital-records/order-vital-records/, https://doh.sd.gov/licensing-and-records/vital-records/order-vital-records/vital-records-fees/
+
+
+---
+
+## South Dakota marriage certificate apostille: office, steps
+
+URL: https://paperabroad.com/guides/south-dakota-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need a South Dakota marriage certificate apostilled? Order a certified copy from SD DOH or a County Register of Deeds, then send to Secretary of State.
+
+Short answer: Getting a South Dakota marriage certificate apostilled takes two offices: The South Dakota Department of Health (DOH), Office of Vital Records — or any South Dakota County Register of Deeds — issues a certified marriage certificate. The South Dakota Secretary of State in Pierre attaches the apostille.
+
+Key facts:
+- The South Dakota Department of Health charges a nonrefundable $15.00 search fee per certified copy of a marriage record (online and phone orders add an $11.50 expedite fee). [source: https://doh.sd.gov/licensing-and-records/vital-records/order-vital-records/vital-records-fees/; checked 2026-12-23]
+- The South Dakota Secretary of State charges a processing fee of $25.00 per document, payable by check or money order to the Secretary of State, cash, or major credit cards written on a U.S. bank. [source: https://sdsos.gov/general-services/apostilles-authentications.aspx; checked 2026-12-23]
+
+FAQ:
+Q: Can I get a South Dakota marriage certificate from a County Register of Deeds?
+A: Yes. Both the State Office of Vital Records and South Dakota County Registers of Deeds issue certified copies of standard marriage records filed since statewide registration began.
+Q: How much does a South Dakota marriage certificate apostille cost?
+A: The state vital record fee and the South Dakota Secretary of State per-document apostille fee are listed above.
+Q: Can a South Dakota notary certify a copy of my marriage certificate for an apostille?
+A: No. The South Dakota Secretary of State explicitly prohibits notary "true copy" certifications of marriage certificates and other vital records.
+Q: What is the difference between a certified copy and an informational copy in South Dakota?
+A: Only a certified copy bearing an original agency seal and signature is valid for legal use and eligible for an apostille; informational copies cannot be apostilled.
+
+Official sources cited: https://doh.sd.gov/licensing-and-records/vital-records/genealogy-resources/, https://doh.sd.gov/licensing-and-records/vital-records/order-vital-records/vital-records-fees/, https://sdsos.gov/general-services/apostilles-authentications.aspx
 
 
 ---
@@ -2531,6 +2855,34 @@ Official sources cited: https://www.tn.gov/content/dam/tn/health/pdf/PH-1654-App
 
 ---
 
+## Tennessee marriage certificate apostille: office, fee, steps
+
+URL: https://paperabroad.com/guides/tennessee-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need a Tennessee marriage certificate apostilled? Order from TN Office of Vital Records (or County Clerk for older records), then send to Tennessee SOS.
+
+Short answer: Getting a Tennessee marriage certificate apostilled takes two state offices in Nashville — and Tennessee Vital Records can forward your new copy directly to the Secretary of State : The Tennessee Department of Health, Office of Vital Records issues certified marriage certificates for the past half-century (older records come from the County Clerk where the license was obtained or the Tennessee State Library and Archives). The Tennessee Secretary of State attaches the apostille.
+
+Key facts:
+- The Tennessee Office of Vital Records holds marriage records for the past 50 years and charges a nonrefundable $15.00 search fee (which includes one certified copy if located); records over 50 years old are available from the County Clerk's office where the license was obtained and may be available from the Tennessee State Library and Archives. [source: https://www.tn.gov/content/dam/tn/health/pdf/PH-1670-Application-For-Certified-Copy-of-Certificate-of-Marriage.pdf; checked 2026-12-23]
+- If you do not yet have a certified copy, you can apply to the Tennessee Office of Vital Records for both the certified copy and the apostille by enclosing one check payable to Tennessee Office of Vital Records for the certificates and a second check ($2.00 per document) payable to the Tennessee Secretary of State; Vital Records will forward your certified copies, check, and request directly to the Secretary of State. [source: https://vitalrecords.tn.gov/hc/en-us/articles/36324720552979-I-have-been-told-that-I-need-to-get-an-apostille-on-my-certificate-How-do-I-do-that; checked 2026-12-23]
+- The Tennessee Secretary of State charges a filing fee of $2.00 for each Apostille or Authentication (Form SS-4504), payable by check, cashier's check, or money order made payable to the Tennessee Secretary of State. [source: https://sos.tn.gov/businesses/services/business-forms-fees; checked 2026-12-23]
+
+FAQ:
+Q: Can Tennessee Vital Records send my marriage certificate directly to the Secretary of State for an apostille?
+A: Yes. Include one check payable to Tennessee Office of Vital Records for the certified copy and a second check payable to Tennessee Secretary of State for the apostille, and Vital Records will forward the packet for you.
+Q: How far back do Tennessee state marriage records go?
+A: The Tennessee Office of Vital Records holds marriage records for the past half-century (exact period above); older records are held by the County Clerk where the license was obtained and may also be at the Tennessee State Library and Archives.
+Q: How much does a Tennessee marriage certificate apostille cost?
+A: The state Vital Records fee and the Tennessee Secretary of State per-document apostille fee are listed above.
+Q: Do I need to notarize a Tennessee marriage certificate signed by the State Registrar?
+A: No. State Registrar-signed marriage certificates go directly to the Tennessee Secretary of State without notarization.
+
+Official sources cited: https://www.tn.gov/content/dam/tn/health/pdf/PH-1670-Application-For-Certified-Copy-of-Certificate-of-Marriage.pdf, https://vitalrecords.tn.gov/hc/en-us/articles/36324720552979-I-have-been-told-that-I-need-to-get-an-apostille-on-my-certificate-How-do-I-do-that, https://sharetngov.tnsosfiles.com/sos/bus_svc/apostillesFAQs.htm, https://sos.tn.gov/businesses/services/business-forms-fees
+
+
+---
+
 ## Texas birth certificate apostille: which office, fee, turnaround
 
 URL: https://paperabroad.com/guides/texas-birth-certificate-apostille/
@@ -2614,6 +2966,121 @@ Q: Are translation rules different if I apply at a comune in Italy?
 A: Yes, comuni tend to be stricter. The Comune di Conselice says translations must be declared to conform to the foreign-language original either by the Italian consular authority, by a translation sworn before a court in Italy, or by an official translator if one exists in the country of origin.
 
 Official sources cited: https://consboston.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/jure-sanguinis-citizenship-for-descent/, https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/, https://conslosangeles.esteri.it/wp-content/uploads/2026/05/CHECK-LIST-1-ENG-v.-29.05.2026.pdf, https://conssanfrancisco.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/citizenship-by-descent-iure-sanguinis/, https://conshouston.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/cittadinanza-per-discendenza/, https://conschicago.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-italiano/traduzione-e-legalizzazione-dei-documenti/, https://consdetroit.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/cittadinanza-per-discendenza-familiare/, https://consboston.esteri.it/wp-content/uploads/2023/08/jsnaturalization.pdf, https://conslosangeles.esteri.it/wp-content/uploads/2025/01/TABLE-1-NATURALIZATION-DOCUMENTATION.pdf, https://consfiladelfia.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/traduzione-e-legalizzazione-dei-documenti/, https://consboston.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-italiano/altri-servizi-2/traduzione-e-legalizzazione-dei-documenti/, https://consmiami.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-italiano/altri-servizi/translators-list/, https://www.comune.conselice.ra.it/Servizi/Ottenere-il-riconoscimento-della-cittadinanza-italiana-iure-sanguinis
+
+
+---
+
+## US Apostille Fee Index (December 2026 Edition)
+
+URL: https://paperabroad.com/guides/us-apostille-fee-index/
+Last fact check: 2026-12-23
+Summary: Sortable index of official certified birth certificate fees, apostille fees, and combined totals across every US state and DC, with CSV download.
+
+Short answer: This index compiles the official government fee for a certified birth certificate and the official state apostille fee across every US state and the District of Columbia, calculated directly from our dated state-guide source tags. Every figure links to the official government page it came from, and you can sort the table or download the full dataset as a CSV.
+
+Key facts:
+- The fee to search for an Alabama birth certificate is $15.00, which includes one certified copy of the record or a Certificate of Failure to Find; additional copies of the same record ordered at the same time are $6.00 each, and there is an additional fee of $15.00 to expedite a request. [source: https://www.alabamapublichealth.gov/vitalrecords/birth-certificates.html; checked 2026-12-23]
+- The Alabama Secretary of State authentication fee is $5.00 per document. [source: https://www.sos.alabama.gov/administrative-services/authentications; checked 2026-12-23]
+- The Alaska Birth Certificate Request Form (Revision 04/2026) lists certified birth certificates at $30 for the first copy and $25 for each additional copy of the same record ordered at the same time (payable by check or money order to Alaska Vital Records Office, credit or debit card, or cash walk-in only). [source: https://health.alaska.gov/media/1oqhawsj/birth_form_v042026.pdf; checked 2026-12-23]
+- Mail the original certified document, a $5.00 fee per certificate (personal check or money order payable to the State of Alaska, or Visa/Mastercard via the credit card payment form), and a note or order form with your contact info, return address, and destination country to Office of the Lt. Governor, Authentications Department, P.O. Box 110015, Juneau, AK 99811. [source: https://ltgov.alaska.gov/notaries-public/authentications-and-apostilles/; checked 2026-12-23]
+- Certificate of Birth Registration: $20.00 [source: https://www.azdhs.gov/director/vital-records/index.php#fee-schedule; checked 2026-12-18]
+- Filing Fee: $3 per document. Checks and money orders can be made out to, "Arizona Secretary of State." Please do not send cash by mail. [source: https://azsos.gov/services/apostille-document-authentication; checked 2026-12-18]
+- An Arkansas birth certificate costs $12.00 for the first copy and $10.00 for each additional copy of the same record ordered at the same time (the $12.00 search fee is non-refundable if no record is found). [source: https://healthy.arkansas.gov/programs-services/certificates-records/order-birth-records/; checked 2026-12-23]
+- The Arkansas Secretary of State charges $10 per document for an Apostille and $5 per document for a non-Hague Certification, with no additional fee to expedite. [source: https://www.sos.arkansas.gov/uploads/bcs/2025_Apostille_brochure-folds.pdf; checked 2026-12-23]
+- Effective January 1, 2026, a certified copy of a California birth record costs $31 per copy. [source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Fees.aspx; checked 2026-12-07]
+- Four items are required: the document, a cover sheet stating the country where it will be used, a check or money order payable to Secretary of State for $20.00 per Apostille, and a self-addressed return envelope. [source: https://www.sos.ca.gov/notary/request-apostille; checked 2026-12-07]
+- Effective January 1, 2026, official Colorado vital records fee schedules list $25.00 for the first certified copy of a birth certificate and $20.00 for each additional certified copy of the same record ordered at the same time. [source: https://la-h-health.colorado.gov/services/vital-statistics; checked 2026-12-23]
+- The Colorado Secretary of State fee schedule and Apostilles & Authentications Request Form (NAUTH) list $5.00 per apostille for mail-in or drop-off service, and $15 per apostille for expedited walk-in service only. [source: https://www.coloradosos.gov/pubs/notary/forms/NAUTH.pdf; checked 2026-12-23]
+- Town-issued Connecticut birth certificates cost $20 per copy, payable by money order to the town (personal checks are not accepted). [source: https://portal.ct.gov/dph/vital-records/how-to-obtain-a-record; checked 2026-12-23]
+- Under Connecticut General Statutes section 3-99a, the Secretary of the State fee for certifying the incumbency of a public official is forty dollars ($40) per document, or fifteen dollars ($15) in connection with the adoption of a child. [source: https://www.cga.ct.gov/current/pub/chap_033.htm; checked 2026-12-23]
+- The Delaware Office of Vital Statistics charges $25.00 per certified copy of a birth certificate, payable by check or money order to the Office of Vital Statistics (if the record is not located, the fee is retained for the search). [source: https://dhss.delaware.gov/wp-content/uploads/sites/12/dph/pdf/birth.pdf; checked 2026-12-23]
+- For personal (non-commercial) use—such as adoptions or dual citizenship—the Division of Corporations discounts its fee to $30.00 total for any documents presented simultaneously, whereas commercial documents are $30.00 per document. [source: https://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication/; checked 2026-12-23]
+- The DC birth certificate fee is $23 (non-refundable search fee that includes one certified copy if found), and because DCVRD does not directly process remote applications, mail, phone (1-877-572-6332), and online orders go through VitalChek with processing fees of $6.00 by mail or $15.95 by phone or online. [source: https://dchealth.dc.gov/service/vital-records; checked 2026-12-23]
+- ONCA charges $15 per document authenticated—the same price by mail and walk-in—payable by credit card (American Express, Mastercard, Visa), check, or money order payable to "DC Treasurer" from a U.S. financial institution in U.S. dollars for the exact amount. [source: https://os.dc.gov/service/authentications; checked 2026-12-23]
+- The fee is $10.00 per document; it is $20.00 per document for documents certified by any Clerk of the Court for any county in Florida. [source: https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/; checked 2026-12-07]
+- Birth certificates cost $25.00, plus $5.00 for each additional copy. [source: https://dph.georgia.gov/ways-request-vital-record/fees; checked 2026-12-07]
+- Apostille fees are $3.00 per document. [source: https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information; checked 2026-12-07]
+- For each application requesting copies, fees for certified copies of birth and marriage certificates are as follows: $10.00 First Copy $4.00 Each Additional Copy $2.50 General Administration Fee (for up to 5 copies) [source: https://health.hawaii.gov/vitalrecords/birth-marriage-certificates/; checked 2026-12-23]
+- $3.00 per document in the form of a money order, cash, or a cashier's check. If you pre-paid online, do not send additional payment. [source: https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/; checked 2026-12-23]
+- Copies of certificates are $16 each. [source: https://healthandwelfare.idaho.gov/services-programs/birth-marriage-death-records/processing-times-and-fees; checked 2026-12-23]
+- You must send the Apostille/Authentication Request form, plus a statutory fee of $10.00 per document that you wish to have apostilled or authenticated. Checks or money orders must be made payable to "Secretary of State". You may also pay by credit card. [source: https://sos.idaho.gov/apostille/; checked 2026-12-23]
+- IDPH's ordering page lists $10 for a certified copy with the listed items (name, date of birth, sex, place of birth, parents' details, file date, date issued and State File number), $15 for a certified copy with information collected at the time of birth, and $2 for each additional copy requested at the same time. [source: https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html; checked 2026-12-07]
+- The fee is $2 for each Apostille or Certificate, paid by one check or money order payable to the Illinois Secretary of State for the total amount. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
+- The Indiana Department of Health charges $10.00 for the first certified birth certificate and $4.00 for each additional copy in the same order (non-refundable; checks payable to the Indiana Department of Health). [source: https://www.in.gov/health/vital-records/order-now/; checked 2026-12-23]
+- While the Indiana Secretary of State's general authentication filing fee is $2.00 per document, birth and death certificates, adoption documents, and student transcripts and diplomas do not require a filing fee ($0.00). [source: https://www.in.gov/sos/business/Apostilleauthentication/; checked 2026-12-23]
+- At both the county and state level in Iowa, a non-refundable fee of $20.00 is required for each birth record search, which includes one certified copy if the record is found. [source: https://hhs.iowa.gov/family-community/vital-records; checked 2026-12-23]
+- The Iowa Secretary of State charges $5.00 per apostille or certification, payable by check (to Iowa Secretary of State) or Visa, MasterCard, American Express, or Discover; do not mail cash. [source: https://sos.iowa.gov/business/pdf/APCERT.pdf; checked 2026-12-23]
+- The cost is $20 for the first copy and $20 for each additional copy of the same record ordered at the same time. [source: https://www.kdhe.ks.gov/1188/Regular-Priority-Mail; checked 2026-12-23] [note: read on KDHE's own copy of this page at coronavirus.kdheks.gov because kdhe.ks.gov blocked our automated check]
+- Payment of $10.00 for each document for which an apostille or authentication is needed. [source: https://sos.ks.gov/general-services/apostilles-authentications.html; checked 2026-12-23]
+- A Kentucky birth certificate costs $10 US per certificate (non-refundable search fee). [source: https://chfs.ky.gov/agencies/dph/dehp/vsb/pages/purchase.aspx; checked 2026-12-23]
+- The Kentucky Secretary of State apostille or authentication fee is $5 per document for both mail-in and walk-in requests. [source: https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx; checked 2026-12-23]
+- A certified long-form Louisiana birth certificate from Vital Records costs $15.00 per copy, a short-form birth card is $9.00, and a long-form plus birth card pair is $24.00. [source: https://ldh.la.gov/page/691; checked 2026-12-23]
+- A $0.50 state charge must be added to each mail-in or VitalChek order, and internet, phone, or kiosk orders placed through VitalChek are subject to an additional Security Fee. [source: https://ldh.la.gov/page/691; checked 2026-12-23]
+- The Louisiana Secretary of State apostille or authentication fee is $20 per document, reduced to $10 per document if the content is related to an adoption (corroborating evidence may be required). [source: https://www.sos.la.gov/certifications/apostilles-authentications; checked 2026-12-23]
+- Certificate Fee $15.00 per certificate, $6.00 for each additional copy ordered at the same time. [source: https://www.maine.gov/dhhs/mecdc/vital-records/request-documents; checked 2026-12-23]
+- Fee: The cost is $10.00 per special certification made payable to the Secretary of State in U.S. funds. [source: https://www.maine.gov/sos/corporations-commissions/authentications-and-apostilles; checked 2026-12-23]
+- The Maryland Division of Vital Records charges $10.00 for a certified birth certificate; online orders carry an additional $13.00 Internet surcharge and an optional $20.00 expedited shipping fee. [source: https://health.maryland.gov/vsa/Pages/fees.aspx; checked 2026-12-23]
+- The Maryland Secretary of State charges $5 per document, payable by U.S. check or U.S. money order made out to the Secretary of State when filing by mail. [source: https://sos.maryland.gov/Certifications/Pages/default.aspx; checked 2026-12-23]
+- Certifications and apostilles cost six dollars ($6.00) per document to be certified. [source: https://www.sec.state.ma.us/divisions/commissions/apostilles.htm; checked 2026-12-18]
+- A standard Michigan vital record search fee is $34, plus a $14 online processing fee if ordered online through VitalChek; seniors age 65 or older applying for their own birth record pay a reduced fee of $14.00 for one certified copy. [source: https://www.michigan.gov/mdhhs/doing-business/vitalrecords/order-a-copy-of-a-vital-record; checked 2026-12-23]
+- The Michigan Office of the Great Seal charges a Document Certification Fee of $1 per document, payable by check or money order made payable to the State of Michigan. [source: https://www.michigan.gov/sos/all-services/document-authentication-and-apostille; checked 2026-12-23]
+- Minnesota charges $26 for the first certified birth certificate and $19 each for additional copies of the same birth certificate issued at the same time at all Minnesota vital records offices. [source: https://www.health.state.mn.us/people/vitalrecords/localreg/docs/feetablesn.pdf; checked 2026-12-23]
+- The Minnesota Secretary of State charges $5.00 for each apostille certificate (check or money order payable to MN Secretary of State by mail; credit card, debit card, cash, check, or money order in person). [source: https://www.sos.mn.gov/notary-apostille/apostille-authentication/; checked 2026-12-23]
+- Birth certificates cost $17, with a $6 fee for additional copies of the same record. [source: https://msdh.ms.gov/programs-services/public-health-services/vital-records/birth-certificates; checked 2026-12-23]
+- The cost is $5.00 per document. [source: https://www.sos.ms.gov/regulation-enforcement/notaries-apostilles/apostilles-authentications; checked 2026-12-23]
+- Missouri charges $15 per birth record and $15 for each additional copy, with the same fee at local public health agencies and the Bureau of Vital Records. [source: https://health.mo.gov/vital-records-registries/vital-records/order-copy-vital-record; checked 2026-12-23]
+- Under Missouri Revised Statutes section 28.160, the Secretary of State's statutory fee for countersigning and sealing certificates of official character is $10.00. [source: https://revisor.mo.gov/main/OneSection.aspx?section=28.160; checked 2026-12-23] [note: Confirm current cover letter, payment method, mailing address, and turnaround at sos.mo.gov/business/notary/notary/certify before mailing; the SOS page returned a browser security challenge to our automated fetch.]
+- CERTIFIED COPIES OF A BIRTH CERTIFICATE: Effective September 21, 2024, cost is $16 each. [source: https://dphhs.mt.gov/assets/Statistics/VitalStats/BirthCertificateApplication.pdf; checked 2026-12-23]
+- The fee for an Apostille or Authentication is $10 per document/notarization, regardless of the number of pages. [source: https://sosmt.gov/apostilles-authentications/apostilles/; checked 2026-12-23]
+- $17.00 for each birth certificate [source: https://dhhs.ne.gov/Pages/Vital-Records-Service-Options.aspx; checked 2026-12-23]
+- At the Office of Vital Records in Carson City (4150 Technology Way, Suite 104, Carson City, NV 89706), birth certificates cost $25.00 USD. [source: https://www.dpbh.nv.gov/programs/birth-death-marriage-divorce-records/; checked 2026-12-23]
+- The Nevada Secretary of State Apostille or Certification fee is $20.00 per document, and regular processing takes approximately 2 weeks. [source: https://www.nvsos.gov/businesses/apostille/fees; checked 2026-12-23]
+- The current fee is $15, plus any additional expenses incurred for credit card transactions. This fee is payable whether or not a record is found. [source: https://www.sos.nh.gov/vital-records-0/purchasing-correcting-vital-records/request-certificates; checked 2026-12-23] [note: read from the Wayback Machine snapshot of 2026-11-09 because sos.nh.gov blocked our automated check; check the live page]
+- The fee is $10 per document in cash or check made payable to the State of New Hampshire. [source: https://www.sos.nh.gov/apostilles-and-certificates; checked 2026-12-23] [note: read from the Wayback Machine snapshot of 2025-07-03 because sos.nh.gov blocked our automated check; check the live page]
+- The Office of Vital Statistics and Registry charges $25 for the initial search and one certified copy or certification of the record or No Record Statement, and $2 per copy for additional copies of the same record ordered at the same time. [source: https://www.nj.gov/health/vital/order-vital/fees/; checked 2026-12-22]
+- The Treasury's fee schedule (Last Updated Wednesday, 07/01/26) lists all certificates, standings and Apostilles, each, at $25.00, and says the fee for Apostilles is $5 per certificate where the certificates are obtained in connection with the adoption of a child. [source: https://www.state.nj.us/treasury/revenue/fees.shtml; checked 2026-12-22]
+- The non-refundable search fee is $10 per certified copy if record is on file. [source: https://www.nmhealth.org/about/erd/bvrhs/vrp/birth/; checked 2026-12-23]
+- The statutory fee for a certification of appointment or an apostille is $3.00 per document. [source: https://www.sos.nm.gov/notary-and-apostille/apostille-authentications/; checked 2026-12-23]
+- The State Department of Health charges $30 per copy for mail orders, and $45 plus a vendor processing fee per transaction for online or phone orders. [source: https://www.health.ny.gov/vital_records/birth.htm; checked 2026-12-07]
+- Submit the document with the necessary certifications to the NYS Department of State with the required fee ($10 per document). [source: https://dos.ny.gov/apostille-certificate-authentication; checked 2026-12-07]
+- Standard certificate search fee for one three-year period (includes one copy of the certificate, if a record is found): $24. The search fee applies to any certificate type and is nonrefundable, even if a record is not found. [source: https://vitalrecords.nc.gov/fees.htm; checked 2026-12-18]
+- Processing fee: $10.00 (US currency) per document. [source: https://www.sosnc.gov/divisions/authentications/Apostille_Certificates; checked 2026-12-18]
+- Certified copies of North Dakota birth records cost $15.00 for each copy, and the office does not issue uncertified copies. [source: https://www.hhs.nd.gov/vital/birth; checked 2026-12-23]
+- The North Dakota Secretary of State charges $10 per authentication plus $5 per record search (one record search fee per unique official or notary signature being authenticated). [source: https://www.sos.nd.gov/notary-apostille/apostille-and-certification; checked 2026-12-23]
+- As of Jan. 1, 2025, the fee for a certified Ohio birth record from the Bureau of Vital Statistics is $21.50 (a non-refundable search fee per ORC 3705.24 whether a record is located or not). [source: https://odh.ohio.gov/know-our-programs/vital-statistics/how-to-order-certificates; checked 2026-12-23]
+- Under Ohio Revised Code section 111.16(K)(1), the fee for creating and affixing the seal of the office of the secretary of state to any good standing or other certificate is five dollars ($5.00). [source: https://codes.ohio.gov/ohio-revised-code/section-111.16; checked 2026-12-23] [note: Confirm current form, payment method, and mailing address at ohiosos.gov before mailing; the SOS page returned a security check to our automated fetch.]
+- An Oklahoma birth certificate with no changes costs a $15 non-refundable search fee (which includes one certified copy if found), and additional copies are $15 each. [source: https://oklahoma.gov/health/news---events/newsroom/2025/osdh-back-to-school-2025.html; checked 2026-12-23]
+- The statutory fee for an Oklahoma Apostille is $25.00 per certified document ($10.00 per Apostille for international adoption proceedings), and the statutory fee for a non-Hague Authentication is $20.00 per document. [source: https://oklahoma.gov/sos/businesses/business-services/apostilles.html; checked 2026-12-23]
+- By mail or drop box, Oregon Vital Records charges a $25.00 initial nonrefundable record search fee and first certificate, and $25.00 for each additional certificate ordered (check or money order only; no cash). [source: https://www.oregon.gov/oha/ph/birthdeathcertificates/pages/vitalrecordsfees.aspx; checked 2026-12-23]
+- The Oregon Secretary of State fee is $10 for each apostille; you need a separate apostille for each document, though one Request for Authentication Form can cover multiple documents. [source: https://sos.oregon.gov/business/pages/how-to-get-authentication-apostille.aspx; checked 2026-12-23]
+- The cost for a birth certificate is $20 each regardless of the quantity ordered; if ordering online, a $10 service fee also applies. Fees are non-refundable. [source: https://www.pa.gov/agencies/health/programs/vital-records/birth-certificates; checked 2026-12-07]
+- The fee is $15 per document (not per page), by personal check, money order or cashier's check payable to "Commonwealth of Pennsylvania"; checks from a foreign bank must be in U.S. dollars with a routing number, and cash cannot be accepted by mail. [source: https://www.pa.gov/services/dos/get-document-certifications---apostilles; checked 2026-12-07]
+- By mail or drop box at Center for Vital Records, Simpson Hall, 6 Harrington Rd., Cranston, RI 02920, a certified copy costs $25 for the first copy and $18 for each extra copy purchased the same day, payable by check or money order to the General Treasurer, State of Rhode Island (do not send cash). [source: https://health.ri.gov/vital-records/requesting-vital-record-state; checked 2026-12-23]
+- Your documents must contain an original signature and/or seal, have all pages stapled together if multi-page, and be accompanied by a completed request form and a fee of $5 per document, payable by check or money order to RI Department of State (do not send cash by mail). [source: https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles/GetApostille/SubmissionProcess; checked 2026-12-23]
+- Mail orders cost a $12 non-refundable standard searching fee (includes one certified copy) and $3 for each additional copy, mailed to S.C. Department of Public Health, Vital Records Section, P.O. Box 2046, West Columbia, SC 29171. [source: https://dph.sc.gov/public/vital-records/birth-certificates; checked 2026-12-23]
+- The South Carolina Secretary of State charges $5.00 for each document, payable by personal or company check, money order made payable to the Secretary of State's Office, or cash. [source: https://sos.sc.gov/services-and-filings/apostilles; checked 2026-12-23]
+- A certified copy of a South Dakota birth certificate costs $15.00, payable to the South Dakota Department of Health (or the county Register of Deeds); in-person credit or debit card payments carry a $2.50 surcharge, while mail orders accept check or money order. [source: https://doh.sd.gov/licensing-and-records/vital-records/order-vital-records/vital-records-fees/; checked 2026-12-23]
+- The South Dakota Secretary of State charges a processing fee of $25.00 per document, payable by check or money order to the Secretary of State, cash, or major credit cards written on a U.S. bank. [source: https://sdsos.gov/general-services/apostilles-authentications.aspx; checked 2026-12-23]
+- Tennessee charges a non-refundable search fee of $15.00 for each certified copy of a birth certificate, payable by check or money order made payable to Tennessee Vital Records (do not send cash). [source: https://www.tn.gov/content/dam/tn/health/pdf/PH-1654-Application-For-Certificate-of-Birth.pdf; checked 2026-12-23]
+- The Tennessee Secretary of State charges a filing fee of $2.00 for each Apostille or Authentication, listed under Form SS-4504 on the Business Forms & Fees schedule. [source: https://sos.tn.gov/businesses/services/business-forms-fees; checked 2026-12-23]
+- A certified copy of a birth record, long form or short form, is $22.00. [source: https://www.dshs.texas.gov/vital-statistics/costs-fees; checked 2026-12-07]
+- shows a fee of $15.00 per document. [source: https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf; checked 2026-12-07]
+- Effective July 1, 2026, an initial certified copy of a Utah birth certificate costs $25.00, and additional copies of the same record ordered the same day are $10.00 each. [source: https://vitalrecords.utah.gov/fee-schedule; checked 2026-12-23]
+- A standard paper apostille by mail from the Utah Lieutenant Governor costs $5 per document and is processed within 1-3 business days in office (adoption paper authentication is also $5 per document). [source: https://authentications.utah.gov/process-from-home-page/; checked 2026-12-23]
+- Vermont Department of Health certified copies are printed on state engraved security paper with a raised seal and cost $10 per certificate (plus a $2 processing fee if ordered online), whereas noncertified copies on plain white paper with a "noncertified copy" watermark are free and are not valid for legal apostille use. [source: https://www.healthvermont.gov/stats/vital-records/order-vital-records; checked 2026-12-23]
+- VSARA charges $10 per apostille or authentication, payable by check or money order in U.S. dollars made out to the VT Secretary of State; credit and debit cards are not accepted, and cash must not be sent by mail. [source: https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication/; checked 2026-12-23]
+- VDH's birth certificate application form says Virginia statutes require a fee of $15.00 for each certification of a vital record, or for a search of the files when no certification is made. [source: https://www.vdh.virginia.gov/content/uploads/sites/93/VS6B_Birth-Certificate-Application_7_2026.pdf; checked 2026-12-18]
+- The fee is $10.00 per document (not per page), payable to the Secretary of the Commonwealth. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/; checked 2026-12-18]
+- Nonrefundable fees start at $25 per certified or noncertified informational copy. Other fees may apply depending on ordering or shipping method. [source: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/birth-record; checked 2026-12-18]
+- Standard processing: Fee is $15.00 per document. Typically processed 7 to 10 business days of receiving your order (subject to longer processing times based on volumes). [source: https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page; checked 2026-12-18]
+- The cost of a certificate is $12 per copy. The fee includes a non-refundable search fee. [source: https://dhhr.wv.gov/HSC/VR/CR/Pages/default.aspx; checked 2026-12-23]
+- Fees: $10 for each certification required, unless the order includes multiple documents certified by the same public official. In that case, the first document to be certified by one official is $10, and all additional documents are $5 each. [source: https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use; checked 2026-12-23]
+- The Wisconsin Vital Records Office charges $20 for the first copy of a birth record and $3 for each additional copy of the same record (records from October 1907 to the present). [source: https://www.dhs.wisconsin.gov/vitalrecords/record.htm; checked 2026-12-23]
+- Wisconsin DFI charges $10 per document for Standard Service (3-7 business days, not including mail time) and $35 per document for Expedited Service (1-2 business days, not including mail time). [source: https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/Fees.aspx; checked 2026-12-23]
+- The 2026 Wyoming Vital Record Services application lists standard certified copies of birth certificates at $25.00 each and a certified copy of an original certificate at $30.00, payable by bank-personalized check or money order to Vital Record Services (cash is accepted but not recommended). [source: https://health.wyo.gov/wp-content/uploads/2026/11/WDH_VRS_Application-for-Certified-2026.pdf; checked 2026-12-23]
+- The Wyoming Secretary of State charges $20 per document for an apostille or authentication, payable by personal or company check or money order made out to the Wyoming Secretary of State. [source: https://sos.wyo.gov/Services/DocumentRequirements.aspx; checked 2026-12-23]
+
+Official sources cited: https://www.alabamapublichealth.gov/vitalrecords/birth-certificates.html, https://www.sos.alabama.gov/administrative-services/authentications, https://health.alaska.gov/media/1oqhawsj/birth_form_v042026.pdf, https://ltgov.alaska.gov/notaries-public/authentications-and-apostilles/, https://www.azdhs.gov/director/vital-records/index.php#fee-schedule, https://azsos.gov/services/apostille-document-authentication, https://healthy.arkansas.gov/programs-services/certificates-records/order-birth-records/, https://www.sos.arkansas.gov/uploads/bcs/2025_Apostille_brochure-folds.pdf, https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Fees.aspx, https://www.sos.ca.gov/notary/request-apostille, https://la-h-health.colorado.gov/services/vital-statistics, https://www.coloradosos.gov/pubs/notary/forms/NAUTH.pdf, https://portal.ct.gov/dph/vital-records/how-to-obtain-a-record, https://www.cga.ct.gov/current/pub/chap_033.htm, https://dhss.delaware.gov/wp-content/uploads/sites/12/dph/pdf/birth.pdf, https://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication/, https://dchealth.dc.gov/service/vital-records, https://os.dc.gov/service/authentications, https://www.floridahealth.gov/certificates/certificates/birth/index.html, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/, https://dph.georgia.gov/ways-request-vital-record/fees, https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information, https://health.hawaii.gov/vitalrecords/birth-marriage-certificates/, https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/, https://healthandwelfare.idaho.gov/services-programs/birth-marriage-death-records/processing-times-and-fees, https://sos.idaho.gov/apostille/, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html, https://www.ilsos.gov/departments/index/apostilles.html, https://www.in.gov/health/vital-records/order-now/, https://www.in.gov/sos/business/Apostilleauthentication/, https://hhs.iowa.gov/family-community/vital-records, https://sos.iowa.gov/business/pdf/APCERT.pdf, https://www.kdhe.ks.gov/1188/Regular-Priority-Mail, https://sos.ks.gov/general-services/apostilles-authentications.html, https://chfs.ky.gov/agencies/dph/dehp/vsb/pages/purchase.aspx, https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx, https://ldh.la.gov/page/691, https://www.sos.la.gov/certifications/apostilles-authentications, https://www.maine.gov/dhhs/mecdc/vital-records/request-documents, https://www.maine.gov/sos/corporations-commissions/authentications-and-apostilles, https://health.maryland.gov/vsa/Pages/fees.aspx, https://sos.maryland.gov/Certifications/Pages/default.aspx, https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate, https://www.sec.state.ma.us/divisions/commissions/apostilles.htm, https://www.michigan.gov/mdhhs/doing-business/vitalrecords/order-a-copy-of-a-vital-record, https://www.michigan.gov/sos/all-services/document-authentication-and-apostille, https://www.health.state.mn.us/people/vitalrecords/localreg/docs/feetablesn.pdf, https://www.sos.mn.gov/notary-apostille/apostille-authentication/, https://msdh.ms.gov/programs-services/public-health-services/vital-records/birth-certificates, https://www.sos.ms.gov/regulation-enforcement/notaries-apostilles/apostilles-authentications, https://health.mo.gov/vital-records-registries/vital-records/order-copy-vital-record, https://revisor.mo.gov/main/OneSection.aspx?section=28.160, https://dphhs.mt.gov/assets/Statistics/VitalStats/BirthCertificateApplication.pdf, https://sosmt.gov/apostilles-authentications/apostilles/, https://dhhs.ne.gov/Pages/Vital-Records-Service-Options.aspx, https://sos.nebraska.gov/business-services/apostilles-and-authentications, https://www.dpbh.nv.gov/programs/birth-death-marriage-divorce-records/, https://www.nvsos.gov/businesses/apostille/fees, https://www.sos.nh.gov/vital-records-0/purchasing-correcting-vital-records/request-certificates, https://www.sos.nh.gov/apostilles-and-certificates, https://www.nj.gov/health/vital/order-vital/fees/, https://www.state.nj.us/treasury/revenue/fees.shtml, https://www.nmhealth.org/about/erd/bvrhs/vrp/birth/, https://www.sos.nm.gov/notary-and-apostille/apostille-authentications/, https://www.health.ny.gov/vital_records/birth.htm, https://dos.ny.gov/apostille-certificate-authentication, https://vitalrecords.nc.gov/fees.htm, https://www.sosnc.gov/divisions/authentications/Apostille_Certificates, https://www.hhs.nd.gov/vital/birth, https://www.sos.nd.gov/notary-apostille/apostille-and-certification, https://odh.ohio.gov/know-our-programs/vital-statistics/how-to-order-certificates, https://codes.ohio.gov/ohio-revised-code/section-111.16, https://oklahoma.gov/health/news---events/newsroom/2025/osdh-back-to-school-2025.html, https://oklahoma.gov/sos/businesses/business-services/apostilles.html, https://www.oregon.gov/oha/ph/birthdeathcertificates/pages/vitalrecordsfees.aspx, https://sos.oregon.gov/business/pages/how-to-get-authentication-apostille.aspx, https://www.pa.gov/agencies/health/programs/vital-records/birth-certificates, https://www.pa.gov/services/dos/get-document-certifications---apostilles, https://health.ri.gov/vital-records/requesting-vital-record-state, https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles/GetApostille/SubmissionProcess, https://dph.sc.gov/public/vital-records/birth-certificates, https://sos.sc.gov/services-and-filings/apostilles, https://doh.sd.gov/licensing-and-records/vital-records/order-vital-records/vital-records-fees/, https://sdsos.gov/general-services/apostilles-authentications.aspx, https://www.tn.gov/content/dam/tn/health/pdf/PH-1654-Application-For-Certificate-of-Birth.pdf, https://sos.tn.gov/businesses/services/business-forms-fees, https://www.dshs.texas.gov/vital-statistics/costs-fees, https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf, https://vitalrecords.utah.gov/fee-schedule, https://authentications.utah.gov/process-from-home-page/, https://www.healthvermont.gov/stats/vital-records/order-vital-records, https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication/, https://www.vdh.virginia.gov/content/uploads/sites/93/VS6B_Birth-Certificate-Application_7_2026.pdf, https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/birth-record, https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page, https://dhhr.wv.gov/HSC/VR/CR/Pages/default.aspx, https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use, https://www.dhs.wisconsin.gov/vitalrecords/record.htm, https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/Fees.aspx, https://health.wyo.gov/wp-content/uploads/2026/11/WDH_VRS_Application-for-Certified-2026.pdf, https://sos.wyo.gov/Services/DocumentRequirements.aspx
 
 
 ---
@@ -2783,6 +3250,33 @@ Official sources cited: https://vitalrecords.utah.gov/certificates/order-a-vital
 
 ---
 
+## Utah marriage certificate apostille: office, fee, steps
+
+URL: https://paperabroad.com/guides/utah-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need a Utah marriage certificate apostilled? Check if your marriage year is held by the County Clerk or State Vital Records, then order via Lt. Gov.
+
+Short answer: Getting a Utah marriage certificate apostilled takes two offices, and most recent and older Utah marriages are held only by the County Clerk : The County Clerk in the Utah county where the marriage occurred holds marriage certificates for most years, while the Utah Office of Vital Records and Statistics holds a narrower historical window (and only issues abstract copies). The Office of the Utah Lieutenant Governor (not a Secretary of State — Utah has no Secretary of State) attaches the apostille.
+
+Key facts:
+- Utah Vital Records charges $25.00 for an initial certified marriage certificate copy (abstract only; a certificate of search is issued if no record is found). [source: https://vitalrecords.utah.gov/fee-schedule; checked 2026-12-23]
+- A standard paper apostille by mail from the Utah Lieutenant Governor costs $5 per document and is processed within 1-3 business days in office. [source: https://authentications.utah.gov/process-from-home-page/; checked 2026-12-23]
+
+FAQ:
+Q: Where do I get a certified Utah marriage certificate?
+A: For marriages outside the state Vital Records window listed above (including all recent marriages), order from the County Clerk in the county where the marriage occurred. For marriages inside the state window, you can order from Utah Vital Records (abstract only) or the County Clerk.
+Q: Who issues apostilles in Utah?
+A: The Office of the Utah Lieutenant Governor (Utah does not have a Secretary of State). All requests begin online at authentications.utah.gov.
+Q: Can I get a Digital Apostille for a Utah marriage certificate?
+A: Digital Apostilles are not available for any documents issued by the Utah Division of Vital Records and Statistics; request a standard paper apostille instead.
+Q: How much does a Utah marriage certificate apostille cost?
+A: County Clerk fees vary by county (Utah Vital Records' fee is listed above), and the Utah Lieutenant Governor charges the paper apostille fee listed above.
+
+Official sources cited: https://vitalrecords.utah.gov/how-to-get-started/get-a-copy-of-a-certificate, https://vitalrecords.utah.gov/fee-schedule, https://authentications.utah.gov/type-of-document-from-home-page/, https://authentications.utah.gov/, https://authentications.utah.gov/process-from-home-page/
+
+
+---
+
 ## Vermont birth certificate apostille: which office, fee, turnaround
 
 URL: https://paperabroad.com/guides/vermont-birth-certificate-apostille/
@@ -2810,6 +3304,34 @@ Q: Can Vermont apostille a birth certificate from another state?
 A: No. Documents issued by other states must be authenticated in the issuing state.
 
 Official sources cited: https://www.healthvermont.gov/stats/vital-records/order-vital-records, https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication/
+
+
+---
+
+## Vermont marriage certificate apostille: office, fee, steps
+
+URL: https://paperabroad.com/guides/vermont-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need a Vermont marriage certificate apostilled? Order from VT Department of Health, VSARA, or a Town Clerk, then get the apostille from VSARA.
+
+Short answer: Getting a Vermont marriage certificate apostilled is especially streamlined because the Vermont State Archives and Records Administration (VSARA) handles both older marriage records and all Vermont apostilles : The Vermont Department of Health , VSARA (for older years), or a Vermont Town/City Clerk issues a certified marriage certificate. VSARA (on behalf of the Vermont Secretary of State ) attaches the apostille.
+
+Key facts:
+- The Vermont Department of Health issues certified copies of Vermont marriages, civil unions, divorces, and dissolutions on state engraved security paper with a raised seal for $10 per certificate (plus a $2 processing fee if ordered online); vital records may also be ordered from VSARA and most Vermont Town or City Clerks. [source: https://www.healthvermont.gov/stats/vital-records/order-vital-records; checked 2026-12-23]
+- As an issuing agent for the Vermont Department of Health, VSARA provides certified copies of Vermont marriage, civil union, and divorce records from 2013 and earlier for $10.00 per certification (using Form VSARA-09 by mail or online), and can add an apostille or authentication for an additional $10.00 in the same request. [source: https://sos.vermont.gov/vsara/request/certified-vital-records; checked 2026-12-23]
+- VSARA charges $10 per apostille or authentication, payable by check or money order in U.S. dollars made out to the VT Secretary of State; credit and debit cards are not accepted, and cash must not be sent by mail. [source: https://sos.vermont.gov/secretary-of-state-services/apostilles-authentications/; checked 2026-12-23]
+
+FAQ:
+Q: Can I get both my Vermont marriage certificate and apostille from VSARA at the same time?
+A: Yes, for marriages in VSARA's archival range (listed above), VSARA can issue the certified copy and attach the apostille in one request. For more recent marriages, order the certified copy from the Vermont Department of Health or a Town/City Clerk and submit it to VSARA.
+Q: How much does a Vermont marriage certificate apostille cost?
+A: Both the official certified marriage certificate fee and the VSARA apostille fee are listed above.
+Q: Can I pay VSARA with a credit card for an apostille?
+A: No. VSARA accepts checks or money orders in U.S. dollars made out to VT Secretary of State (and does not accept credit/debit cards or mailed cash).
+Q: Can I apostille a Vermont noncertified marriage copy?
+A: No. Free plain-paper noncertified copies cannot be apostilled; you must order a certified copy with a raised seal.
+
+Official sources cited: https://www.healthvermont.gov/stats/vital-records/order-vital-records, https://sos.vermont.gov/vsara/request/certified-vital-records, https://sos.vermont.gov/secretary-of-state-services/apostilles-authentications/
 
 
 ---
@@ -2995,6 +3517,33 @@ Official sources cited: https://dhhr.wv.gov/hsc/vr/Pages/default.aspx, https://d
 
 ---
 
+## West Virginia marriage certificate apostille: office, steps
+
+URL: https://paperabroad.com/guides/west-virginia-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need a West Virginia marriage certificate apostilled? Order from WV Vital Registration (or the County Clerk for older years), then send to WV SOS.
+
+Short answer: Getting a West Virginia marriage certificate apostilled takes two offices in Charleston (or your county clerk plus Charleston): The West Virginia Vital Registration Office issues state certified marriage certificates for modern records, while the County Clerk in the county where the marriage license was issued holds older records (and county copies are also eligible for apostille). The West Virginia Secretary of State attaches the apostille.
+
+Key facts:
+- The West Virginia Vital Registration Office charges $12 per certified copy (which includes a nonrefundable three-year search fee; additional three-year searches are $12), with same-day walk-in service available at 350 Capitol Street in Charleston; accepted payments are cash, check, or money order (debit/credit cards at the walk-up counter incur a 4% surcharge). [source: https://dhhr.wv.gov/HSC/VR/CR/; checked 2026-12-23]
+- The West Virginia Secretary of State charges $10 per certification, except when an order includes multiple documents certified by the same public official — in that case, the first document is $10 and each additional document by the same official is $5. [source: https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use; checked 2026-12-23]
+
+FAQ:
+Q: How far back do West Virginia state marriage records go?
+A: The West Virginia Vital Registration Office holds marriage certificates starting from the mid-sixties (exact year listed above). For earlier marriages, contact the County Clerk where the license was issued.
+Q: Will the West Virginia Secretary of State apostille a County Clerk marriage certificate?
+A: Yes. The Secretary of State explicitly authenticates documents attested by a West Virginia County Clerk as well as the State Registrar of Vital Statistics.
+Q: How much does a West Virginia marriage certificate apostille cost?
+A: The state Vital Registration fee and the West Virginia Secretary of State per-document apostille fee (including the same-official multi-document discount) are listed above.
+Q: Can I get a West Virginia marriage certificate the same day?
+A: Yes. The Vital Registration Office at 350 Capitol Street in Charleston offers same-day walk-in counter service.
+
+Official sources cited: https://dhhr.wv.gov/HSC/VR/Pages/Genealogy.aspx, https://dhhr.wv.gov/HSC/VR/CR/, https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use
+
+
+---
+
 ## Wisconsin birth certificate apostille: which office, fee, turnaround
 
 URL: https://paperabroad.com/guides/wisconsin-birth-certificate-apostille/
@@ -3019,6 +3568,33 @@ Q: Can I apostille an out-of-state birth certificate in Wisconsin?
 A: No. Request the apostille from the state that issued the certificate. Find the right office in our directory .
 
 Official sources cited: https://www.dhs.wisconsin.gov/vitalrecords/record.htm, https://www.dhs.wisconsin.gov/vitalrecords/index.htm, https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/GeneralInformation.aspx, https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/Fees.aspx
+
+
+---
+
+## Wisconsin marriage certificate apostille: office, fee, steps
+
+URL: https://paperabroad.com/guides/wisconsin-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need a Wisconsin marriage certificate apostilled? Order from WI Vital Records or a Register of Deeds, then send to WI DFI (or SOS for non-Hague).
+
+Short answer: Getting a Wisconsin marriage certificate apostilled takes two offices — and Wisconsin splits Hague apostilles and non-Hague authentications between two different agencies : The Wisconsin Vital Records Office (Department of Health Services) or a Wisconsin County Register of Deeds issues a certified marriage certificate. The Wisconsin Department of Financial Institutions (DFI) attaches Hague apostilles , while the Wisconsin Office of the Secretary of State handles non-Hague authentications .
+
+Key facts:
+- The Wisconsin Vital Records Office charges $20 for the first certified copy of a marriage record and $3 for each additional copy of the same record ordered at the same time (payable by cash, check, or money order to State of Wis. Vital Records; mail requests to PO Box 309, Madison, WI 53701 take about 5 business days). [source: https://www.dhs.wisconsin.gov/vitalrecords/record.htm; checked 2026-12-23]
+- Wisconsin DFI charges $10 per document for Standard Service (3-7 business days, not including mail time) and $35 per document for Expedited Service (1-2 business days, not including mail time). [source: https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/Fees.aspx; checked 2026-12-23]
+
+FAQ:
+Q: Who issues apostilles for Wisconsin marriage certificates?
+A: The Wisconsin Department of Financial Institutions (DFI) issues apostilles for Hague Convention countries. If your destination country is not in the Hague Convention, send the request to the Wisconsin Office of the Secretary of State for authentication instead.
+Q: Can I get a Wisconsin marriage certificate from a County Register of Deeds?
+A: Yes. Wisconsin marriage records are available both from the State Vital Records Office in Madison and from Wisconsin County Register of Deeds offices.
+Q: How much does a Wisconsin marriage certificate apostille cost?
+A: The state Vital Records fee and Wisconsin DFI's Standard and Expedited apostille fees are listed above.
+Q: How long does a Wisconsin DFI apostille take?
+A: DFI publishes turnaround ranges of several business days for Standard Service and a couple of business days for Expedited Service, excluding mail time (exact figures listed above).
+
+Official sources cited: https://www.dhs.wisconsin.gov/vitalrecords/record.htm, https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/FAQApostille.aspx, https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/Fees.aspx
 
 
 ---
@@ -3052,6 +3628,34 @@ Q: Can Wyoming apostille a birth certificate from another state?
 A: No. Use the state that issued the record.
 
 Official sources cited: https://health.wyo.gov/fees-for-official-certificates-and-record-services-increasing/, https://health.wyo.gov/wp-content/uploads/2026/11/WDH_VRS_Application-for-Certified-2026.pdf, https://sos.wyo.gov/Services/DocumentRequirements.aspx, https://sos.wyo.gov/Services/Authentication.aspx
+
+
+---
+
+## Wyoming marriage certificate apostille: office, fee, steps
+
+URL: https://paperabroad.com/guides/wyoming-marriage-certificate-apostille/
+Last fact check: 2026-12-23
+Summary: Need a Wyoming marriage certificate apostilled? Order from Wyoming Vital Statistics (or County Clerk for older years), then send to Wyoming SOS.
+
+Short answer: Getting a Wyoming marriage certificate apostilled takes two offices in Cheyenne (or your County Clerk plus Cheyenne): Wyoming Vital Statistics Services (Department of Health) issues certified marriage certificates for statewide-registered years (older records are held by the County Clerk ), and Wyoming is a closed-record state requiring ID and entitlement. The Wyoming Secretary of State attaches the apostille.
+
+Key facts:
+- Wyoming Vital Statistics Services charges $25.00 per certified marriage certificate ($30.00 for a photocopy of an original certificate or a 5-year search); requests are mailed with a signed application form, valid government-issued photo ID photocopy, payment, and self-addressed stamped envelope to 2300 Capitol Avenue, Cheyenne, WY 82002 (no phone payment is accepted). [source: https://health.wyo.gov/wp-content/uploads/2024/10/WDH_VSS-Application-for-Certified-Copy-2024-Form-1a-Marriage-Divorce.pdf; checked 2026-12-23]
+- The Wyoming Secretary of State charges $20 per document for an apostille or authentication, payable by personal or company check or money order made out to the Wyoming Secretary of State. [source: https://sos.wyo.gov/Services/DocumentRequirements.aspx; checked 2026-12-23]
+- The Wyoming Secretary of State prefers apostille requests by mail (USPS, FedEx, UPS, etc.) with the Apostille/Authentication Request Form naming the destination country, the $20 fee per document, and a prepaid return envelope or shipping label, sent to Herschler Building East, 122 W 25th St, Suites 100 and 101, Cheyenne, WY 82002-0020. [source: https://sos.wyo.gov/Services/Authentication.aspx; checked 2026-12-23]
+
+FAQ:
+Q: How far back do Wyoming state marriage records go?
+A: Wyoming Vital Statistics Services holds marriage records starting from the spring of nineteen forty-one (exact date listed above). For earlier marriages, contact the County Clerk where the license was issued.
+Q: Who is allowed to order a recent Wyoming marriage certificate?
+A: Wyoming is a closed-record state for half a century after the marriage; during that time, only either party named on the marriage certificate or an attorney representing either party can request a certified copy.
+Q: How much does a Wyoming marriage certificate apostille cost?
+A: Wyoming Vital Statistics Services' fee and the Wyoming Secretary of State's per-document apostille fee are listed above.
+Q: Can I walk into the Wyoming Secretary of State's office for an apostille?
+A: Only with a scheduled appointment; call or email the Cheyenne office in advance, or submit by mail (which the office prefers).
+
+Official sources cited: https://health.wyo.gov/admin/vitalstatistics/genealogy-information/, https://health.wyo.gov/wp-content/uploads/2024/10/WDH_VSS-Application-for-Certified-Copy-2024-Form-1a-Marriage-Divorce.pdf, https://sos.wyo.gov/Services/DocumentRequirements.aspx, https://sos.wyo.gov/Services/Authentication.aspx
 
 
 ---
@@ -3256,7 +3860,7 @@ Key facts:
 
 # Apostille cost calculator
 
-How much does an apostille cost? It depends on the state and the document, because each government office sets its own fee. Pick the document and the state below to see the official fees line by line and the total of the government fees, with shipping left out. For federal documents such as an FBI background check, the apostille fee goes to the U.S. Department of State. To compare official apostille fees side by side, see US apostille fees by state.
+How much does an apostille cost? It depends on the state and the document, because each government office sets its own fee. Pick the document and the state below to see the official fees line by line and the total of the government fees, with shipping left out. For federal documents such as an FBI background check, the apostille fee goes to the U.S. Department of State. To compare official apostille fees side by side, see US apostille fees by state or download the sortable US Apostille Fee Index (December 2026 Edition).
 
 Pick the document and the state that issued it. You get the official fees line by line, the total, and the processing times the offices publish. Every line links to the government page it came from and shows the date we read it.
 
@@ -3279,7 +3883,101 @@ An apostille is only for countries in the Hague Apostille Convention. For other 
 
 The calculator covers the states and documents we have written guides for. For any other state, use the state directory to find the official offices. To compare the official apostille and birth certificate fees for all fifty states and DC in one table, see US apostille fees by state. For background checks, see FBI vs. state background check apostille.
 
+
+Not sure which documents your destination country requires? Try the apostille document checklist tool, or generate a mail-in request letter with our apostille cover letter templates.
+
 Official sources cited: https://www.vdh.virginia.gov/content/uploads/sites/93/VS6B_Birth-Certificate-Application_7_2026.pdf, https://www.vdh.virginia.gov/vital-records/, https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/, https://www.commonwealth.virginia.gov/official-documents/authentications/, https://www.dshs.texas.gov/vital-statistics/costs-fees, https://www.dshs.texas.gov/vital-statistics/processing-times, https://www.dshs.texas.gov/vital-statistics/birth-records, https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf, https://www.sos.texas.gov/notary-and-apostille/request-an-apostille, https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Fees.aspx, https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Processing-Times.aspx, https://www.sos.ca.gov/notary/request-apostille, https://www.sos.ca.gov/notary/processing-times, https://www.sos.ca.gov/notary/apostille-faqs, https://www.floridahealth.gov/certificates/certificates/birth/index.html, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/, https://dos.fl.gov/sunbiz/document-processing-dates/, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/faq/, https://dph.georgia.gov/ways-request-vital-record/fees, https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-mail, https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information, https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-online, https://www.health.ny.gov/vital_records/birth.htm, https://dos.ny.gov/apostille-certificate-authentication, https://www.health.ny.gov/vital_records/apostille.htm, https://www.nyc.gov/site/doh/services/birth-death-records-fees.page, https://www.nyc.gov/site/doh/services/birth-death-records-birth.page, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records.html, https://www.ilsos.gov/departments/index/apostilles.html, https://www.pa.gov/agencies/health/programs/vital-records/birth-certificates, https://www.pa.gov/agencies/health/programs/vital-records/processing-times, https://www.pa.gov/services/dos/get-document-certifications---apostilles, https://vitalrecords.nc.gov/fees.htm, https://vitalrecords.nc.gov/processing-dates.htm, https://vitalchek.com/Fax-Phone/NC%20Birth%20Certificate%20App.pdf, https://www.sosnc.gov/divisions/authentications/Apostille_Certificates, https://www.sosnc.gov/, https://www.sosnc.gov/divisions/authentications/TurnAround_Times, https://vitalrecords.nc.gov/order.htm, https://www.azdhs.gov/director/vital-records/index.php#fee-schedule, https://azsos.gov/services/apostille-document-authentication, https://www.azdhs.gov/director/vital-records/index.php#online-ordering-options, https://www.azdhs.gov/director/vital-records/index.php#birth-certificates-apply, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/birth-record, https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles, https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate, https://www.sec.state.ma.us/divisions/commissions/apostilles.htm, https://www.nj.gov/health/vital/order-vital/fees/, https://www.state.nj.us/health/vital/contact-us/, https://www.state.nj.us/treasury/revenue/fees.shtml, https://www.njportal.com/dor/apostille, https://www.nj.gov/health/vital/, https://odh.ohio.gov/know-our-programs/vital-statistics/how-to-order-certificates, https://codes.ohio.gov/ohio-revised-code/section-111.16, https://www.michigan.gov/mdhhs/doing-business/vitalrecords/order-a-copy-of-a-vital-record, https://www.michigan.gov/sos/all-services/document-authentication-and-apostille, https://www.tn.gov/content/dam/tn/health/pdf/PH-1654-Application-For-Certificate-of-Birth.pdf, https://sos.tn.gov/businesses/services/business-forms-fees, https://sharetngov.tnsosfiles.com/sos/bus_svc/apostillesFAQs.htm, https://www.in.gov/health/vital-records/order-now/, https://www.in.gov/sos/business/Apostilleauthentication/, https://health.maryland.gov/vsa/Pages/fees.aspx, https://sos.maryland.gov/Certifications/Pages/default.aspx, https://la-h-health.colorado.gov/services/vital-statistics, https://cdphe.colorado.gov/vital-records, https://www.coloradosos.gov/pubs/notary/forms/NAUTH.pdf, https://www.health.state.mn.us/people/vitalrecords/localreg/docs/feetablesn.pdf, https://www.sos.mn.gov/notary-apostille/apostille-authentication/, https://health.mo.gov/vital-records-registries/vital-records/order-copy-vital-record, https://revisor.mo.gov/main/OneSection.aspx?section=28.160, https://www.dhs.wisconsin.gov/vitalrecords/record.htm, https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/Fees.aspx, https://dph.sc.gov/public/vital-records/birth-certificates, https://sos.sc.gov/services-and-filings/apostilles, https://www.alabamapublichealth.gov/vitalrecords/birth-certificates.html, https://www.alabamapublichealth.gov/vitalrecords/, https://www.sos.alabama.gov/administrative-services/authentications, https://ldh.la.gov/page/691, https://www.sos.la.gov/certifications/apostilles-authentications, https://chfs.ky.gov/agencies/dph/dehp/vsb/pages/purchase.aspx, https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx, https://www.oregon.gov/oha/ph/birthdeathcertificates/pages/vitalrecordsfees.aspx, https://sos.oregon.gov/business/pages/how-to-get-authentication-apostille.aspx, https://sos.oregon.gov/business/pages/delivery-options.aspx, https://oklahoma.gov/health/news---events/newsroom/2025/osdh-back-to-school-2025.html, https://oklahoma.gov/health/services/birth-and-death-certificates.html, https://oklahoma.gov/sos/businesses/business-services/apostilles.html, https://portal.ct.gov/dph/vital-records/how-to-obtain-a-record, https://www.cga.ct.gov/current/pub/chap_033.htm, https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille, https://vitalrecords.utah.gov/fee-schedule, https://vitalrecords.utah.gov/certificates/order-a-vital-record, https://authentications.utah.gov/process-from-home-page/, https://hhs.iowa.gov/family-community/vital-records, https://sos.iowa.gov/business/pdf/APCERT.pdf, https://www.dpbh.nv.gov/programs/birth-death-marriage-divorce-records/, https://www.nvsos.gov/businesses/apostille/fees, https://healthy.arkansas.gov/programs-services/certificates-records/order-birth-records/, https://www.sos.arkansas.gov/uploads/bcs/2025_Apostille_brochure-folds.pdf, https://msdh.ms.gov/programs-services/public-health-services/vital-records/birth-certificates, https://msdh.ms.gov/resources/media/21413.pdf, https://www.sos.ms.gov/regulation-enforcement/notaries-apostilles/apostilles-authentications, https://www.kdhe.ks.gov/1188/Regular-Priority-Mail, https://www.kdhe.ks.gov/1186/Birth-Certificate, https://sos.ks.gov/general-services/apostilles-authentications.html, https://sos.ks.gov/forms/administration/DC.pdf, https://www.nmhealth.org/about/erd/bvrhs/vrp/birth/, https://www.sos.nm.gov/notary-and-apostille/apostille-authentications/, https://dhhs.ne.gov/Pages/Vital-Records-Service-Options.aspx, https://sos.nebraska.gov/business-services/apostilles-and-authentications, https://healthandwelfare.idaho.gov/services-programs/birth-marriage-death-records/processing-times-and-fees, https://sos.idaho.gov/apostille/, https://dhhr.wv.gov/HSC/VR/CR/Pages/default.aspx, https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use, https://health.hawaii.gov/vitalrecords/birth-marriage-certificates/, https://health.hawaii.gov/vitalrecords/apostilles/, https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/, https://www.sos.nh.gov/vital-records-0/purchasing-correcting-vital-records/request-certificates, https://www.sos.nh.gov/vital-records-0, https://www.sos.nh.gov/vital-records-0/faqs, https://www.sos.nh.gov/apostilles-and-certificates, https://www.maine.gov/dhhs/mecdc/vital-records/request-documents, https://www.maine.gov/sos/corporations-commissions/authentications-and-apostilles, https://dphhs.mt.gov/assets/Statistics/VitalStats/BirthCertificateApplication.pdf, https://sosmt.gov/apostilles-authentications/apostilles/, https://health.ri.gov/vital-records/requesting-vital-record-state, https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles/GetApostille/SubmissionProcess, https://dhss.delaware.gov/wp-content/uploads/sites/12/dph/pdf/birth.pdf, https://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication/, https://doh.sd.gov/licensing-and-records/vital-records/order-vital-records/vital-records-fees/, https://doh.sd.gov/licensing-and-records/vital-records/order-vital-records/, https://sdsos.gov/general-services/apostilles-authentications.aspx, https://www.hhs.nd.gov/vital/birth, https://www.sos.nd.gov/notary-apostille/apostille-and-certification, https://health.alaska.gov/media/1oqhawsj/birth_form_v042026.pdf, https://health.alaska.gov/en/services/vital-records-orders/, https://ltgov.alaska.gov/notaries-public/authentications-and-apostilles/, https://www.healthvermont.gov/stats/vital-records/order-vital-records, https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication/, https://health.wyo.gov/wp-content/uploads/2026/11/WDH_VRS_Application-for-Certified-2026.pdf, https://sos.wyo.gov/Services/DocumentRequirements.aspx, https://dchealth.dc.gov/service/vital-records, https://os.dc.gov/service/authentications, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks/identity-history-summary-checks-faqs, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks, https://eforms.state.gov/Forms/ds4194.pdf, https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html, https://travel.state.gov/en/replace-certify/authenticate-documents/contact-authentications.html
+
+
+---
+
+## Apostille document checklist tool
+
+URL: https://paperabroad.com/checklist/
+Last fact check: 2026-12-09
+Summary: Pick your destination country, purpose, and US state to see which documents need an apostille, with direct links to our verified guides.
+
+# Apostille document checklist tool
+
+Choose your destination country, your purpose abroad, and the US state that issued your vital records. The checklist below shows which documents are covered in our verified country guides and links directly to the matching country, state, and federal guides.
+
+We build these checklists strictly from what our existing country guides state. If a country-and-purpose combination is not covered in our guides yet, the tool tells you so instead of guessing—always confirm your final packet with the destination consulate or agency.
+
+
+
+## Next steps
+
+- Estimate your official government fees with the apostille cost calculator.
+- Generate a mail-in request letter with our apostille cover letter templates.
+- Look up any state's official apostille and vital records offices in the state directory.
+- Not sure if your destination accepts a Hague Apostille? Read Hague vs. non-Hague countries.
+
+
+---
+
+## Apostille request cover letter templates
+
+URL: https://paperabroad.com/templates/
+Last fact check: 2026-12-23
+Summary: Free apostille request cover letter template for every US state and DC, with verified Secretary of State office names, official fees, copy, and print.
+
+# Apostille request cover letter templates
+
+Pick your state and fill in your details below to generate a plain-text apostille request cover letter you can copy or print. Each state option pulls the official apostille office name and verified apostille fee directly from our sourced state guides, with the official source link and check date shown.
+
+We do not guess or hardcode mailing addresses here because offices update PO boxes and suite numbers. Copy the current mailing address from the linked official office page before you print or mail your packet.
+
+
+
+## Before you mail your packet
+
+- Check if the state has its own required order form. Many Secretaries of State publish an official apostille request form (PDF) that should be enclosed instead of, or alongside, a cover letter. Open the official office page or state guide linked above first.
+- Verify accepted payment methods. Some offices accept only checks or money orders payable to a specific title, while others accept credit card authorization forms.
+- Enclose a return envelope if required. Most mail-in apostille offices ask for a self-addressed stamped or prepaid trackable return envelope (USPS Priority Mail, UPS, or FedEx).
+- Name the destination country. Offices need the destination country to confirm whether your document receives a Hague Apostille or a different authentication certificate. See Hague vs. non-Hague countries.
+
+Need to estimate your total official fees first? Use the apostille cost calculator or browse the state directory.
+
+Official sources cited: https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/, https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf, https://www.sos.ca.gov/notary/request-apostille, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/, https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information, https://dos.ny.gov/apostille-certificate-authentication, https://www.ilsos.gov/departments/index/apostilles.html, https://www.pa.gov/services/dos/get-document-certifications---apostilles, https://www.sosnc.gov/divisions/authentications/Apostille_Certificates, https://azsos.gov/services/apostille-document-authentication, https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page, https://www.sec.state.ma.us/divisions/commissions/apostilles.htm, https://www.state.nj.us/treasury/revenue/fees.shtml, https://codes.ohio.gov/ohio-revised-code/section-111.16, https://www.michigan.gov/sos/all-services/document-authentication-and-apostille, https://sos.tn.gov/businesses/services/business-forms-fees, https://www.in.gov/sos/business/Apostilleauthentication/, https://sos.maryland.gov/Certifications/Pages/default.aspx, https://www.coloradosos.gov/pubs/notary/forms/NAUTH.pdf, https://www.sos.mn.gov/notary-apostille/apostille-authentication/, https://revisor.mo.gov/main/OneSection.aspx?section=28.160, https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/Fees.aspx, https://sos.sc.gov/services-and-filings/apostilles, https://www.sos.alabama.gov/administrative-services/authentications, https://www.sos.la.gov/certifications/apostilles-authentications, https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx, https://sos.oregon.gov/business/pages/how-to-get-authentication-apostille.aspx, https://oklahoma.gov/sos/businesses/business-services/apostilles.html, https://www.cga.ct.gov/current/pub/chap_033.htm, https://authentications.utah.gov/process-from-home-page/, https://sos.iowa.gov/business/pdf/APCERT.pdf, https://www.nvsos.gov/businesses/apostille/fees, https://www.sos.arkansas.gov/uploads/bcs/2025_Apostille_brochure-folds.pdf, https://www.sos.ms.gov/regulation-enforcement/notaries-apostilles/apostilles-authentications, https://sos.ks.gov/general-services/apostilles-authentications.html, https://www.sos.nm.gov/notary-and-apostille/apostille-authentications/, https://sos.nebraska.gov/business-services/apostilles-and-authentications, https://sos.idaho.gov/apostille/, https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use, https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/, https://www.sos.nh.gov/apostilles-and-certificates, https://www.maine.gov/sos/corporations-commissions/authentications-and-apostilles, https://sosmt.gov/apostilles-authentications/apostilles/, https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles/GetApostille/SubmissionProcess, https://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication/, https://sdsos.gov/general-services/apostilles-authentications.aspx, https://www.sos.nd.gov/notary-apostille/apostille-and-certification, https://ltgov.alaska.gov/notaries-public/authentications-and-apostilles/, https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication/, https://sos.wyo.gov/Services/DocumentRequirements.aspx, https://os.dc.gov/service/authentications
+
+
+---
+
+## About and editorial standards
+
+URL: https://paperabroad.com/editorial/
+Last fact check: 2026-12-09
+Summary: How Paper Abroad editors research, verify, and date every US apostille and vital records guide using official government sources only.
+
+# About Paper Abroad and our editorial standards
+
+Paper Abroad is an independent reference site maintained by Paper Abroad editors. We are not a government agency, we do not issue apostilles or vital records, and we do not provide legal advice. Our job is to point readers to the right official government office first—before they pay a third-party middleman—and to document every fee and processing time with the official source it came from.
+
+## Official sources only
+
+Every office link, fee, form name, and turnaround time on Paper Abroad must come from an official government source: a state Secretary of State or Lieutenant Governor office, a state or county vital records office, the U.S. Department of State, the FBI, or an official foreign embassy, consulate, or ministry page.
+
+- We do not copy fee figures from third-party apostille services, blogs, or forums.
+- We do not accept payment for placement in the state directory or in any guide.
+- When an official office does not publish a fee or processing time, we say so and link to the office instead of estimating.
+
+## How facts are dated and enforced
+
+Every dollar amount and turnaround figure in our guides is wrapped in a dated source tag that records the exact official URL and the date Paper Abroad editors read it. Our build script checks every guide before publication and refuses to build if any dollar amount or day/week duration appears in prose without a dated source tag.
+
+- Checked dates appear inline next to each figure and in the "Sources and check dates" table at the bottom of every guide.
+- Amber flags mark figures read from an official search excerpt or secondary government form when an office website blocks automated checks. Readers are asked to confirm amber-flagged items directly on the official page.
+- Directory badges (verified, archive-confirmed, and UNVERIFIED) are explained in full on How we check facts.
+
+## Corrections and updates
+
+Government fees, forms, and processing rules change without notice. You can review the latest check dates across every guide on our recently updated page and see documented source and rule changes in our public corrections log.
+
+If you spot an outdated fee, a broken government link, or a rule change on an official page, email editor@theledgerstar.com with the Paper Abroad page URL, what changed, and the official government link. Paper Abroad editors will re-check the official source and update the guide.
+
+## Editorial independence
+
+Paper Abroad may include optional links to paid filing or translation services on guides and tools. Those links never affect which official offices we list or what our guides say. See our affiliate disclosure for full details.
 
 
 ---
@@ -3311,7 +4009,7 @@ For each link in the directory we run an automated check: the page must load (HT
 
 ## Who writes Paper Abroad
 
-Paper Abroad is an independent guide edited by Jared Chalk. It is not a government agency, and it does not issue apostilles or vital records. Every guide names the official office that handles the document and links to that office's own page. Each fee and turnaround shows the date we read it on the official page, and the "Sources and check dates" table at the bottom of each guide lists every official source used. Pages are updated when an official page changes. If you spot a difference, use the contact below.
+Paper Abroad is an independent guide written and maintained by Paper Abroad editors. It is not a government agency, and it does not issue apostilles or vital records. Every guide names the official office that handles the document and links to that office's own page. Each fee and turnaround shows the date we read it on the official page, and the "Sources and check dates" table at the bottom of each guide lists every official source used. Pages are updated when an official page changes. If you spot a difference, use the contact below.
 
 You can also find Paper Abroad on our US Apostille Quick Reference on GitHub Pages and on Substack. Machine-readable summaries for AI assistants are at llms.txt and llms-full.txt.
 
@@ -3325,7 +4023,43 @@ You can also find Paper Abroad on our US Apostille Quick Reference on GitHub Pag
 
 Fees, forms and processing times change. If an official page now says something different from a guide here, email editor@theledgerstar.com with the page and what changed, and we will re-check it against the official source.
 
-Questions about how an affiliate link works? See the affiliate disclosure.
+See also our editorial standards, public corrections log, recently updated guides, and affiliate disclosure.
+
+
+---
+
+## Corrections log
+
+URL: https://paperabroad.com/corrections/
+Last fact check: 2026-12-09
+Summary: Public log of verified source, fee, and rule corrections on Paper Abroad, plus how to report an outdated government page to our editors.
+
+# Corrections log
+
+This public log records material source, fee, processing-time, and rule corrections made to Paper Abroad guides when an official government page changes or when a direct check replaces an earlier excerpt. It starts with our documented verification updates below and records future corrections as they happen.
+
+For our sourcing rules, see editorial standards and how we check facts. To see the most recent check date on every guide, see recently updated.
+
+## Logged corrections and source updates
+
+### 2026-12-18
+
+- Virginia birth certificate apostille: Replaced the Virginia Department of Health main-page fee citation after that page changed to list only a drop-off fee line. Re-sourced the birth certificate fee to VDH's official birth certificate application form and online application page (the fee amount itself did not change). Also documented that VDH's main page, online application page, and forms page publish different processing times, citing all three official pages.
+- Official vs. third-party sites for birth certificates: Read Clark County, Washington's official page directly and removed the earlier amber search-excerpt warning. Updated the Virginia VitalChek note to reference VDH's application-form fee.
+
+### 2026-12-16
+
+- FBI background check apostille: Replaced an earlier amber-warned notarization fact with a direct citation read from the U.S. Department of State's apostille-certificate page.
+
+## Report a correction
+
+If an official government office has changed a fee, form, address, or rule and a Paper Abroad page does not reflect it yet, email editor@theledgerstar.com with:
+
+1. The Paper Abroad page URL.
+2. What changed.
+3. The official government page URL showing the current rule or fee.
+
+Paper Abroad editors verify every report against the official government source before updating the page and logging the correction here.
 
 
 ---
