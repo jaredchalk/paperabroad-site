@@ -503,6 +503,35 @@ Official sources cited: https://www.sos.ca.gov/notary/request-apostille, https:/
 
 ---
 
+## California diploma apostille: notarization, fee, steps
+
+URL: https://paperabroad.com/guides/california-diploma-apostille/
+Last fact check: 2026-12-23
+Summary: How to apostille a California diploma or transcript: what the Secretary of State requires of notarized documents, the state fee, and school-record rules.
+
+Short answer: To apostille a California diploma or transcript, the document must reach the California Secretary of State as an original notarized or certified document , or be signed by a California public official. The Secretary of State's apostille pages we read do not publish a separate rule for school records, so confirm with your school's registrar and the Secretary of State how your diploma or transcript should be certified before you notarize it.
+
+Key facts:
+- For apostille requests by mail, the California Secretary of State requires a check or money order payable to Secretary of State in the amount of $20.00 per Apostille requested. [source: https://www.sos.ca.gov/notary/request-apostille; checked 2026-12-23]
+- For in-person apostille requests there is a $20.00 fee for each Apostille requested, plus an additional $6.00 special handling fee for each different public official's signature to be authenticated, and the special handling fee applies to in-person requests only. [source: https://www.sos.ca.gov/notary/apostille-faqs; checked 2026-12-23]
+
+FAQ:
+Q: Does California publish a special rule for diplomas?
+A: Not on the Secretary of State apostille pages we read on 2026-12-23. Those pages require a document signed by a California public official or an original notarized or certified document, and say a photocopy is not acceptable. Confirm school-record details with the Secretary of State.
+Q: How much is a California apostille?
+A: The mail fee per apostille is listed above. In-person requests add a special handling fee for each different public official's signature.
+Q: Can the Secretary of State notarize my diploma copy?
+A: No. The Secretary of State says it does not provide notarial services, so notarize the document before submitting it.
+Q: Do I need a county clerk certification for a notarized diploma?
+A: We did not find a county clerk step for notarized school records on the California apostille pages. County clerk certification is mentioned there for certain local birth and death certificates.
+Q: Does a diploma need a federal apostille?
+A: Usually no. A school record is apostilled by the state; the U.S. Department of State handles federal documents such as FBI background checks. See apostille for federal documents .
+
+Official sources cited: https://www.sos.ca.gov/notary/request-apostille, https://www.sos.ca.gov/notary/apostille-faqs, https://www.epik.go.kr/web/epik/contents/ReqDoc04
+
+
+---
+
 ## California marriage certificate apostille: which office, fee, steps
 
 URL: https://paperabroad.com/guides/california-marriage-certificate-apostille/
@@ -885,6 +914,34 @@ Official sources cited: https://dos.fl.gov/sunbiz/other-services/apostille-notar
 
 ---
 
+## Florida diploma apostille: transcripts, notarization, fee
+
+URL: https://paperabroad.com/guides/florida-diploma-apostille/
+Last fact check: 2026-12-23
+Summary: How to apostille a Florida diploma or transcript: public and private school transcript rules, full notarial statements, and the Department of State fee.
+
+Short answer: Florida's Department of State lists school transcripts and diplomas among documents that can be apostilled, and notarized documents must carry a full notarial statement . For transcripts, the rule depends on the school: a public school or university transcript must be signed by the school registrar or issuing official , while a private school transcript can be a notarized copy signed by the student or custodian .
+
+Key facts:
+- The Florida Department of State lists its apostille fee as $10.00 per document, paid by check or money order payable to the Florida Department of State. [source: https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/; checked 2026-12-23]
+
+FAQ:
+Q: Who signs a Florida public university transcript for an apostille?
+A: The Department of State says to submit a notarized transcript signed by the school registrar or an issuing official, with a full notarial statement.
+Q: Can a student sign a copy of a private school transcript?
+A: Yes. For a Florida private school or university, the Department of State accepts a printed notarized transcript attesting the transcript is a copy and signed by the student or custodian.
+Q: How much is a Florida apostille?
+A: The per-document fee is listed above.
+Q: Does Florida say how to prepare a diploma?
+A: Florida lists diplomas as examples of documents that can be apostilled, but its accepted-documents page describes transcript rules only. Confirm diploma details with the Department of State.
+Q: Does a diploma need a federal apostille?
+A: Usually no. A school record is apostilled by the state; the U.S. Department of State handles federal documents such as FBI background checks. See apostille for federal documents .
+
+Official sources cited: https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/accepted-documents/, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/faq/, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/, https://www.epik.go.kr/web/epik/contents/ReqDoc04
+
+
+---
+
 ## Florida marriage certificate apostille: which office, fee, steps
 
 URL: https://paperabroad.com/guides/florida-marriage-certificate-apostille/
@@ -945,6 +1002,34 @@ Q: Does a Georgia birth certificate need to be notarized for an apostille?
 A: No. Birth certificates must be official certified copies with the signature and seal of the issuing Georgia state or county official, and these documents are never notarized.
 
 Official sources cited: https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information, https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-mail, https://dph.georgia.gov/ways-request-vital-record/fees, https://dph.georgia.gov/VitalRecords/how-do-i-order-georgia-birth-and-death-records-online, https://dph.georgia.gov/ways-request-vital-record, https://apps.gsccca.org/AuthenticationPrePayment/
+
+
+---
+
+## Georgia diploma apostille: notarization, GSCCCA fee, steps
+
+URL: https://paperabroad.com/guides/georgia-diploma-apostille/
+Last fact check: 2026-12-23
+Summary: How to apostille a Georgia diploma or transcript: diplomas and transcripts are notarized documents, no county certification is needed, and the GSCCCA fee.
+
+Short answer: Georgia lists diplomas and school transcripts as notarized documents . They must be properly notarized by a Georgia notary before the Georgia Superior Court Clerks' Cooperative Authority (GSCCCA) in Atlanta attaches the apostille. Notarized documents do not need a county certification first.
+
+Key facts:
+- The GSCCCA lists apostille fees as $3.00 per document. [source: https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information; checked 2026-12-23]
+
+FAQ:
+Q: Does a Georgia diploma need to be notarized?
+A: Yes. The GSCCCA lists diplomas or school transcripts among Georgia notarized documents that must be properly notarized before authentication.
+Q: Do I need a county certification for a notarized Georgia diploma?
+A: No. The GSCCCA says notarized documents do not require additional county certification prior to obtaining the apostille.
+Q: How much is a Georgia apostille?
+A: The GSCCCA fee per document is listed above.
+Q: Where are Georgia apostilles issued?
+A: At the GSCCCA in Atlanta, which says it is the only state agency authorized to issue apostilles for Georgia documents.
+Q: Does a diploma need a federal apostille?
+A: Usually no. A school record is apostilled by the state; the U.S. Department of State handles federal documents such as FBI background checks. See apostille for federal documents .
+
+Official sources cited: https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information, https://www.epik.go.kr/web/epik/contents/ReqDoc04
 
 
 ---
@@ -1127,6 +1212,65 @@ Official sources cited: https://ltgov.hawaii.gov/application-for-apostille-or-ce
 
 ---
 
+## How to apostille a diploma or transcript: steps, notarization, state rules
+
+URL: https://paperabroad.com/guides/how-to-apostille-a-diploma/
+Last fact check: 2026-12-23
+Summary: How to apostille a US diploma or transcript for use abroad: registrar certification, notarization, the county clerk step, and the state apostille.
+
+Short answer: A US diploma or transcript is a school record , not a vital record, so an apostille normally goes on a notarized version of it, and the state where the notary is commissioned issues that apostille through its Secretary of State (or equivalent office). The usual route is: Ask the school for the document, or make a copy of your diploma. Depending on the state, a school official (registrar) certifies the record, or you sign a statement that the copy is true. Have that signature notarized by a notary commissioned in that state . New York adds a county clerk step: notarized documents must first be certified by the county clerk of the county where the notary is commissioned. Send the notarized (and, in New York, county-certified) document to that state's apostille office . The U.S. Department of State is only for federal documents, such as an FBI background check. A diploma from a state school goes to the state, not the State Department.
+
+Key facts:
+- Beijing's official municipal government work-permit guide (published 2024-04-24) lists the required documents for a Foreigner's Work Permit as: a completed application form, supporting work-qualification documents, certificates of the highest academic degree (diploma) and professional qualification certificates authenticated by apostille (for Hague Convention member countries), certificates of no criminal record, physical health examination certificates, job contracts or employment certificates, valid passports, and bareheaded full-faced photos taken within 6 months. [source: https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/relevantservicesforworkinchina/202404/t20240424_3635199.html; checked 2026-12-23]
+
+FAQ:
+Q: Does a diploma need a federal apostille from the U.S. Department of State?
+A: Usually no. A diploma or transcript from a state school is apostilled by the state where it is notarized. The U.S. Department of State handles federal documents such as FBI background checks. If your school is a federal institution, confirm with that school and the State Department before you send anything.
+Q: Do I have to send my original diploma?
+A: Often not. Texas, Michigan, Washington and EPIK all describe notarized copies of a diploma. Ask the receiving authority whether it wants the original.
+Q: Does my university registrar have to sign?
+A: It depends on the state. New York, Illinois and Massachusetts describe a school official certifying the record. Texas and Michigan allow the student to sign a statement on a copy. Washington accepts signed official transcripts without a notary.
+Q: Which states need a county clerk certification for a diploma?
+A: New York requires notarized documents to be certified by the county clerk of the county where the notary is commissioned. Georgia says notarized documents do not need additional county certification.
+Q: Can I apostille a diploma from a school in another state?
+A: The apostille follows the state whose notary signed. Virginia and Massachusetts say out-of-state school records must be certified by the state of origin. Washington says it can process copies of out-of-state diplomas notarized by a Washington notary.
+Q: Do transcripts need to be opened if they are sealed?
+A: Follow the state and the receiving authority. Washington recommends opening a sealed high school transcript to check that it is signed by the principal or vice principal. If a program asks for sealed transcripts, keep them sealed unless the state tells you otherwise.
+
+Official sources cited: https://overseas.mofa.go.kr/us-sanfrancisco-en/brd/m_24318/view.do?seq=5&page=1, https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/, https://www.sec.state.ma.us/divisions/commissions/download/apostille_and_certification_information.pdf, https://www.sos.wa.gov/corporations-charities/apostilles-program/apostille-frequently-asked-questions, https://dos.ny.gov/apostille-certificate-authentication, https://www.ilsos.gov/departments/index/apostilles.html, https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf, https://www.michigan.gov/sos/faqs/office-of-the-great-seal/document-authentication, https://www.sosnc.gov/divisions/authentications/Apostille_Certificates, https://www.pa.gov/agencies/dos/programs/document-certification, https://www.epik.go.kr/web/epik/contents/ReqDoc04, https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information, https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/relevantservicesforworkinchina/202404/t20240424_3635199.html
+
+
+---
+
+## How to apostille a divorce decree: court copy vs divorce certificate
+
+URL: https://paperabroad.com/guides/how-to-apostille-a-divorce-decree/
+Last fact check: 2026-12-23
+Summary: How to apostille a US divorce decree for use abroad: why a certified copy from the court clerk is often needed, and when a divorce certificate won't work.
+
+Short answer: A divorce decree (also called a divorce judgment or final judgment of divorce) is a court record . To apostille it, you normally order a certified copy from the clerk of the court that granted the divorce , then send that certified copy to the apostille office of the state where the court sits. A divorce certificate or divorce verification from a state vital records office is a different, shorter document, and some states say it is not a substitute for the decree. Some states do apostille a vital-records divorce certificate, so check which document the receiving authority abroad asked for, and check that state's rules. Ask the foreign authority which document it wants: the court decree or a divorce certificate . Order a certified copy of the decree from the court clerk (or, if a certificate is accepted, from the issuing office your state names). Do not notarize a court-certified or vital-records copy where the state forbids it. Send it to that state's apostille office (Secretary of State or equivalent). Federal courts are the exception: federal court documents are handled at the federal level.
+
+Key facts:
+- Virginia lists a vital record (birth, death, marriage or divorce certificate) as a document that cannot be notarized and must be issued from the Virginia Department of Health Vital Records Division or a local DMV within the past 12 months, and lists Virginia-issued circuit court documents such as a divorce decree among documents it authenticates. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/; checked 2026-12-23]
+- Virginia says a court record cannot be notarized and must be issued from the appropriate Virginia Circuit Court within the past 12 months, and should contain a Certification of Official Record/Triple Seal two-page document. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/; checked 2026-12-23]
+
+FAQ:
+Q: Can I apostille a divorce certificate from the state vital records office instead of the decree?
+A: Sometimes. Florida and Virginia describe apostilles on vital-records divorce certificates. Other states point to the court: Illinois and Ohio name certified copies from the court clerk, and Texas says its verification letters are not legal substitutes for divorce decrees. Ask the receiving authority which document it needs.
+Q: Where do I get a certified copy of my divorce decree?
+A: From the clerk of the court that granted the divorce. Depending on the state, that may be the county clerk, circuit clerk, district clerk, superior court clerk or district court clerk.
+Q: Should I notarize my divorce decree?
+A: Usually no. Texas, Illinois and Virginia say court or recordable divorce documents cannot be notarized. Michigan says documents from a court clerk must be notarized to be authenticated, so follow your own state's rule.
+Q: Which state apostilles my divorce decree?
+A: The state where the court that granted the divorce is located.
+Q: Does New Jersey need an exemplified copy for a court record apostille?
+A: The New Jersey Courts say a requester must first receive the exemplified copy from the Superior Court Clerk's Office and forward it to the Division of Revenue.
+
+Official sources cited: https://www.health.ny.gov/vital_records/divorce.htm, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/marriage-or-divorce-record, https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Obtaining-Certified-Copies-of-Divorce-Records.aspx, https://www.dshs.texas.gov/vital-statistics/marriage-divorce-records, https://www.floridahealth.gov/certificates-records/divorce-certificates/, https://www.sos.texas.gov/notary-and-apostille/request-an-apostille, https://www.ilsos.gov/departments/index/apostilles.html, https://www.ohiosos.gov/assets/r-authentication-apostille-request-form.pdf, https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/accepted-documents/, https://www.nj.gov/treasury/revenue/apostilles.shtml, https://www.njcourts.gov/courts/superior-court-clerks-office/copies-court-records, https://www.njcourts.gov/faq/how-do-i-obtain-a-copy-of-a-final-judgment-of-divorce, https://www.michigan.gov/sos/faqs/office-of-the-great-seal/document-authentication, https://www.sec.state.ma.us/divisions/commissions/download/apostille_and_certification_information.pdf, https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information, https://www.hcch.net/en/states/authorities/details3/?aid=353
+
+
+---
+
 ## Idaho birth certificate apostille: which office, fee, turnaround
 
 URL: https://paperabroad.com/guides/idaho-birth-certificate-apostille/
@@ -1220,6 +1364,34 @@ Q: Can I get an Illinois birth certificate apostille in Chicago?
 A: Yes. The Index Department takes in-person requests at the Chicago office, the Springfield office or select DMV+ locations, and in most cases documents are processed while you wait, first-come, first-served. Mail requests go to the Index Department's Chicago address in Step 2.
 
 Official sources cited: https://www.cookcountyclerkil.gov/service/birth-certificates, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records.html, https://www.ilsos.gov/departments/index/apostilles.html, https://dph.illinois.gov/content/dam/soi/en/web/idph/files/resources/resources-birth-death-other-records/vital-records-fee-schedule.pdf, https://www.ilsos.gov/publications/pdf_publications/i213.pdf
+
+
+---
+
+## Illinois diploma apostille: registrar, notary, fee, steps
+
+URL: https://paperabroad.com/guides/illinois-diploma-apostille/
+Last fact check: 2026-12-23
+Summary: How to apostille an Illinois diploma or transcript: the school records official certifies and signs before a notary, then the Index Department apostilles
+
+Short answer: In Illinois, the school's records official (usually the registrar or principal) must certify and sign the transcript or diploma in the presence of a notary public , who notarizes that statement. Then send it with an Application for Authentication to the Illinois Secretary of State Index Department .
+
+Key facts:
+- Illinois charges $2 for each Apostille or Certificate, and each document requires its own separate Apostille or Certificate. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-23] [note: read via the Internet Archive copy of the official page captured 2026-11-23; ilsos.gov did not answer our automated requests on 2026-12-23. Confirm on the official page before you mail]
+
+FAQ:
+Q: Who signs an Illinois transcript or diploma for an apostille?
+A: Illinois says the school's records official, usually the registrar or principal, certifies and signs the record in the presence of a notary public, who then notarizes that statement.
+Q: How much is an Illinois apostille?
+A: The fee for each apostille or certificate is listed above.
+Q: Can Illinois apostille a diploma from another state?
+A: Illinois says it cannot certify out-of-state officials.
+Q: Where do I send an Illinois request?
+A: By mail to the Index Department in Chicago, or in person at the Chicago or Springfield offices or select DMV+ locations.
+Q: Does a diploma need a federal apostille?
+A: Usually no. A school record is apostilled by the state; the U.S. Department of State handles federal documents such as FBI background checks. See apostille for federal documents .
+
+Official sources cited: https://www.ilsos.gov/departments/index/apostilles.html, https://www.epik.go.kr/web/epik/contents/ReqDoc04
 
 
 ---
@@ -1761,6 +1933,34 @@ Official sources cited: https://www.sec.state.ma.us/divisions/commissions/aposti
 
 ---
 
+## Massachusetts diploma apostille: registrar, notary, fee
+
+URL: https://paperabroad.com/guides/massachusetts-diploma-apostille/
+Last fact check: 2026-12-23
+Summary: How to apostille a Massachusetts diploma or transcript: the school registrar certifies before a notary, out-of-state records are excluded, and the fee.
+
+Short answer: For a Massachusetts school, the school registrar certifies the record in the presence of a notary , and the notary notarizes the registrar's signature . The notarized transcript or diploma then goes to the Secretary of the Commonwealth for the apostille. Massachusetts will not certify school records from another state.
+
+Key facts:
+- Massachusetts says certifications and apostilles cost six dollars ($6.00) per document to be certified. [source: https://www.sec.state.ma.us/divisions/commissions/apostilles.htm; checked 2026-12-23]
+
+FAQ:
+Q: Who signs a Massachusetts diploma for an apostille?
+A: Massachusetts says the school registrar certifies to the record in the presence of a notary, and the notary notarizes the registrar's signature.
+Q: Can Massachusetts apostille a diploma from another state?
+A: No. Massachusetts says out-of-state school transcripts and diplomas must be certified by the state of origin.
+Q: How much is a Massachusetts apostille?
+A: The fee per document is listed above.
+Q: How long do mailed Massachusetts requests take?
+A: Massachusetts says mailed requests are processed within two to three weeks.
+Q: Does a diploma need a federal apostille?
+A: Usually no. A school record is apostilled by the state; the U.S. Department of State handles federal documents such as FBI background checks. See apostille for federal documents .
+
+Official sources cited: https://www.sec.state.ma.us/divisions/commissions/download/apostille_and_certification_information.pdf, https://www.sec.state.ma.us/divisions/commissions/apostilles.htm, https://www.epik.go.kr/web/epik/contents/ReqDoc04
+
+
+---
+
 ## Massachusetts marriage certificate apostille: office, fee, steps
 
 URL: https://paperabroad.com/guides/massachusetts-marriage-certificate-apostille/
@@ -1849,6 +2049,34 @@ Q: Can I apostille an out-of-state birth certificate in Michigan?
 A: No. Request the apostille from the state that issued the certificate. Find the right office in our directory .
 
 Official sources cited: https://www.michigan.gov/mdhhs/doing-business/vitalrecords/order-a-copy-of-a-vital-record, https://www.michigan.gov/sos/all-services/document-authentication-and-apostille
+
+
+---
+
+## Michigan diploma apostille: true copy statement, fee
+
+URL: https://paperabroad.com/guides/michigan-diploma-apostille/
+Last fact check: 2026-12-23
+Summary: How to apostille a Michigan diploma or transcript: a school official or the graduate signs a true copy statement, a Michigan notary acknowledges it.
+
+Short answer: Michigan notaries cannot certify that a copy is a true copy . Instead, a school official or the person named on the diploma signs a true copy statement, and a Michigan notary acknowledges that signature . The Office of the Great Seal then attaches the apostille.
+
+Key facts:
+- Michigan lists the Document Certification Fee as $1 per document, paid by money order or check made payable to the State of Michigan. [source: https://www.michigan.gov/sos/all-services/document-authentication-and-apostille; checked 2026-12-23]
+
+FAQ:
+Q: Can a Michigan notary certify a copy of my diploma?
+A: No. Michigan says notaries cannot state that a copy is a true copy; the notary acknowledges the signature of the school official or graduate who makes the true copy statement.
+Q: Can I sign the true copy statement myself?
+A: Michigan says the person named on the diploma can make a true copy statement on a copy of his or her original diploma.
+Q: How much is a Michigan apostille?
+A: The Document Certification Fee per document is listed above.
+Q: Are stamped notary signatures accepted?
+A: No. Michigan says original signatures are required on all notarized documents.
+Q: Does a diploma need a federal apostille?
+A: Usually no. A school record is apostilled by the state; the U.S. Department of State handles federal documents such as FBI background checks. See apostille for federal documents .
+
+Official sources cited: https://www.michigan.gov/sos/faqs/office-of-the-great-seal/document-authentication, https://www.epik.go.kr/web/epik/contents/ReqDoc04, https://www.michigan.gov/sos/all-services/document-authentication-and-apostille
 
 
 ---
@@ -2368,6 +2596,34 @@ Official sources cited: https://www.nj.gov/health/vital/order-vital/, https://ww
 
 ---
 
+## New Jersey diploma apostille: notarized documents, fee
+
+URL: https://paperabroad.com/guides/new-jersey-diploma-apostille/
+Last fact check: 2026-12-23
+Summary: How to apostille a New Jersey diploma or transcript: notarized documents need original ink signatures, and the Treasury charges a per-certificate fee.
+
+Short answer: A diploma or transcript is a school record, so in New Jersey it is handled as a notarized document . The Division of Revenue and Enterprise Services in the Department of the Treasury issues apostilles for documents notarized by New Jersey notaries . Its apostille page asks for the original ink signatures of the notary and the person who presented the document.
+
+Key facts:
+- The Treasury's fee schedule (Last Updated Wednesday, 07/01/26) lists all certificates, standings and Apostilles, each, at $25.00, and says the fee for Apostilles is $5 per certificate where the certificates are obtained in connection with the adoption of a child. [source: https://www.state.nj.us/treasury/revenue/fees.shtml; checked 2026-12-23]
+
+FAQ:
+Q: Does New Jersey publish a diploma-specific apostille rule?
+A: Not on the Treasury apostille page we read on 2026-12-23. That page covers notarized documents generally and requires original ink signatures. Confirm school-record details with the Division of Revenue.
+Q: How much is a New Jersey apostille?
+A: The Treasury fee schedule lists the fee per certificate above.
+Q: Can I submit a photocopy of a notarization?
+A: New Jersey asks for the original inked signature of the notary and of the person who presented the document.
+Q: How do I request a New Jersey apostille?
+A: Through the online Apostille/Certification Service, then mail or drop off the confirmation page with your documents.
+Q: Does a diploma need a federal apostille?
+A: Usually no. A school record is apostilled by the state; the U.S. Department of State handles federal documents such as FBI background checks. See apostille for federal documents .
+
+Official sources cited: https://www.nj.gov/treasury/revenue/apostilles.shtml, https://www.epik.go.kr/web/epik/contents/ReqDoc04, https://www.state.nj.us/treasury/revenue/fees.shtml
+
+
+---
+
 ## New Jersey marriage certificate apostille: office, fee, steps
 
 URL: https://paperabroad.com/guides/new-jersey-marriage-certificate-apostille/
@@ -2488,6 +2744,34 @@ Official sources cited: https://dos.ny.gov/apostille-certificate-authentication,
 
 ---
 
+## New York diploma apostille: registrar, county clerk, fee
+
+URL: https://paperabroad.com/guides/new-york-diploma-apostille/
+Last fact check: 2026-12-23
+Summary: How to apostille a New York diploma or transcript: school official certification, notarization, the county clerk step, and the Department of State fee.
+
+Short answer: A New York diploma or transcript needs three signatures in order : a school official certifies it, a notary public notarizes that official's signature, and the county clerk of the county where the notary is commissioned certifies the notary. Then the New York Department of State attaches the apostille.
+
+Key facts:
+- New York's Department of State says to submit the document with the necessary certifications with the required fee ($10 per document). [source: https://dos.ny.gov/apostille-certificate-authentication; checked 2026-12-23]
+
+FAQ:
+Q: Does a New York diploma need a county clerk certification?
+A: Yes. The Department of State says notarized documents must be certified by the county clerk of the county where the notary is certified to notarize.
+Q: Can I certify my own copy of my New York diploma?
+A: The Department of State says an official at the educational institution must certify that the document is an official record or a true copy, and that official's signature must be notarized.
+Q: How much is a New York apostille?
+A: The Department of State lists the required fee per document above.
+Q: Can New York apostille a diploma from a school in another state?
+A: The Department of State says it only authenticates public documents issued in New York State which are signed by a New York State official or county clerk.
+Q: Does a diploma need a federal apostille?
+A: Usually no. A school record is apostilled by the state; the U.S. Department of State handles federal documents such as FBI background checks. See apostille for federal documents .
+
+Official sources cited: https://dos.ny.gov/apostille-certificate-authentication, https://www.epik.go.kr/web/epik/contents/ReqDoc04
+
+
+---
+
 ## New York marriage certificate apostille: NYC vs. NY State
 
 URL: https://paperabroad.com/guides/new-york-marriage-certificate-apostille/
@@ -2581,6 +2865,34 @@ Q: Is the birth certificate site I found online the official one?
 A: Check it against NC Vital Records' own pages before you pay. Our guide to official vs. third-party sites for birth certificates explains how.
 
 Official sources cited: https://www.sosnc.gov/divisions/authentications, https://vitalrecords.nc.gov/faqs.htm, https://www.sosnc.gov/divisions/authentications/Apostille_Certificates, https://www.sosnc.gov/frequently_asked_questions/by_title/_Authentications, https://vitalrecords.nc.gov/fees.htm, https://vitalrecords.nc.gov/order.htm, https://vitalchek.com/Fax-Phone/NC%20Birth%20Certificate%20App.pdf, https://vitalrecords.nc.gov/, https://vitalrecords.nc.gov/processing-dates.htm, https://www.wake.gov/departments-government/register-deeds/vital-records/birth-death-marriage-certificates, https://www.sosnc.gov/, https://www.sosnc.gov/divisions/authentications/TurnAround_Times
+
+
+---
+
+## North Carolina diploma apostille: notary rule, fee, steps
+
+URL: https://paperabroad.com/guides/north-carolina-diploma-apostille/
+Last fact check: 2026-12-23
+Summary: How to apostille a North Carolina diploma or transcript: school records must be notarized by a North Carolina notary, a school seal is not enough.
+
+Short answer: North Carolina says diplomas and transcripts from its schools must be notarized by a North Carolina notary public , and a school seal from the registrar is not acceptable . A copy needs a notarized true copy affidavit . The North Carolina Secretary of State Authentication Office attaches the apostille.
+
+Key facts:
+- North Carolina lists $10.00 (US currency) per document for authentications. [source: https://www.sosnc.gov/divisions/authentications/Apostille_Certificates; checked 2026-12-23]
+
+FAQ:
+Q: Is a school seal enough for a North Carolina diploma apostille?
+A: No. North Carolina says school records must be notarized by a North Carolina notary public, and a school seal applied by the registrar is not acceptable.
+Q: What if I use a copy of my diploma?
+A: North Carolina says a copy requires a notarized affidavit saying the document is a true copy of the original.
+Q: How much is a North Carolina apostille?
+A: The fee per document is listed above.
+Q: Can North Carolina apostille a diploma from another state?
+A: No. North Carolina says it can't authenticate an out-of-state document.
+Q: Does a diploma need a federal apostille?
+A: Usually no. A school record is apostilled by the state; the U.S. Department of State handles federal documents such as FBI background checks. See apostille for federal documents .
+
+Official sources cited: https://www.sosnc.gov/divisions/authentications/Apostille_Certificates, https://www.sosnc.gov/frequently_asked_questions/by_title/_Authentications, https://www.epik.go.kr/web/epik/contents/ReqDoc04
 
 
 ---
@@ -2738,6 +3050,34 @@ Q: Can I apostille an out-of-state birth certificate in Ohio?
 A: No. Each state only apostilles vital records issued by its own officials. Find the right office in our directory .
 
 Official sources cited: https://odh.ohio.gov/know-our-programs/vital-statistics/how-to-order-certificates, https://codes.ohio.gov/ohio-revised-code/section-111.16
+
+
+---
+
+## Ohio diploma apostille: notarized documents, fee, steps
+
+URL: https://paperabroad.com/guides/ohio-diploma-apostille/
+Last fact check: 2026-12-23
+Summary: How to apostille an Ohio diploma or transcript: Ohio accepts documents notarized by an Ohio notary, and the request form lists the fee and address.
+
+Short answer: Ohio's Secretary of State apostilles documents that are issued by an Ohio official or notarized by an Ohio notary public . Its request form, Form 8003 , lists documents properly notarized by an Ohio notary among those acceptable for an apostille. We could not open an Ohio page with diploma-specific wording, so confirm with the Secretary of State how your school record should be signed.
+
+Key facts:
+- Ohio's Form 8003 says the fee is $5 per document, the exact fee is required, and cash should not be sent; acceptable payment types are check or money order, or a credit card authorization form. [source: https://www.ohiosos.gov/assets/r-authentication-apostille-request-form.pdf; checked 2026-12-23]
+
+FAQ:
+Q: Does Ohio publish a diploma-specific apostille rule?
+A: Not on the Ohio documents we could read on 2026-12-23. Form 8003 accepts documents properly notarized by an Ohio notary public. Confirm school-record details with the Secretary of State.
+Q: How much is an Ohio apostille?
+A: Form 8003 lists the fee per document above.
+Q: Can Ohio apostille a diploma notarized in another state?
+A: No. Form 8003 lists documents notarized by a notary commissioned in another state among documents that will be rejected.
+Q: How fast does Ohio process apostilles?
+A: Form 8003 says documents are processed within two to three days of receipt.
+Q: Does a diploma need a federal apostille?
+A: Usually no. A school record is apostilled by the state; the U.S. Department of State handles federal documents such as FBI background checks. See apostille for federal documents .
+
+Official sources cited: https://www.ohiosos.gov/records/authentications-and-apostilles, https://www.ohiosos.gov/assets/r-authentication-apostille-request-form.pdf, https://www.epik.go.kr/web/epik/contents/ReqDoc04
 
 
 ---
@@ -2912,6 +3252,34 @@ Q: Can I get a Pennsylvania apostille in person?
 A: Yes. Walk-ins are taken at the North Office Building in Harrisburg and processed while you wait, but note that the building's public entrance closes earlier than the office hours. The Department says the fastest, easiest way to get documents authenticated is to visit its office there.
 
 Official sources cited: https://www.pa.gov/services/dos/get-document-certifications---apostilles, https://www.pa.gov/agencies/health/programs/vital-records/birth-certificates, https://www.pa.gov/agencies/health/programs/vital-records/processing-times
+
+
+---
+
+## Pennsylvania diploma apostille: notarization, fee, steps
+
+URL: https://paperabroad.com/guides/pennsylvania-diploma-apostille/
+Last fact check: 2026-12-23
+Summary: How to apostille a Pennsylvania diploma or transcript: the Department of State requires notarization by a Pennsylvania notary, plus the fee and steps.
+
+Short answer: Pennsylvania says diplomas, transcripts and criminal record checks must be notarized by a Pennsylvania notary public before you request an apostille. The Pennsylvania Department of State then attaches the apostille.
+
+Key facts:
+- Pennsylvania says the Apostilles, certifications and other verifications are prepared by the Secretary of the Commonwealth for a $15.00 fee. [source: https://www.pa.gov/agencies/dos/programs/document-certification; checked 2026-12-23]
+
+FAQ:
+Q: Must a Pennsylvania diploma be notarized before an apostille?
+A: Yes. Pennsylvania says diplomas, transcripts and criminal record checks must be notarized by a Pennsylvania notary public prior to requesting an apostille or certification.
+Q: How much is a Pennsylvania apostille?
+A: The fee is listed above.
+Q: Does the notarial certificate need to be in English?
+A: Yes. Pennsylvania says the certificate of notarial act on notarized documents must be worded and completed using the English language.
+Q: How long do mailed Pennsylvania requests take?
+A: Pennsylvania says that for documents submitted by mail, typically allow about two to three weeks, not including mailing time.
+Q: Does a diploma need a federal apostille?
+A: Usually no. A school record is apostilled by the state; the U.S. Department of State handles federal documents such as FBI background checks. See apostille for federal documents .
+
+Official sources cited: https://www.pa.gov/agencies/dos/programs/document-certification, https://www.epik.go.kr/web/epik/contents/ReqDoc04
 
 
 ---
@@ -3426,6 +3794,34 @@ Official sources cited: https://www.dshs.texas.gov/vital-statistics/costs-fees, 
 
 ---
 
+## Texas diploma apostille: school records, notarization, fee
+
+URL: https://paperabroad.com/guides/texas-diploma-apostille/
+Last fact check: 2026-12-23
+Summary: How to apostille a Texas diploma or transcript: school official or student statements, Texas notarization rules, and the Secretary of State fee.
+
+Short answer: Texas treats diplomas and transcripts as school records that must be notarized by a Texas notary public . Either a school official signs a statement on an original school record, or the student or a parent/guardian signs a statement on a copy. Then send it with Form 2102 to the Texas Secretary of State .
+
+Key facts:
+- Texas says that for a request that is not for an international adoption, you will use the Request for Universal Apostille (Form 2102), and the fee is $15 per document. [source: https://www.sos.texas.gov/notary-and-apostille/request-an-apostille; checked 2026-12-23]
+
+FAQ:
+Q: Can I notarize a copy of my Texas diploma myself?
+A: Yes, for a copy. The Texas guide says a notarized copy of a school record must contain a statement of ownership and signature of the student or parent/guardian, plus a proper notarial certificate.
+Q: Does Texas require a county clerk certification for a diploma?
+A: Texas lists copies of a diploma and transcript as non-recordable documents that can be notarized by a Texas notary public. It does not list a county clerk step for them.
+Q: How much is a Texas apostille?
+A: The fee per document for Form 2102 requests is listed above.
+Q: Which form do I use?
+A: Form 2102, the Request for Universal Apostille, for requests that are not for an international adoption.
+Q: Does a diploma need a federal apostille?
+A: Usually no. A school record is apostilled by the state; the U.S. Department of State handles federal documents such as FBI background checks. See apostille for federal documents .
+
+Official sources cited: https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf, https://www.sos.texas.gov/notary-and-apostille/request-an-apostille, https://www.epik.go.kr/web/epik/contents/ReqDoc04
+
+
+---
+
 ## Texas marriage certificate apostille: which office, fee, steps
 
 URL: https://paperabroad.com/guides/texas-marriage-certificate-apostille/
@@ -3897,6 +4293,35 @@ Official sources cited: https://www.vdh.virginia.gov/content/uploads/sites/93/VS
 
 ---
 
+## Virginia diploma apostille: notarization, fee, steps
+
+URL: https://paperabroad.com/guides/virginia-diploma-apostille/
+Last fact check: 2026-12-23
+Summary: How to apostille a Virginia diploma or transcript: Virginia notary rules, how recent the notarization must be, out-of-state records, and the state fee.
+
+Short answer: A Virginia diploma or transcript is handled as a notarized document : it must be properly notarized by a Virginia notary within the past year , and then the Secretary of the Commonwealth attaches the apostille. Virginia will not certify school records from another state.
+
+Key facts:
+- Virginia says a notarized document must be properly notarized by a Virginia notary within the past 12 months. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/; checked 2026-12-23]
+- Virginia says the fee for authentication of documents is $10.00 per document (not per page), payable to the Secretary of the Commonwealth. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/; checked 2026-12-23]
+
+FAQ:
+Q: How recent must a Virginia notarization be for an apostille?
+A: Virginia sets a limit on how old the notarization can be; see the sourced fact in Step 1 above.
+Q: Can Virginia apostille a diploma from a school in another state?
+A: No. Virginia says out-of-state school transcripts or diplomas cannot be certified in Virginia and must be certified by the state of origin.
+Q: How much is a Virginia apostille?
+A: The fee per document is listed above.
+Q: What if my diploma copy was notarized in another state?
+A: Virginia says you must contact the Secretary of State of that state, and a Virginia resident may have a Virginia notary notarize the client's signature on a written declaration certifying the copy.
+Q: Does a diploma need a federal apostille?
+A: Usually no. A school record is apostilled by the state; the U.S. Department of State handles federal documents such as FBI background checks. See apostille for federal documents .
+
+Official sources cited: https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/, https://www.epik.go.kr/web/epik/contents/ReqDoc04, https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/
+
+
+---
+
 ## Virginia marriage certificate apostille: office, fee, steps
 
 URL: https://paperabroad.com/guides/virginia-marriage-certificate-apostille/
@@ -3966,6 +4391,34 @@ Q: Is the birth certificate site I found online the official one?
 A: DOH says VitalChek is its only contracted vendor. Our guide to official vs. third-party sites for birth certificates explains how to check. See also California and Arizona .
 
 Official sources cited: https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record/birth-record, https://www.sos.wa.gov/corporations-charities/apostilles-program/apostille-frequently-asked-questions, https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page, https://doh.wa.gov/licenses-permits-and-certificates/vital-records, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/ordering-vital-record, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/schedule-appointment, https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles, https://www.sos.wa.gov/corporations-charities/contact-us, https://www.sos.wa.gov/sites/default/files/2025-06/6.2025%20-%20Apostilles%20request%20form.pdf
+
+
+---
+
+## Washington diploma apostille: transcripts, diplomas, fee
+
+URL: https://paperabroad.com/guides/washington-diploma-apostille/
+Last fact check: 2026-12-23
+Summary: How to apostille a Washington diploma or transcript: signed official transcripts need no notary, diploma copies can be notarized, plus the state fee.
+
+Short answer: Washington is unusual: official transcripts from Washington State colleges and universities do not need to be notarized if they are signed by the registrar. For a diploma , the original needs no notary, and a notarized copy or a duplicate signed by the registrar, president or vice president is accepted. The Washington Secretary of State attaches the apostille.
+
+Key facts:
+- Washington lists standard processing at a fee of $15.00 per document, typically processed 7 to 10 business days of receiving your order. [source: https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page; checked 2026-12-23]
+
+FAQ:
+Q: Does a Washington university transcript need to be notarized?
+A: No, if it is an official transcript signed by the registrar. Washington says college and university transcripts do not need to be notarized.
+Q: Can I send my original Washington diploma?
+A: Yes. Washington says that if you are sending your original diploma, a notary is not required, but it does not recommend sending an original high school diploma because schools typically will not recreate it.
+Q: Can Washington apostille a diploma from another state?
+A: Washington says it can process copies of out-of-state diplomas if the copy is notarized by a Washington notary public.
+Q: How much is a Washington apostille?
+A: The standard fee per document is listed above.
+Q: Does a diploma need a federal apostille?
+A: Usually no. A school record is apostilled by the state; the U.S. Department of State handles federal documents such as FBI background checks. See apostille for federal documents .
+
+Official sources cited: https://www.sos.wa.gov/corporations-charities/apostilles-program/apostille-frequently-asked-questions, https://www.epik.go.kr/web/epik/contents/ReqDoc04, https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page
 
 
 ---
