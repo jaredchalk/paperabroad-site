@@ -587,6 +587,64 @@ Official sources cited: https://www.gsccca.org/notary-and-apostilles/apostilles/
 
 ---
 
+## Germany residence permit and marriage apostille: a guide for US citizens
+
+URL: https://paperabroad.com/guides/germany-residence-permit-and-marriage-apostille/
+Last fact check: 2026-12-23
+Summary: Which US documents need an apostille and certified German translation for a German residence permit or marriage at a Standesamt, and how the rules work.
+
+Short answer: Germany is a Hague Apostille country, so US public documents used for a German residence permit (such as marriage or birth certificates for family reunification) or marriage at a German Standesamt receive a state apostille from the US state that issued them — not consular legalization. US citizens may enter Germany without a visa and apply for a residence permit in Germany, or apply for a national visa at a German mission in the US first. For marriage in Germany, the local Standesamt sets the document list and commonly requires a fresh US birth certificate issued within six months , apostilles on foreign civil records or divorce decrees, and certified German translations (often by a court-authorized translator listed in Germany's official justiz-dolmetscher.de database). We are not lawyers or immigration advisers, and this guide does not assess whether you qualify for any permit.
+
+Key facts:
+- The U.S. Embassy in Germany states that German authorities require documents such as your birth certificate to have been issued within the last 6 months, so you may need to order a new certified copy; birth certificates for any prior children with your fiancé(e) must also be presented. [source: https://de.usembassy.gov/marriage-abroad-faqs/; checked 2026-12-23]
+- The U.S. Embassy in Germany cautions that if you are only allowed to stay in Germany for 90 days without a visa, gathering all documents required by the Standesamt can be tight, and advises having your fiancé(e) in Germany start the registration process before you arrive. [source: https://de.usembassy.gov/marriage-abroad-faqs/; checked 2026-12-23]
+
+FAQ:
+Q: Is Germany a Hague Apostille country?
+A: Yes. Germany ratified the 1961 Hague Apostille Convention in 1965 (in force February 1966), and the United States joined in 1981, so US public documents for Germany get an apostille rather than embassy legalization.
+Q: Can US citizens apply for a German residence permit after arriving in Germany?
+A: Yes. Make it in Germany states that US citizens may enter Germany without a visa and apply for a residence permit at the local Ausländerbehörde , though you cannot start working until the residence permit is granted.
+Q: How recent must my US birth certificate be to marry in Germany?
+A: The U.S. Embassy in Germany notes that German authorities generally require documents such as your birth certificate to have been issued within the last six months.
+Q: Where do I get an apostille on my US birth or marriage certificate for Germany?
+A: From the Secretary of State (or designated apostille authority) of the US state that issued the original certificate.
+Q: Do I need a German translation of my US documents?
+A: For marriage at a Standesamt , German translations are routinely required, often by a German court-authorized translator (searchable on justiz-dolmetscher.de ). For residence permits, requirements vary by local Ausländerbehörde — confirm before ordering.
+
+Official sources cited: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://de.usembassy.gov/apostille-information/, https://www.make-it-in-germany.com/en/visa-residence/procedure/do-i-need-visa, https://de.usembassy.gov/marriage-abroad-faqs/, https://www.justiz-dolmetscher.de/Recherche/en/Suchen
+
+
+---
+
+## Greece Golden Visa and citizenship by descent apostille guide
+
+URL: https://paperabroad.com/guides/greece-golden-visa-and-citizenship-apostille/
+Last fact check: 2026-12-23
+Summary: Which US documents need an apostille and official Greek translation for Greece's Golden Visa, residence permits, and Greek citizenship by descent.
+
+Short answer: Greece is a Hague Apostille country, and Greek authorities strictly enforce both a Hague apostille and an official Greek translation on foreign public documents. For Greek citizenship by descent (registering US births, marriages, and deaths through a Greek consulate in the US so you can be recorded in a Greek Municipality's Dimotologio ), Greek consulates require original long-form US certificates authenticated with a state apostille . For Greece's Golden Visa (permanent residence permit for investors) and other residence permits, foreign civil status documents — such as US marriage and birth certificates for family members — must carry a state apostille and an official Greek translation (for example, through the Greek Ministry of Foreign Affairs' Register of Certified Translators). Always apostille each US document before having it translated into Greek. We are not lawyers or immigration advisers, and this guide does not assess whether you qualify for any visa or citizenship claim.
+
+Key facts:
+- $18 per person for an FBI Identity History Summary Check [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks; checked 2026-12-16] [note: Reused from our 2026-12-16 reading of fbi.gov]
+- mail requests processed within 5 weeks from receipt and walk-in requests within 7 business days [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-12-16] [note: Reused from our 2026-12-16 reading of travel.state.gov]
+
+FAQ:
+Q: Is Greece a Hague Apostille country?
+A: Yes. Greece ratified the 1961 Hague Apostille Convention in 1985 (in force May 1985), so US public documents for Greece receive an apostille rather than consular legalization.
+Q: Do US birth and marriage certificates need an apostille for Greek citizenship by descent?
+A: Yes. Greece's missions in the US state that original certificates of birth, marriage, and death must be authenticated with a Hague apostille from the issuing US state.
+Q: Which Greek consulate handles my citizenship or registration filing?
+A: Under the principle of territoriality, vital events are declared at the Greek consulate with jurisdiction over the US state where the event occurred, and citizenship inquiries start with the consulate covering your US state of residence (listed on mfa.gr/usa/en/services/citizen-services/greek-citizenship/ ).
+Q: Should I apostille my US documents before translating them into Greek?
+A: Yes. The Greek Ministry of Foreign Affairs states that certified translators on its Register officially translate Hague-country public documents provided they are already accompanied by the Hague Apostille.
+Q: What documents need an apostille for the Greek Golden Visa?
+A: Typically US civil records for family members (marriage and birth certificates) and any US-notarized power of attorney used in Greece. Confirm your exact list with your Greek attorney or migration authority before ordering.
+
+Official sources cited: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://www.mfa.gr/usa/en/services/citizen-services/apostille/, https://www.mfa.gr/usa/en/services/citizen-services/greek-citizenship/, https://www.mfa.gr/usa/en/services/citizen-services/registrations-declarations-birth-marriage-death/, https://migration.gov.gr/en/golden-visa/, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks, https://eforms.state.gov/Forms/ds4194.pdf, https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html, https://www.mfa.gr/en/services/register-of-certified-translators/
+
+
+---
+
 ## Hague vs. non-Hague countries: what your document needs
 
 URL: https://paperabroad.com/guides/hague-vs-non-hague-countries-what-your-document-needs/
@@ -775,6 +833,34 @@ Q: Can Iowa apostille a birth certificate from another state?
 A: No. Only the state that issued the record can apostille it.
 
 Official sources cited: https://hhs.iowa.gov/family-community/vital-records, https://sos.iowa.gov/notaries/apostilles-and-certifications, https://sos.iowa.gov/business/pdf/APCERT.pdf
+
+
+---
+
+## Ireland Foreign Births Register documents and apostille guide
+
+URL: https://paperabroad.com/guides/ireland-foreign-births-register-apostille/
+Last fact check: 2026-12-23
+Summary: Which US birth, marriage, and death certificates you need for Ireland's Foreign Births Register, official fees, and whether US records need an apostille.
+
+Short answer: If you are applying for Irish citizenship by descent through an Irish-born grandparent (or a parent who was an Irish citizen born abroad), you apply through Ireland's Foreign Births Register (FBR) run by the Department of Foreign Affairs. Ireland is a Hague Apostille country, but Ireland's official FBR document checklist does not list an apostille requirement for US English-language civil certificates — instead, it requires original state-issued long-form civil birth, marriage, and death certificates (showing parental details) for you, your Irish-citizen parent, and your Irish-born grandparent, plus witnessed ID copies and proofs of address. Because FBR processing currently takes roughly a year and incomplete packets are returned unprocessed, getting the exact long-form originals right the first time matters more than adding unnecessary stamps. We are not lawyers or immigration advisers, and this guide does not assess whether you qualify for Irish citizenship.
+
+Key facts:
+- Ireland's Department of Foreign Affairs states that Foreign Birth Registration applications are processed in strict date order and the process is currently taking approximately 12 months. [source: https://www.ireland.ie/en/dfa/citizenship/born-abroad/registering-a-foreign-birth/; checked 2026-12-23]
+
+FAQ:
+Q: Do US birth, marriage, and death certificates need an apostille for Ireland's Foreign Births Register?
+A: Ireland's official Foreign Births Register checklist on ireland.ie (checked 2026-12-23) does not list an apostille requirement for US civil certificates. It requires original state-issued long-form civil certificates showing parental details.
+Q: Does Ireland return my original US certificates?
+A: Yes — Ireland's FBR fee includes a non-refundable postage and handling charge for returning your certificates. Still, ordering dedicated fresh certified copies from each US state lets you keep your personal family originals at home.
+Q: How much does Ireland's Foreign Births Register cost?
+A: Ireland sets separate online fees for adults and minors, each including registration, certificate, and return postage; see the official fees section above for the exact euro amounts.
+Q: How long does Foreign Birth Registration take?
+A: Ireland's Department of Foreign Affairs states applications are processed in strict date order; see the official processing-time estimate in the section above.
+Q: Do I need a translation for US documents?
+A: No, US civil records issued in English do not need translation. Only records in another language require a certified translation.
+
+Official sources cited: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://www.ireland.ie/en/dfa/citizenship/born-abroad/, https://www.ireland.ie/en/dfa/citizenship/born-abroad/registering-a-foreign-birth/
 
 
 ---
@@ -1004,6 +1090,37 @@ Q: Need another East Coast state?
 A: See our New York and Pennsylvania birth certificate apostille guides, or browse the full state directory .
 
 Official sources cited: https://www.sec.state.ma.us/divisions/commissions/apostilles.htm, https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate, https://www.sec.state.ma.us/divisions/regional-offices/locations.htm, https://www.sec.state.ma.us/divisions/commissions/commissions.htm, https://www.sec.state.ma.us/divisions/regional-offices/fall-river.htm, https://www.sec.state.ma.us/divisions/regional-offices/springfield.htm
+
+
+---
+
+## Mexico residency and marriage apostille: a guide for US citizens
+
+URL: https://paperabroad.com/guides/mexico-residency-and-marriage-apostille/
+Last fact check: 2026-12-23
+Summary: Which US documents need an apostille and Spanish translation for Mexican residency visas and marriage in Mexico, and where consulates differ.
+
+Short answer: Whether a US document needs an apostille for Mexico depends on where you file it . For temporary or permanent residency visas applied for at a Mexican consulate in the United States, the consulate checklists we read focus on passports, financial statements, and (for family unity) birth or marriage certificates — and do not list an FBI background check on their standard checklists. Several US-based Mexican consulates waive apostilles on US civil documents at the visa appointment, while Mexican authorities inside Mexico (including a local Civil Registry office for marriage in Mexico , or immigration offices when presenting foreign civil records) generally require US birth, marriage, and divorce certificates to carry a state apostille and an official Spanish translation . Confirm your exact consulate or municipal Civil Registry checklist before ordering documents. We are not lawyers or immigration advisers, and this guide does not assess whether you qualify for any visa or marriage license.
+
+Key facts:
+- The Mexican Consulate in Washington, D.C. lists a temporary resident visa for stays of more than 180 days and less than 4 years, with a non-refundable application processing fee of $56.00 (Visa or MasterCard), requiring either 12 months of bank/investment statements or 6 months of job/pension income statements (original or bank-stamped). [source: https://consulmex.sre.gob.mx/washington/images/2026/visas/eng/Temporary_resident.pdf; checked 2026-12-23]
+- The Mexican Consulate in San Diego lists a $56.00 non-refundable processing fee (cash only) and says the consulate may take up to 10 business days to process a visa application; it asks for marriage or birth certificates issued by a competent legal authority for family reunification, and notes that documents issued in countries other than Mexico or the United States must carry an apostille or legalization and an official Spanish translation. [source: https://consulmex.sre.gob.mx/sandiego/images/visasingles2026/5e_Temporary_Resident_Visa_-_Family_Reunification.pdf; checked 2026-12-23]
+- The Mexican Consulate in New York lists permanent resident visa applications as processed in a period of 10 business days, with a non-refundable consular fee of $54.00 in cash (exact change) on its published checklist, requiring bank statements (12 months) or pension/paystubs (6 months) for retirees, or a marriage certificate and birth certificate/passport for family unification. [source: https://consulmex.sre.gob.mx/nuevayork/phocadownload/6.66%20Permanent%20Residents.pdf; checked 2026-12-23]
+- $18 per person for an Identity History Summary Check [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks; checked 2026-12-16] [note: Reused from our 2026-12-16 reading of fbi.gov; confirm current fee before ordering]
+
+FAQ:
+Q: Do I need an FBI background check apostilled for Mexican temporary or permanent residency?
+A: The official 2026 Mexican consulate checklists we read (Washington, D.C., San Diego, New York) do not list an FBI background check for standard economic-solvency or family-reunification residency visas. Always verify on the specific consulate's page where you book your appointment.
+Q: Does a US birth or marriage certificate need an apostille for a Mexican consulate visa?
+A: Consulates differ. San Diego and Philadelphia state that public documents issued outside Mexico or the United States must be apostilled, meaning US records are often accepted without an apostille at the US consulate itself — but Mexican authorities inside Mexico generally require an apostille on US civil records.
+Q: Do I need an apostilled US birth certificate to get married in Mexico?
+A: Yes. The U.S. Embassy in Mexico lists an apostilled US birth certificate translated into Spanish among standard Civil Registry requirements, though exact lists vary by Mexican state.
+Q: Where do I get an apostille for my US birth certificate to use in Mexico?
+A: From the Secretary of State (or designated apostille office) of the US state that issued your birth certificate. The U.S. Embassy in Mexico cannot apostille US state records.
+Q: Can I use any Spanish translator for marriage in Mexico?
+A: Not always. Many Mexican Registro Civil offices require a perito traductor certified by a Mexican state court. Ask the specific Civil Registry office before paying for a translation in the US.
+
+Official sources cited: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://consulmex.sre.gob.mx/sanfrancisco/index.php/registro-civil-y-poderes-notariales/legalizaciones-y-apostillas, https://consulmex.sre.gob.mx/washington/images/2026/visas/eng/Temporary_resident.pdf, https://consulmex.sre.gob.mx/sandiego/images/visasingles2026/5e_Temporary_Resident_Visa_-_Family_Reunification.pdf, https://consulmex.sre.gob.mx/filadelfia/visas, https://consulmex.sre.gob.mx/nuevayork/phocadownload/6.66%20Permanent%20Residents.pdf, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks, https://eforms.state.gov/Forms/ds4194.pdf, https://mx.usembassy.gov/marriage/
 
 
 ---
