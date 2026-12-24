@@ -1933,6 +1933,115 @@ Official sources cited: https://www.hcch.net/en/instruments/conventions/status-t
 
 ---
 
+## Teach English in China (Z visa): US apostille and work permit guide
+
+URL: https://paperabroad.com/guides/teach-english-in-china-apostille/
+Last fact check: 2026-12-23
+Summary: Which US documents need an apostille for a China Z visa and Foreigner's Work Permit, including your FBI background check, bachelor's diploma, and timing.
+
+Short answer: Since November 7, 2023 , China has been part of the Hague Apostille Convention, so US documents for a China Z (work) visa and Foreigner's Work Permit now need a US apostille — not Chinese embassy legalization. To teach English in China, your employer applies online for your Notification Letter of Foreigner's Work Permit first using your apostilled bachelor's degree diploma (notarized copy + state Secretary of State apostille) and your apostilled criminal record check (FBI Identity History Summary + U.S. Department of State federal apostille, issued within six months), along with a physical health examination (or pre-entry health commitment letter) and job contract. Once the Notification Letter is issued, you apply for the Z visa at the Chinese Embassy or Consulate-General covering your US state. We are not lawyers or immigration advisers, and this guide does not assess whether you qualify for any visa or work permit.
+
+Key facts:
+- Beijing's official municipal government work-permit guide (published 2024-04-24) lists the required documents for a Foreigner's Work Permit as: a completed application form, supporting work-qualification documents, certificates of the highest academic degree (diploma) and professional qualification certificates authenticated by apostille (for Hague Convention member countries), certificates of no criminal record, physical health examination certificates, job contracts or employment certificates, valid passports, and bareheaded full-faced photos taken within 6 months. [source: https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/relevantservicesforworkinchina/202404/t20240424_3635199.html; checked 2026-12-23]
+- Both Beijing's and Shanghai's official municipal government work-permit guides state that the certificate of no criminal record must be issued within 6 months prior to the application, and Beijing specifies that a foreign criminal record certificate must be apostilled (or certified where non-Hague). [source: https://english.beijing.gov.cn/livinginbeijing/annualaalaryincome/steps/202005/t20200519_1902518.html; checked 2026-12-23]
+- Shanghai's 2026 Foreigner's Work Permit guide similarly states that the no-criminal-record certificate must be issued within the last 6 months before application. [source: https://english.shanghai.gov.cn/en-ServicesandGuides-FAQs-WorkPermits/20261027/a9d7028bf46c4ce885ad21ec2aaaf0aa.html; checked 2026-12-23]
+- An FBI Identity History Summary Check costs $18 per person, and you cannot pay extra for faster service. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks; checked 2026-12-16]
+- The FBI lists online requests as within 48 hours of visiting a United States Post Office location for electronic fingerprints, or approximately 10 days after the FBI receives a mailed fingerprint card; by mail, up to 15 days, with additional time allowed for mail delivery. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks; checked 2026-12-16]
+- The U.S. Department of State authentication fee is $20.00 per document on Form DS-4194, charged whether or not you receive an authentication certification, and the exact amount is required. [source: https://eforms.state.gov/Forms/ds4194.pdf; checked 2026-12-16]
+- The State Department's request page (Last Updated November 18, 2026) says mail requests are processed within 5 weeks from the day they are received, and walk-in drop-off and pick-up requests are processed within 7 business days. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-12-16]
+- Shanghai's 2026 Foreigner's Work Permit guide states that the medical examination certificate must be issued within 6 months before application, and notes that a health commitment letter can be used before entry (with the official Chinese inspection and quarantine health exam completed after arrival). [source: https://english.shanghai.gov.cn/en-ServicesandGuides-FAQs-WorkPermits/20261027/a9d7028bf46c4ce885ad21ec2aaaf0aa.html; checked 2026-12-23]
+- A Chinese Embassy Z-visa guide (published 2024-11-18) lists the core Z-visa documents as: an original passport valid for at least 6 months with at least one blank visa page (plus bio-page photocopy), a signed online Visa Application Form and Confirmation from consular.mfa.gov.cn/VISA/, a color photo taken within the last 6 months on a plain white background, and the Notification Letter of Foreigner's Work Permit in the People's Republic of China (for work periods of more than 90 days or no more than 90 days). [source: https://pg.china-embassy.gov.cn/eng/lsyw/zjfw/202412/t20241223_11515014.htm; checked 2026-12-23]
+
+FAQ:
+Q: Do I still need Chinese embassy legalization for US documents?
+A: No. Since November 7, 2023, the Hague Apostille Convention has been in force between China and the United States, and the Chinese Embassy and Consulates-General in the US ceased consular authentication services. A US apostille replaces the old embassy-legalization chain.
+Q: Where do I apostille my FBI background check for China?
+A: At the U.S. Department of State Office of Authentications in Washington, D.C., using Form DS-4194. Do not notarize the FBI report and do not send it to a state Secretary of State.
+Q: Where do I apostille my bachelor's diploma for China?
+A: First get a notarized copy of your diploma (from a local notary public or your university registrar, following that state's rules), then send it to the Secretary of State of the state where the notary is commissioned.
+Q: How long is my FBI background check valid for a China work permit?
+A: Beijing's and Shanghai's official Foreigner's Work Permit guides both state that the no-criminal-record certificate must be issued within six months before the work-permit application is submitted.
+Q: Do I need to translate my apostilled diploma and FBI check into Chinese?
+A: Requirements vary by city and employer. Ask your hiring school whether they prepare the Chinese translations locally or require certified Chinese translations from you before uploading to the work-permit system.
+Q: What document do I need from my employer before applying for the Z visa?
+A: Your employer must first obtain the Notification Letter of Foreigner's Work Permit online in China and send it to you. You submit that letter with your passport, photo, and online visa form when applying for the Z visa.
+
+Official sources cited: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://us.china-embassy.gov.cn/eng/lsfw/zj/gz/202310/t20231025_11167576.htm, https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/relevantservicesforworkinchina/202404/t20240424_3635199.html, https://english.beijing.gov.cn/livinginbeijing/annualaalaryincome/steps/202005/t20200519_1902518.html, https://english.shanghai.gov.cn/en-ServicesandGuides-FAQs-WorkPermits/20261027/a9d7028bf46c4ce885ad21ec2aaaf0aa.html, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks, https://eforms.state.gov/Forms/ds4194.pdf, https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html, https://pg.china-embassy.gov.cn/eng/lsyw/zjfw/202412/t20241223_11515014.htm
+
+
+---
+
+## Teach English in Japan: US visa, FBI check and apostille guide
+
+URL: https://paperabroad.com/guides/teach-english-in-japan-apostille/
+Last fact check: 2026-12-23
+Summary: What US documents you need to teach English in Japan through JET or a private school, when an apostille is or is not required, and how the visa works.
+
+Short answer: Unlike South Korea and China, teaching English in Japan does not usually require an apostille on your FBI background check or bachelor's diploma. Japan is a Hague Apostille country, so US apostilles are valid there when requested, but Japan's Ministry of Foreign Affairs (MOFA) issues working visas ( Instructor for public/private K-12 schools, Engineer/Specialist in Humanities/International Services for private conversation schools) based on a Certificate of Eligibility (CoE) sponsored by your employer in Japan. For the government-run JET Program , shortlisted US candidates submit an unopened FBI Identity History Summary, official transcripts, proof of graduation, and a Certificate of Health — do not open your FBI envelope to send it for an apostille unless your coordinator specifically instructs you to. We are not lawyers or immigration advisers, and this guide does not assess whether you qualify for any visa or teaching placement.
+
+Key facts:
+- Japan's Immigration Services Agency defines the Instructor status as language and other instruction at elementary, junior high, compulsory education, senior high, secondary, special needs, specialized training, or equivalent schools in Japan (for example, language teachers at junior high and high schools), with periods of stay of 5 years, 3 years, 1 year, or 3 months. [source: https://www.moj.go.jp/isa/applications/status/instructor.html?lang=en; checked 2026-12-23]
+- Japan's Immigration Services Agency lists language teachers at private companies (私企業の語学教師) among the examples for Engineer/Specialist in Humanities/International Services, with periods of stay of 5 years, 3 years, 1 year, or 3 months. [source: https://www.moj.go.jp/isa/applications/status/gijinkoku.html?lang=en; checked 2026-12-23]
+- The Consulate-General of Japan in Detroit (updated 2026-03-23) states that a work or long-term visa is required for stays in Japan longer than 90 days or any paid activity, and that a sponsor in Japan (such as an employer or school) must apply for a Certificate of Eligibility at the local immigration office in Japan on your behalf before you apply for the visa. [source: https://www.detroit.us.emb-japan.go.jp/itpr_en/workandlongtermstay.html; checked 2026-12-23]
+- An FBI Identity History Summary Check costs $18 per person, and you cannot pay extra for faster service. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks; checked 2026-12-16]
+- The U.S. Department of State authentication fee is $20.00 per document on Form DS-4194, charged whether or not you receive an authentication certification, and the exact amount is required. [source: https://eforms.state.gov/Forms/ds4194.pdf; checked 2026-12-16]
+- The State Department's request page (Last Updated November 18, 2026) says mail requests are processed within 5 weeks from the day they are received, and walk-in drop-off and pick-up requests are processed within 7 business days. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-12-16]
+
+FAQ:
+Q: Do I need an apostille to teach English in Japan?
+A: Usually no. MOFA Japan's working-visa requirements center on a Certificate of Eligibility sponsored by your employer, and JET Program USA does not require apostilles on your FBI background check or diploma. Only get an apostille if your specific employer, school, or Japanese municipal office asks for one.
+Q: Should I apostille my FBI background check for the JET Program?
+A: No — JET Program USA explicitly tells candidates not to open hard-copy FBI background check envelopes when they arrive. Opening the envelope to send it to the State Department would violate JET's unopened-envelope instruction.
+Q: Can I use an FBI-approved channeler for the JET Program?
+A: Yes. JET Program USA states that either a direct FBI request or an FBI-approved channeler is acceptable, as long as you confirm the channeler provides a criminal history check for overseas employment.
+Q: Which Japanese visa do English teachers receive?
+A: Public and K-12 school teachers (including JET ALTs) typically receive the Instructor visa, while teachers at private conversation schools (eikaiwa) typically receive the Engineer/Specialist in Humanities/International Services visa.
+Q: What if my Japanese school asks for an apostilled diploma anyway?
+A: Have a copy of your bachelor's diploma notarized (by a local notary public or your university registrar, following that state's notarization rules) and submit it to the Secretary of State of the state where the notary is commissioned.
+Q: Do my US documents need to be translated into Japanese?
+A: Standard JET applications and MOFA working-visa packets for US citizens accept English-language US degrees and transcripts. If a private employer or municipal office asks for a Japanese translation of a specific document (such as a marriage certificate for registration), confirm their format rules before paying a translator.
+
+Official sources cited: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://www.moj.go.jp/isa/applications/status/instructor.html?lang=en, https://www.moj.go.jp/isa/applications/status/gijinkoku.html?lang=en, https://www.detroit.us.emb-japan.go.jp/itpr_en/workandlongtermstay.html, https://www.mofa.go.jp/j_info/visit/visa/long/visa1.html, https://jetprogramusa.org/required-documents/, https://jetprogramusa.org/faq/do-i-need-to-submit-the-fbi-background-check-with-the-initial-application/, https://jetprogramusa.org/faq/i-know-that-all-candidates-who-are-selected-after-the-interview-stage-must-provide-an-fbi-criminal-history-summary-what-is-the-earliest-i-should-request-it/, https://jetprogramusa.org/faq/where-do-i-send-the-fbi-background-check/, https://jetprogramusa.org/faq/the-fbi-website-lists-two-options-should-i-get-the-background-check-directly-from-the-fbi-or-can-i-use-one-of-the-fbi-approved-channelers-to-complete-my-background-check/, https://jetprogramusa.org/faq/who-can-fill-out-the-certificate-of-health/, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks, https://eforms.state.gov/Forms/ds4194.pdf, https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html
+
+
+---
+
+## Teach English in South Korea (E-2 visa): US apostille guide
+
+URL: https://paperabroad.com/guides/teach-english-in-south-korea-apostille/
+Last fact check: 2026-12-23
+Summary: Which US documents need an apostille to teach English in South Korea, including your FBI background check, bachelor's diploma, transcripts, and visa steps.
+
+Short answer: To teach English in South Korea on an E-2 Foreign Language Instructor visa (through public-school programs like EPIK or a private academy), US citizens usually need two apostilled documents: a national FBI background check with a federal apostille from the U.S. Department of State (not a state apostille) and a notarized copy of a bachelor's degree diploma with a state apostille from the Secretary of State where it was notarized. Public-school programs like EPIK also require sealed university transcripts alongside the apostilled diploma. Both the United States and South Korea are parties to the Hague Apostille Convention, so no embassy legalization is needed. We are not lawyers or immigration advisers, and this guide does not assess whether you qualify for any visa or teaching placement.
+
+Key facts:
+- EPIK states that the criminal record check must be dated within 6 months of the contract starting date (for example, starting August 1 for a main February Spring intake, or February 1 for a main August Fall intake). [source: https://www.epik.go.kr/web/epik/contents/ReqDoc03; checked 2026-12-23]
+- An FBI Identity History Summary Check costs $18 per person, and you cannot pay extra for faster service. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks; checked 2026-12-16]
+- The FBI lists online requests as within 48 hours of visiting a United States Post Office location for electronic fingerprints, or approximately 10 days after the FBI receives a mailed fingerprint card; by mail, up to 15 days, with additional time allowed for mail delivery. [source: https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks; checked 2026-12-16]
+- The U.S. Department of State authentication fee is $20.00 per document on Form DS-4194, charged whether or not you receive an authentication certification, and the exact amount is required. [source: https://eforms.state.gov/Forms/ds4194.pdf; checked 2026-12-16]
+- The State Department's request page (Last Updated November 18, 2026) says mail requests are processed within 5 weeks from the day they are received, and walk-in drop-off and pick-up requests are processed within 7 business days. [source: https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html; checked 2026-12-16]
+- The Consulate General of the Republic of Korea in Seattle (page dated 2026-01-02) lists E-2 visa processing time as 3-4 weeks with no expedited service, and a $45 visa fee for US citizens (money orders only by mail). [source: https://overseas.mofa.go.kr/us-seattle-en/brd/m_23042/view.do?seq=8; checked 2026-12-23]
+- Seattle's E-2 page specifies that the passport must be valid for more than 6 months (in person, submit the original passport; by mail, send a notarized copy of the bio and signature pages rather than the original passport) and requires one printed 2x2 photo taken within the last 6 months. [source: https://overseas.mofa.go.kr/us-seattle-en/brd/m_23042/view.do?seq=8; checked 2026-12-23]
+
+FAQ:
+Q: Can a state Secretary of State apostille my FBI background check for South Korea?
+A: No. EPIK explicitly states that US applicants must get a physical national-level apostille from the U.S. Department of State Office of Authentications in Washington, D.C., and that state-level apostilles on notarized copies of the FBI check will not be accepted.
+Q: Do I send my original bachelor's diploma to Korea?
+A: EPIK strongly recommends getting a notarized copy of your bachelor's degree certificate apostilled rather than your original diploma, because documents submitted for placement may not be returned.
+Q: Which state apostilles my notarized diploma?
+A: The Secretary of State (or equivalent office) of the state where the notary who notarized the copy is commissioned — whether that is at your university's registrar office or a local notary public.
+Q: Does South Korea accept digital apostilles for teaching visas?
+A: EPIK states that it cannot process digital apostilles and requires a physical national-level apostille affixed to the original FBI criminal record check.
+Q: How recent must my FBI background check be for Korea?
+A: EPIK requires the criminal record check to be dated within six months of your contract starting date. Confirm the exact cutoff date with your employer or coordinator before requesting fingerprints.
+Q: Do I need my US diploma or FBI check translated into Korean?
+A: No, not when your degree and FBI check are issued in English. EPIK only asks for an official English translation from the university if the degree certificate itself was not issued in English.
+
+Official sources cited: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://overseas.mofa.go.kr/us-sanfrancisco-en/brd/m_24318/view.do?seq=5&page=1, https://www.epik.go.kr/web/epik/contents/ReqDoc03, https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks, https://travel.state.gov/en/replace-certify/authenticate-documents/apostille-certificate.html, https://eforms.state.gov/Forms/ds4194.pdf, https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html, https://www.epik.go.kr/web/epik/contents/ReqDoc04, https://www.epik.go.kr/web/epik/contents/ReqDoc05, https://overseas.mofa.go.kr/us-seattle-en/brd/m_23042/view.do?seq=8
+
+
+---
+
 ## Tennessee birth certificate apostille: which office, fee, turnaround
 
 URL: https://paperabroad.com/guides/tennessee-birth-certificate-apostille/
