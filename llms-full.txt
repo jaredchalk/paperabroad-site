@@ -121,6 +121,31 @@ Official sources cited: https://health.alaska.gov/en/services/vital-records-orde
 
 ---
 
+## How to apostille a document notarized in another state
+
+URL: https://paperabroad.com/guides/apostille-document-notarized-in-another-state/
+Last fact check: 2026-12-23
+Summary: Had a document notarized in a different state? Learn which state issues the apostille, why the notary's commission decides, and how to fix it.
+
+Short answer: The apostille comes from the state where the notary is commissioned, not from the state where you live, where the document was signed, or where the underlying record is from. A state apostille office certifies its own state's notaries and officials, and state offices say they cannot apostille a document notarized by another state's notary. If your document was notarized in the wrong state, the usual fix is to have it notarized again by a notary commissioned in the state you want to use, if that state's rules allow it.
+
+FAQ:
+Q: Which state apostilles a document notarized in another state?
+A: The state where the notary is commissioned. For example, DC says to visit the Secretary of State where the notary public is commissioned, and Florida says a document signed by a notary public in another state goes to the competent authority for that state.
+Q: Can my home state apostille a document notarized somewhere else?
+A: No. State offices such as Idaho, Utah and Virginia say they cannot apostille or authenticate documents notarized by an out-of-state notary.
+Q: Does it matter where I signed the document?
+A: What matters is the state that commissioned the notary who notarized it. Check the notary's seal or stamp, which shows the state of commission.
+Q: What if my document was notarized in the wrong state?
+A: Either send it to the apostille office of the notary's state, or have it notarized again by a notary in the state you want to use, if that state's rules allow it.
+Q: Which state apostilles a birth certificate from another state?
+A: The state that issued the birth certificate. Vital records are not notarized, so the notary rule does not apply to them.
+
+Official sources cited: https://os.dc.gov/service/authentications, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/, https://sos.idaho.gov/apostille/, https://authentications.utah.gov/frequently-asked-questions/, https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/, https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille, https://oklahoma.gov/sos/businesses/business-services/faqs.html, https://www.sos.texas.gov/notary-and-apostille/request-an-apostille, https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/authentication-certificate-requirements.html
+
+
+---
+
 ## FBI background check apostille: how to get one, step by step (mail, walk-in, fees)
 
 URL: https://paperabroad.com/guides/apostille-for-fbi-background-check/
@@ -236,6 +261,31 @@ Q: Does the apostille need an Italian translation?
 A: The Houston consulate notes the Apostille itself does not require translation, while the vital records issued abroad do need an Italian translation. See Translations for Italian citizenship .
 
 Official sources cited: https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/, https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://www.hcch.net/en/states/authorities/details3/?aid=353, https://conschicago.esteri.it/wp-content/uploads/2023/05/Apostille.pdf, https://consdetroit.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/cittadinanza-per-discendenza-familiare/, https://conshouston.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/cittadinanza-per-discendenza/, https://conslosangeles.esteri.it/wp-content/uploads/2026/05/CHECK-LIST-1-ENG-v.-29.05.2026.pdf, https://consboston.esteri.it/wp-content/uploads/2023/05/infoapostilla.pdf, https://dph.illinois.gov/topics-services/birth-death-other-records/death-records.html, https://conslosangeles.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/citizenship-by-descent/, https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/, https://www.dshs.texas.gov/vital-statistics/birth-records/records-foreign-governments-apostille, https://www.dshs.texas.gov/vital-statistics/marriage-divorce-records, https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf, https://www.sos.ca.gov/notary/apostille-faqs, https://www.floridahealth.gov/certificates-records/marriage-certificates/, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/, https://www.health.ny.gov/vital_records/marriage.htm, https://www.health.ny.gov/vital_records/death.htm, https://www.health.ny.gov/vital_records/apostille.htm, https://www.pa.gov/services/dos/get-document-certifications---apostilles, https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records.html, https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/, https://www.sos.texas.gov/sites/default/files/form-library/documents/2102new.pdf, https://www.sos.ca.gov/notary/request-apostille, https://consmiami.esteri.it/en/servizi-consolari-e-visti/foreign-citizen-services/1470-2/italian-citizenship-by-descent-jure-sanguinis/, https://www.commonwealth.virginia.gov/official-documents/authentications/document-rejection/
+
+
+---
+
+## Apostille vs. authentication vs. notarization: which one do you need?
+
+URL: https://paperabroad.com/guides/apostille-vs-authentication-vs-notarization/
+Last fact check: 2026-12-23
+Summary: Apostille, authentication certificate and notarization are three different steps. See what each one does, who issues it, and which one your document needs.
+
+Short answer: They are three different steps, done by different people. Notarization is done by a notary public, who acts as an impartial witness to a signature. An apostille is a certificate from a state office (or the U.S. Department of State for federal documents) that lets a document be used in a country that is part of the Hague Apostille Convention. An authentication certificate is the State Department's certificate for documents used in countries that are not part of that Convention. Many private documents, such as a power of attorney, need a notarization first and then an apostille or authentication. Vital records and federal documents are not notarized.
+
+FAQ:
+Q: Is a notarization the same as an apostille?
+A: No. A notary public serves as an impartial witness to a signature. An apostille is an official certificate attached to a document by a state office or the U.S. Department of State so that it may be used in another country, and it certifies the signature and seal of the official or notary listed on the document.
+Q: Do I need to notarize my birth certificate before an apostille?
+A: No. Official records such as birth or death certificates are issued by state or county officials and cannot be notarized or turned into certified copies by a notary public. Send a certified copy as issued.
+Q: When do I need an authentication certificate instead of an apostille?
+A: If the country where you want to use your document is not on the 1961 Hague Convention member list, you will need an authentication certificate. For a state document, first get it authenticated by the state that issued it, then send it to the U.S. Department of State.
+Q: Who apostilles a federal document?
+A: Federal documents need an apostille from the U.S. Department of State. State offices do not apostille federal documents.
+Q: Does an apostille prove my document is true?
+A: No. The certificate does not certify or authenticate the contents of the document, only the signature and seal of the official or notary listed on the document.
+
+Official sources cited: https://www.usa.gov/authenticate-us-document, https://www.sos.texas.gov/notary-and-apostille/notary-education-materials, https://www.sos.texas.gov/notary-and-apostille/request-an-apostille, https://www.commonwealth.virginia.gov/official-documents/authentications/document-rejection/, https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/apostille-requirements.html, https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/office-of-authentications.html, https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/authentication-certificate-requirements.html, https://www.sos.ca.gov/notary/apostille-faqs, https://www.commonwealth.virginia.gov/official-documents/authentications/
 
 
 ---
@@ -514,6 +564,31 @@ Q: Can DC ONCA apostille an FBI background check or a Maryland or Virginia birth
 A: No. FBI background checks go to the U.S. Department of State, and state birth certificates must be apostilled in the state that issued them.
 
 Official sources cited: https://dchealth.dc.gov/service/vital-records, https://os.dc.gov/service/authentications
+
+
+---
+
+## Which US states offer e-apostilles? State-by-state official list
+
+URL: https://paperabroad.com/guides/e-apostille-states-which-us-states-offer-them/
+Last fact check: 2026-12-23
+Summary: Which US states issue electronic apostilles? See what each state's official apostille office says, and which states exclude vital records.
+
+Short answer: As of our check on 2026-12-23, four states say on their official apostille pages that they issue electronic apostilles: Connecticut, Kentucky, Utah (which calls them "digital apostilles") and Wisconsin . All four say vital records are not eligible, so a birth, death or marriage certificate still gets a paper apostille. Arizona says it does not issue electronic apostilles. For every other state, the official apostille page we read does not mention e-apostilles, so we list it as not confirmed rather than guessing.
+
+FAQ:
+Q: Which US states offer e-apostilles?
+A: On our check of official state apostille pages, Connecticut, Kentucky, Utah (which calls them digital apostilles) and Wisconsin say they issue electronic apostilles. Other states are listed as not confirmed because their official pages do not mention e-apostilles.
+Q: Can I get an e-apostille for a birth certificate?
+A: Not in the four states that offer e-apostilles. Connecticut says vital records are not currently eligible for an e-Apostille, Kentucky says the option is not available for vital records, Utah says digital delivery is not available for vital records, and Wisconsin says vital records are not permitted for e-Apostille.
+Q: Can a foreign office refuse an e-apostille because it is electronic?
+A: HCCH says an e-Apostille cannot be refused simply because it is issued in electronic form. In practice, confirm with the receiving institution that it accepts electronic files before ordering.
+Q: Does Arizona issue electronic apostilles?
+A: No. Arizona's apostille office says it does not issue electronic apostilles.
+Q: Is an online apostille order the same as an e-apostille?
+A: No. Some states take orders or payments online but still issue a paper apostille. An e-apostille is the apostille itself issued in digital form.
+
+Official sources cited: https://www.hcch.net/en/instruments/conventions/specialised-sections/apostille, https://authentications.utah.gov/frequently-asked-questions/, https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/OnlineFilings.aspx, https://azsos.gov/services/apostille-document-authentication, https://portal.ct.gov/sots/legislative-services/authentication-of-documents-and-the-apostille, https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx, https://authentications.utah.gov/process-from-home-page/, https://dfi.wi.gov/Pages/ConsumerServices/ApostilleServices/GeneralInformation.aspx, https://assets.hcch.net/docs/e968b5a0-5bd7-4adf-af5c-5c4d4d7dcefd.pdf, https://assets.hcch.net/docs/1623ae44-4c9f-43ed-8cf0-df18703d4a7d.pdf
 
 
 ---
@@ -1786,6 +1861,31 @@ Q: Does New York offer walk-in apostille service?
 A: Yes. NY DOS offers walk-in service in New York City, Albany, Binghamton, Buffalo, and Utica.
 
 Official sources cited: https://www.cityclerk.nyc.gov/content/marriage-records, https://www.health.ny.gov/vital_records/marriage.htm, https://www.health.ny.gov/vital_records/apostille.htm, https://dos.ny.gov/apostille-certificate-authentication
+
+
+---
+
+## Non-Hague countries: embassy legalization through the State Department
+
+URL: https://paperabroad.com/guides/non-hague-countries-embassy-legalization-uae/
+Last fact check: 2026-12-23
+Summary: Sending a US document to a country outside the Hague Apostille Convention? See the state, State Department and embassy steps, with the UAE as an example.
+
+Short answer: If the country where you will use your US document is not part of the Hague Apostille Convention, an apostille is not the certificate it asks for. You need an authentication certificate . For a state document, the usual order is: the state authenticates it, then the U.S. Department of State issues an authentication certificate, and then the destination country's embassy or its attestation agent may add its own step. The UAE is an example: its embassy in Washington says personal and educational documents must be attested by the U.S. Department of State Authentication Office before they go to VFS Global, which handles UAE attestation in the US.
+
+FAQ:
+Q: What does a US document need for a non-Hague country?
+A: An authentication certificate instead of an apostille. For a state document, the state that issued it authenticates it first, then you submit it to the U.S. Department of State; the destination country's embassy may add its own step.
+Q: How do I know if a country is non-Hague?
+A: Check the official HCCH status table. If the country is not listed as a Contracting Party, it is outside the Convention. If it is listed, check the entry-into-force date.
+Q: Is the UAE in the Hague Apostille Convention?
+A: The UAE is not listed as a Contracting Party on the HCCH status table we read on 2026-12-23.
+Q: What does the UAE Embassy require for US personal documents?
+A: The embassy says all personal documents must be attested by the U.S. Department of State Authentication Office before sending them to VFS, and that document attestation has been handled by VFS Global since August 21, 2025.
+Q: Do federal documents need the state step?
+A: No. Federal documents go straight to the U.S. Department of State, and they should not be notarized.
+
+Official sources cited: https://www.hcch.net/en/instruments/conventions/status-table/?cid=41, https://travel.state.gov/content/travel/en/replace-certify-docs/authenticate-your-document/authentication-certificate-requirements.html, https://www.sos.ca.gov/notary/apostille-faqs, https://www.uae-embassy.org/personal-and-educational-documents, https://www.uae-embassy.org/corporate-documents, https://www.mofa.gov.ae/en-us/services/documents-attestation
 
 
 ---
