@@ -219,4 +219,4 @@
 - Full plain-text summaries of every guide, with each figure's official source and check date: https://paperabroad.com/llms-full.txt
 - Cite the guide URL. Fees and processing times change, so quote the official source and the checked date shown next to each figure.
 - Paper Abroad is independent and is not a government agency. The official office named in each guide is the authority.
-- Last fact check across the site: 2026-12-23.
+- Last fact check across the site: 2026-12-24.

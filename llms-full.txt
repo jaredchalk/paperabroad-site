@@ -5463,14 +5463,14 @@ Official sources cited: https://www.healthvermont.gov/stats/vital-records/order-
 ## Vermont death certificate apostille: office, fee, steps
 
 URL: https://paperabroad.com/guides/vermont-death-certificate-apostille/
-Last fact check: 2026-12-23
+Last fact check: 2026-12-24
 Summary: Need a Vermont death certificate apostilled? Order a certified copy (not noncertified) from any VT town clerk or Health Dept, then send to SOS.
 
 Short answer: Getting a Vermont death certificate apostilled takes two offices, and you do not need a private company: Any Vermont Town or City Clerk (fastest and cheapest for 1909–present records) or the Vermont Department of Health, Vital Records Section in Burlington (or Vermont State Archives for older records) issues the certified death certificate on engraved security paper with a raised seal. The Vermont Secretary of State, Vermont State Archives and Records Administration (VSARA) in Middlesex attaches the apostille.
 
 Key facts:
 - Vermont charges $10 per certified copy of a death certificate (plus a $2 processing fee if ordered online), printed on State engraved security paper with a raised seal; Vermont also issues free noncertified copies on plain white paper with a "noncertified copy" watermark, which cannot be apostilled. [source: https://www.healthvermont.gov/stats/vital-records/order-vital-records; checked 2026-12-23]
-- VSARA charges $10 per apostille or authentication, payable by check or money order in U.S. dollars made out to the VT Secretary of State; credit and debit cards are not accepted, and cash must not be sent by mail. [source: https://sos.vermont.gov/secretary-of-state-services/apostilles-authentications/; checked 2026-12-23]
+- VSARA charges $10 per apostille or authentication, payable by check or money order in U.S. dollars made out to the VT Secretary of State; credit and debit cards are not accepted, and cash must not be sent by mail. [source: https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication/; checked 2026-12-24]
 
 FAQ:
 Q: Can I apostille a free Vermont noncertified death certificate?
@@ -5482,7 +5482,7 @@ A: The Vermont Department of Health states that any Vermont Town or City Clerk i
 Q: Which office attaches the apostille in Vermont?
 A: The Vermont Secretary of State, Vermont State Archives and Records Administration (VSARA) attaches the apostille.
 
-Official sources cited: https://www.healthvermont.gov/stats/vital-records/order-vital-records, https://sos.vermont.gov/secretary-of-state-services/apostilles-authentications/
+Official sources cited: https://www.healthvermont.gov/stats/vital-records/order-vital-records, https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication/
 
 
 ---
@@ -5490,7 +5490,7 @@ Official sources cited: https://www.healthvermont.gov/stats/vital-records/order-
 ## Vermont marriage certificate apostille: office, fee, steps
 
 URL: https://paperabroad.com/guides/vermont-marriage-certificate-apostille/
-Last fact check: 2026-12-23
+Last fact check: 2026-12-24
 Summary: Need a Vermont marriage certificate apostilled? Order from VT Department of Health, VSARA, or a Town Clerk, then get the apostille from VSARA.
 
 Short answer: Getting a Vermont marriage certificate apostilled is especially streamlined because the Vermont State Archives and Records Administration (VSARA) handles both older marriage records and all Vermont apostilles : The Vermont Department of Health , VSARA (for older years), or a Vermont Town/City Clerk issues a certified marriage certificate. VSARA (on behalf of the Vermont Secretary of State ) attaches the apostille.
@@ -5498,7 +5498,7 @@ Short answer: Getting a Vermont marriage certificate apostilled is especially st
 Key facts:
 - The Vermont Department of Health issues certified copies of Vermont marriages, civil unions, divorces, and dissolutions on state engraved security paper with a raised seal for $10 per certificate (plus a $2 processing fee if ordered online); vital records may also be ordered from VSARA and most Vermont Town or City Clerks. [source: https://www.healthvermont.gov/stats/vital-records/order-vital-records; checked 2026-12-23]
 - As an issuing agent for the Vermont Department of Health, VSARA provides certified copies of Vermont marriage, civil union, and divorce records from 2013 and earlier for $10.00 per certification (using Form VSARA-09 by mail or online), and can add an apostille or authentication for an additional $10.00 in the same request. [source: https://sos.vermont.gov/vsara/request/certified-vital-records; checked 2026-12-23]
-- VSARA charges $10 per apostille or authentication, payable by check or money order in U.S. dollars made out to the VT Secretary of State; credit and debit cards are not accepted, and cash must not be sent by mail. [source: https://sos.vermont.gov/secretary-of-state-services/apostilles-authentications/; checked 2026-12-23]
+- VSARA charges $10 per apostille or authentication, payable by check or money order in U.S. dollars made out to the VT Secretary of State; credit and debit cards are not accepted, and cash must not be sent by mail. [source: https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication/; checked 2026-12-24]
 
 FAQ:
 Q: Can I get both my Vermont marriage certificate and apostille from VSARA at the same time?
@@ -5510,7 +5510,7 @@ A: No. VSARA accepts checks or money orders in U.S. dollars made out to VT Secre
 Q: Can I apostille a Vermont noncertified marriage copy?
 A: No. Free plain-paper noncertified copies cannot be apostilled; you must order a certified copy with a raised seal.
 
-Official sources cited: https://www.healthvermont.gov/stats/vital-records/order-vital-records, https://sos.vermont.gov/vsara/request/certified-vital-records, https://sos.vermont.gov/secretary-of-state-services/apostilles-authentications/
+Official sources cited: https://www.healthvermont.gov/stats/vital-records/order-vital-records, https://sos.vermont.gov/vsara/request/certified-vital-records, https://sos.vermont.gov/secretary-of-state-services/apostille-or-authentication/
 
 
 ---
