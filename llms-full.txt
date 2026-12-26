@@ -1604,6 +1604,39 @@ Official sources cited: https://www.health.ny.gov/vital_records/divorce.htm, htt
 
 ---
 
+## How to apostille a marriage certificate: which office issues it and who apostilles it
+
+URL: https://paperabroad.com/guides/how-to-apostille-a-marriage-certificate/
+Last fact check: 2026-12-25
+Summary: How to apostille a US marriage certificate: county vs. state issuing offices, why not to notarize it, and official rules for TX, VA, CA, FL and NY.
+
+Short answer: To apostille a US marriage certificate, you first get a certified copy from the government office that holds the record (a state vital records office , a county clerk or recorder , or a local court or town clerk , depending on the state), and then send that certified copy to the apostille office of the state where the marriage took place —usually that state's Secretary of State or equivalent office. Never take a marriage certificate to a notary public to "certify" a photocopy, and do not send it to the U.S. Department of State: state vital records are always apostilled by the issuing state. Order a certified copy from the right issuing office in the state where the marriage was registered (state vital records, county clerk/recorder, or circuit/town clerk). Check the signature and issue-date rules for that state's apostille office before mailing—some states reject verification letters, copies older than a set number of years, or local-clerk copies that lack an extra certification step. Do not notarize the marriage certificate. Submit the certified copy with the state's apostille request form, fee, and return envelope to that state's apostille office.
+
+Key facts:
+- The Texas Secretary of State charges $15 per document using Form 2102 for non-adoption apostilles (and $10 per document, up to $100 per child, using Form 2103 for international adoptions). [source: https://www.sos.texas.gov/notary-and-apostille/request-an-apostille; checked 2026-12-25]
+- Virginia's Office of the Secretary of the Commonwealth states that a vital record (including a marriage certificate) cannot be notarized and must be issued from the Virginia Department of Health Vital Records Division or a local Department of Motor Vehicles within the past 12 months, and that marriage certificates issued by a Virginia Circuit Court must contain a Certification of Official Record/Triple Seal. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/; checked 2026-12-25]
+- Virginia's Office of the Secretary of the Commonwealth charges $10.00 per document for authentication (or $10.00 for the first document and $5.00 for each additional document signed by the same public official on the same date for the same country). [source: https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/; checked 2026-12-25]
+- California Department of Public Health Vital Records (CDPH-VR) states it can only provide certified copies of public marriage certificates for 1905 to 1999, 2001, and 2008 to 2025 ($19.00 per copy by mail); for 2000 and 2002 through 2007, requesters must contact the County Recorder's Office in the county where the marriage license was issued. [source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Obtaining-Certified-Copies-of-Marriage-Records.aspx; checked 2026-12-25]
+- The California Secretary of State charges $20.00 per apostille by mail or in person, plus a $6.00 special handling fee in person for each different public official's signature to be authenticated. [source: https://www.sos.ca.gov/notary/request-apostille; checked 2026-12-25]
+- The Florida Department of State charges $10.00 per document for an apostille, or $20.00 per document for documents certified by any Clerk of the Court in Florida ($10 for the Apostille and $10 for the Certificate of Incumbency). [source: https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/; checked 2026-12-25]
+
+FAQ:
+Q: Can I apostille my marriage certificate in the state where I live now?
+A: No. A marriage certificate must be apostilled by the state where the marriage was recorded and the certified copy was issued.
+Q: Do I need to notarize my marriage certificate before getting an apostille?
+A: No. Vital records are signed by public officials (such as a State Registrar, County Clerk, or County Recorder), not a notary public. Taking a photocopy to a notary will get the request rejected in states that bar notarizing vital records.
+Q: What if my marriage certificate is from a county clerk instead of the state vital records office?
+A: That is normal—and required in states like Texas, or for confidential and gap-year marriages in California. Check your state's apostille rules to see whether the state apostille office accepts the county clerk's signature directly (as in California) or requires an extra seal or fee (such as Virginia's Circuit Court triple seal or Florida's Certificate of Incumbency fee).
+Q: Does the U.S. Department of State apostille US marriage certificates?
+A: No. The U.S. Department of State authenticates federal documents such as FBI background checks. Marriage certificates are state or county records and are apostilled by the issuing state.
+Q: What if the foreign country asks for a translation of my marriage certificate?
+A: Check whether the receiving authority wants a certified translation of the marriage certificate, the apostille, or both, and whether it requires a sworn translator in that country. Do not detach the apostille from the marriage certificate.
+
+Official sources cited: https://www.dshs.texas.gov/vital-statistics/marriage-divorce-records, https://www.sos.texas.gov/notary-and-apostille/request-an-apostille, https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/, https://www.commonwealth.virginia.gov/official-documents/authentications/how-to-submit/, https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records-Obtaining-Certified-Copies-of-Marriage-Records.aspx, https://www.sos.ca.gov/notary/apostille-faqs, https://www.sos.ca.gov/notary/request-apostille, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/accepted-documents/, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/, https://www.health.ny.gov/vital_records/marriage.htm, https://dos.ny.gov/apostille-or-certificate-authentication
+
+
+---
+
 ## Idaho birth certificate apostille: which office, fee, turnaround
 
 URL: https://paperabroad.com/guides/idaho-birth-certificate-apostille/
