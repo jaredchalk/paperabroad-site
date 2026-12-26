@@ -65,9 +65,9 @@ Official sources cited: https://www.commonwealth.virginia.gov/official-documents
 
 URL: https://paperabroad.com/guides/alabama-birth-certificate-apostille/
 Last fact check: 2026-12-23
-Summary: Need an Alabama birth certificate apostilled? See which state office issues the certified copy, who adds the apostille, and the official steps in order.
+Summary: Alabama birth certificate apostille steps: get a certified copy from the Center for Health Statistics or a county health department, then the apostille.
 
-Short answer: Getting an Alabama birth certificate apostilled takes two separate state offices, and you do not need a private company: The Alabama Department of Public Health, Center for Health Statistics (or any Alabama county health department connected to the state system) issues the certified birth certificate signed by the current Alabama State Registrar. The Alabama Office of the Secretary of State, Authentication Division in Montgomery attaches the apostille.
+Short answer: An Alabama birth certificate for use abroad needs a certified copy and then an apostille. Getting an Alabama birth certificate apostilled takes two separate state offices, and you do not need a private company: The Alabama Department of Public Health, Center for Health Statistics (or any Alabama county health department connected to the state system) issues the certified birth certificate signed by the current Alabama State Registrar. The Alabama Office of the Secretary of State, Authentication Division in Montgomery attaches the apostille.
 
 Key facts:
 - The fee to search for an Alabama birth certificate is $15.00, which includes one certified copy of the record or a Certificate of Failure to Find; additional copies of the same record ordered at the same time are $6.00 each, and there is an additional fee of $15.00 to expedite a request. [source: https://www.alabamapublichealth.gov/vitalrecords/birth-certificates.html; checked 2026-12-23]
@@ -1545,6 +1545,36 @@ Official sources cited: https://ltgov.hawaii.gov/application-for-apostille-or-ce
 
 ---
 
+## How to apostille a death certificate: which office issues it and who apostilles it
+
+URL: https://paperabroad.com/guides/how-to-apostille-a-death-certificate/
+Last fact check: 2026-12-26
+Summary: How to apostille a US death certificate: state vs. county issuing offices, who can order one, why not to notarize it, and rules for five big states.
+
+Short answer: To apostille a US death certificate, you first get a certified copy from the government office that holds the record (usually the state vital records office , sometimes a county or local registrar , and in New York City a separate city office), and then send that certified copy to the apostille office of the state where the death was registered , usually that state's Secretary of State or equivalent office. Order the certified copy, not a verification letter, and check that you are eligible to receive it, because death records are restricted in many states. Do not take a death certificate to a notary public, and do not send it to the U.S. Department of State: state vital records are apostilled by the issuing state. Confirm you can order it. Death certificates are often limited to close relatives or people with a legal interest, such as an estate. Order a certified copy from the office that holds the record in the state where the death occurred. Check the signature and issue-date rules of that state's apostille office, and any extra step for copies signed by a local registrar. Do not notarize the death certificate. Submit the certified copy with the state's apostille request, fee and return envelope to that state's apostille office.
+
+Key facts:
+- If your document is: a Vital Record (birth, death, marriage or divorce certificate), the document cannot be notarized and must be issued from the Virginia Department of Health - Vital Records Division or your local Department of Motor Vehicles within the past 12 months. [source: https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/; checked 2026-12-26]
+
+FAQ:
+Q: How do I apostille a death certificate?
+A: Order a certified copy from the vital records office that holds the record in the state where the death occurred, then send it to that state's apostille office with its request form, fee and return envelope. Do not notarize it.
+Q: Can I get a death certificate apostilled in the state where I live now?
+A: No. The apostille comes from the state where the death was registered and the certified copy was issued.
+Q: Do I need to notarize a death certificate before getting an apostille?
+A: No. A certified death certificate is signed by a public official, and states such as Texas and Virginia say vital records cannot be notarized.
+Q: Who can order a death certificate for an apostille?
+A: It depends on the state. New York limits copies to the spouse, parent, child or sibling of the deceased, or others with a documented lawful right or claim, medical need or court order. Florida lets any adult order a copy without the cause of death, but limits recent copies that show the cause of death.
+Q: Does the U.S. Department of State apostille US death certificates?
+A: No. The U.S. Department of State handles federal documents such as FBI background checks. Death certificates are state or local records and are apostilled by the issuing state.
+Q: Do I need an apostilled death certificate for Italian citizenship by descent?
+A: Italian citizenship by descent applications generally require apostilled US vital records in the line, which can include death certificates. See apostille for Italian citizenship records .
+
+Official sources cited: https://www.dshs.texas.gov/vital-statistics/death-records/records-foreign-governments-apostille, https://www.dshs.texas.gov/vital-statistics/death-records/death-record-faqs, https://www.sos.texas.gov/notary-and-apostille/request-an-apostille, https://www.commonwealth.virginia.gov/official-documents/authentications/types-of-documents/, https://www.cdph.ca.gov/chsi/vital-records-obtaining-certified-copies-of-death-records/, https://www.cdph.ca.gov/chsi/authorized-copy-vs--informational-copy/, https://www.sos.ca.gov/notary/apostille-faqs, https://dos.fl.gov/sunbiz/other-services/apostille-notarial-certification/accepted-documents/, https://www.floridahealth.gov/certificates-records/death-certificates/, https://www.health.ny.gov/vital_records/death.htm, https://dos.ny.gov/apostille-or-certificate-authentication, https://www.health.ny.gov/vital_records/apostille.htm
+
+
+---
+
 ## How to apostille a diploma or transcript: steps, notarization, state rules
 
 URL: https://paperabroad.com/guides/how-to-apostille-a-diploma/
@@ -2113,7 +2143,7 @@ Official sources cited: https://sos.ks.gov/general-services/apostilles-authentic
 
 URL: https://paperabroad.com/guides/kansas-death-certificate-apostille/
 Last fact check: 2026-12-23
-Summary: Need a Kansas death certificate apostilled? Order a certified copy from KDHE Vital Statistics, then submit it to the Kansas Secretary of State.
+Summary: Kansas death certificates for use abroad: order a certified copy from KDHE Vital Statistics in Topeka, then get the Kansas Secretary of State apostille.
 
 Short answer: Getting a Kansas death certificate apostilled takes two state offices, and you do not need a private company: The Kansas Department of Health and Environment (KDHE), Office of Vital Statistics in Topeka issues certified Kansas death certificates. The Kansas Secretary of State in Topeka attaches the apostille.
 
@@ -2122,6 +2152,8 @@ Key facts:
 - The Kansas Secretary of State processing fee for an apostille or authentication is $10.00 per document (effective March 2, 2026). [source: https://sos.ks.gov/general-services/apostilles-authentications.html; checked 2026-12-23]
 
 FAQ:
+Q: Where do I get Kansas death certificates?
+A: From the KDHE Office of Vital Statistics in Topeka for deaths since July 1911, or from the County Clerk in the county where the death occurred for earlier deaths.
 Q: How much is a Kansas certified death certificate?
 A: CDC NCHS lists the KDHE Office of Vital Statistics per-copy fee above; confirm current forms and eligibility requirements by calling KDHE if needed.
 Q: What must be included with a Kansas death certificate mail request?
@@ -2508,9 +2540,9 @@ Official sources cited: https://health.maryland.gov/vsa/Pages/marriage.aspx, htt
 
 URL: https://paperabroad.com/guides/massachusetts-birth-certificate-apostille/
 Last fact check: 2026-12-18
-Summary: A step-by-step Massachusetts birth certificate apostille guide: order the right certified copy, file with the apostille office, avoid rejections.
+Summary: How to get an apostille for a Massachusetts birth certificate: order a certified copy from the Registry or town clerk, then file with the Secretary.
 
-Short answer: A Massachusetts (MA) apostille on a birth certificate involves two Massachusetts government offices, and neither is a private company: Massachusetts Registry of Vital Records and Statistics (RVRS) (Department of Public Health) — or the city or town clerk where the birth occurred — issues a certified birth certificate. Secretary of the Commonwealth, Commissions Section attaches the apostille.
+Short answer: To get an apostille for a Massachusetts birth certificate, you deal with two Massachusetts government offices, and neither is a private company: Massachusetts Registry of Vital Records and Statistics (RVRS) (Department of Public Health) — or the city or town clerk where the birth occurred — issues a certified birth certificate. Secretary of the Commonwealth, Commissions Section attaches the apostille.
 
 Key facts:
 - In person: In person: $20 per copy. [source: https://www.mass.gov/how-to/order-a-birth-marriage-or-death-certificate; checked 2026-12-18]
@@ -3980,7 +4012,7 @@ Official sources cited: https://www.hhs.nd.gov/vital/marriage, https://www.sos.n
 
 URL: https://paperabroad.com/guides/official-vs-third-party-sites-for-birth-certificates/
 Last fact check: 2026-12-18
-Summary: Tell official state vital records offices from VitalChek and look-alike ordering sites, spot extra fees before you pay, and learn where to order directly.
+Summary: How to pick a reputable provider for an online birth certificate order, tell official offices from VitalChek and look-alike sites, and spot extra fees.
 
 Short answer: A birth certificate site is legit if it is the government vital records office itself, or a company that office names on its own website, most often VitalChek. A birth certificate comes from a government vital records office, and other companies are unrelated middlemen that charge extra to fill out the same application. If you are asking whether a site is legit, or trying to pick a reputable provider for an online or out-of-state order, the test is the same: before you pay, check what your own state or city office says, and compare the total with the office's own fee.
 
@@ -4312,9 +4344,9 @@ Official sources cited: https://sos.oregon.gov/business/pages/how-to-get-authent
 
 URL: https://paperabroad.com/guides/pennsylvania-birth-certificate-apostille/
 Last fact check: 2026-12-07
-Summary: A step-by-step Pennsylvania birth certificate apostille guide: order the right certified copy, file with the apostille office, avoid rejections.
+Summary: Pennsylvania (PA) birth certificate apostille steps: order a certified copy from Vital Records, then get the Department of State apostille in Harrisburg.
 
-Short answer: Two Pennsylvania government offices are involved, and neither is a private company: Pennsylvania Department of Health, Division of Vital Records issues the certified birth certificate. Pennsylvania Department of State, Bureau of Notaries, Commissions and Legislation attaches the apostille (or a certification for non-Hague countries).
+Short answer: To apostille a Pennsylvania (PA) birth certificate, you use two Pennsylvania government offices, and neither is a private company: Pennsylvania Department of Health, Division of Vital Records issues the certified birth certificate. Pennsylvania Department of State, Bureau of Notaries, Commissions and Legislation attaches the apostille (or a certification for non-Hague countries).
 
 Key facts:
 - The cost for a birth certificate is $20 each regardless of the quantity ordered; if ordering online, a $10 service fee also applies. Fees are non-refundable. [source: https://www.pa.gov/agencies/health/programs/vital-records/birth-certificates; checked 2026-12-07]
@@ -4325,6 +4357,8 @@ Key facts:
 FAQ:
 Q: Which office apostilles a Pennsylvania birth certificate?
 A: The Pennsylvania Department of State, Bureau of Notaries, Commissions and Legislation, in Harrisburg. The Department of Health, Division of Vital Records, issues the certified birth certificate.
+Q: Does a PA birth certificate for an apostille need a raised seal?
+A: The Department of State says documents must be originals, not photocopies, signed by the proper Pennsylvania official and containing their official seal. Check that your certified copy carries that seal before you send it.
 Q: Does a Pennsylvania birth certificate need to be notarized for an apostille?
 A: No. Birth certificates do not require notarization. The document must be an original, not a photocopy, signed by the proper Pennsylvania official and containing their official seal.
 Q: How much is a Pennsylvania apostille?
@@ -4425,9 +4459,9 @@ Official sources cited: https://www.pa.gov/services/dos/get-document-certificati
 
 URL: https://paperabroad.com/guides/portugal-visa-apostille-and-translation/
 Last fact check: 2026-12-22
-Summary: Which US documents need an apostille for a Portuguese residence visa, how recent the FBI check must be, and what we could not confirm on translation.
+Summary: Apostille for a Portugal visa: which US documents need one, why the FBI check goes to the State Department, how recent it must be, and translation.
 
-Short answer: For a Portuguese long-stay visa filed in the United States, the document that reliably needs an apostille is your FBI Identity History Summary . It is a federal record, so the apostille comes from the U.S. Department of State , not from your state. The consulates' application centre, VFS Global, says the FBI check must be recent when you file, and the exact window is in the facts below. If family members apply with you, their state-issued birth and marriage certificates are apostilled by the issuing state . On translation, the official pages we could read do not list a Portuguese translation for the FBI check, and we found no official US-side rule for later steps, so we say plainly where that gap is. We are not lawyers or immigration advisers, and this guide does not assess whether you qualify for any visa.
+Short answer: For an apostille for a Portugal visa, start with your FBI Identity History Summary : for a Portuguese long-stay visa filed in the United States, it is the document that reliably needs an apostille. It is a federal record, so the apostille comes from the U.S. Department of State , not from your state. The consulates' application centre, VFS Global, says the FBI check must be recent when you file, and the exact window is in the facts below. If family members apply with you, their state-issued birth and marriage certificates are apostilled by the issuing state . On translation, the official pages we could read do not list a Portuguese translation for the FBI check, and we found no official US-side rule for later steps, so we say plainly where that gap is. We are not lawyers or immigration advisers, and this guide does not assess whether you qualify for any visa.
 
 Key facts:
 - The VFS national visa page asks for a police clearance certificate issued less than 90 days before the submission of the visa application, with the Hague Apostille, and says that if the applicant has resided in the USA for over a year, the certificate must be issued by the FBI, duly apostilled (Hague Apostille) and issued less than 90 days before the submission of the visa application. [source: https://visa.vfsglobal.com/one-pager/portugal/usa/english/; checked 2026-12-22]
@@ -4446,6 +4480,8 @@ Q: Is it the same for the D8 digital nomad visa?
 A: The D8 checklists we read ask for an FBI check, apostilled and inside the window, plus proof of income and a tax residence document. The apostille on the FBI check comes from the State Department.
 Q: Do I need a Portuguese translation of my FBI check?
 A: The consulate checklists we read do not list one, and they do not say English is accepted either. Ask in writing. See the translation section above.
+Q: Which documents need an apostille for a Portugal visa?
+A: On the VFS pages we read, the FBI check. Birth and marriage certificates of family members who apply with you are apostilled by the issuing state. Ask your consulate or VFS whether your visa category needs anything else.
 Q: Can my state apostille the FBI check?
 A: No. The State Department does. See FBI apostille by mail .
 Q: Is the process different for Spain?
@@ -4549,9 +4585,9 @@ Official sources cited: https://health.ri.gov/vital-records, https://health.ri.g
 
 URL: https://paperabroad.com/guides/south-carolina-birth-certificate-apostille/
 Last fact check: 2026-12-23
-Summary: Need a South Carolina birth certificate apostilled? See which office issues the certified copy, who adds the apostille in Columbia, and the steps in order.
+Summary: South Carolina birth certificate apostille steps: order the certified copy from SC DPH Vital Records, then get the apostille from the Secretary of State.
 
-Short answer: A South Carolina birth certificate apostille involves two state offices in Columbia (or a regional public health office for step one), and neither is a private company: The South Carolina Department of Public Health (DPH), Vital Records (Columbia state office or any regional vital records office) issues the certified birth certificate. The South Carolina Secretary of State in Columbia attaches the apostille.
+Short answer: A South Carolina birth certificate for use abroad needs a certified copy and then an apostille. A South Carolina birth certificate apostille involves two state offices in Columbia (or a regional public health office for step one), and neither is a private company: The South Carolina Department of Public Health (DPH), Vital Records (Columbia state office or any regional vital records office) issues the certified birth certificate. The South Carolina Secretary of State in Columbia attaches the apostille.
 
 Key facts:
 - Mail orders cost a $12 non-refundable standard searching fee (includes one certified copy) and $3 for each additional copy, mailed to S.C. Department of Public Health, Vital Records Section, P.O. Box 2046, West Columbia, SC 29171. [source: https://dph.sc.gov/public/vital-records/birth-certificates; checked 2026-12-23]
@@ -6301,6 +6337,8 @@ How much does an apostille cost? It depends on the state and the document, becau
 Which fees does the apostille cost calculator leave out? Postage and return shipping, courier fees, county clerk or local registrar fees, card-processing and vendor fees, and any rush or expedite fee unless it is listed as a line in the result. These vary, so we do not estimate them.
 
 What if an office does not publish its fee or processing time? The calculator says "not published, check with the office" and links to the official page, rather than guessing.
+
+How much does a birth certificate apostille cost? It is usually two government fees: the fee for a certified birth certificate from the vital records office, plus the apostille fee charged by the apostille office of the state that issued it. Pick "birth certificate" and your state in the calculator above to see both fees line by line and the total, before shipping.
 
 Who charges the apostille fee for an FBI background check? For federal documents such as an FBI background check, the apostille fee goes to the U.S. Department of State. See FBI background check apostille.
 
