@@ -45,6 +45,7 @@
 
   function currentEntry() {
     if (docSel.value === "birth") return stSel.value ? D.states[stSel.value] : null;
+    if (D.documents && D.documents[docSel.value]) return D.documents[docSel.value];
     return D.federal[docSel.value];
   }
 
@@ -61,8 +62,9 @@
 
   function render() {
     var isBirth = docSel.value === "birth";
+    var isDoc = !!(D.documents && D.documents[docSel.value]);
     stSel.disabled = !isBirth;
-    hint.textContent = isBirth ? "" : "Not needed: an FBI check is a federal document, apostilled by the U.S. Department of State, not by a state.";
+    hint.textContent = isBirth ? "" : isDoc ? D.documents[docSel.value].hint : "Not needed: an FBI check is a federal document, apostilled by the U.S. Department of State, not by a state.";
     var entry = currentEntry();
     fillScenarios(entry);
     out.innerHTML = "";
@@ -72,7 +74,7 @@
       return;
     }
     var sc = entry.scenarios[parseInt(scSel.value || "0", 10)] || entry.scenarios[0];
-    var title = isBirth ? entry.name + " birth certificate, with apostille" : entry.name + ", with apostille";
+    var title = isBirth ? entry.name + " birth certificate, with apostille" : isDoc ? entry.name : entry.name + ", with apostille";
     var sec = el("section");
     sec.setAttribute("aria-labelledby", "calc-h");
     var h = el("h2", null, "Estimate: " + title); h.id = "calc-h";
@@ -127,7 +129,7 @@
 
     /* guide link */
     var gp = el("p", "calc-guide");
-    gp.appendChild(link(root + "guides/" + entry.guide + "/", "Read the full " + (isBirth ? entry.name + " birth certificate apostille" : "FBI background check apostille") + " guide"));
+    gp.appendChild(link(root + "guides/" + entry.guide + "/", isDoc && entry.guide_label ? entry.guide_label : "Read the full " + (isBirth ? entry.name + " birth certificate apostille" : "FBI background check apostille") + " guide"));
     add(sec, gp);
     var hp = el("p", "small");
     hp.appendChild(document.createTextNode("Is your destination country in the Hague Apostille Convention? See "));
@@ -137,7 +139,7 @@
 
     /* optional next steps, below the official links: state vs. federal filing service plus a compact translation link.
        Markup is built from data/affiliates.json (_cta.calc_result) at build time; nothing is hardcoded here. */
-    var tpl = $(isBirth ? "calc-aff-birth" : "calc-aff-fbi");
+    var tpl = $(isBirth || isDoc ? "calc-aff-birth" : "calc-aff-fbi");
     if (tpl && tpl.content) sec.appendChild(tpl.content.cloneNode(true));
 
     out.appendChild(sec);
@@ -157,7 +159,7 @@
   var p = {}; (location.search || "").replace(/^\?/, "").split("&").forEach(function (kv) {
     var a = kv.split("="); if (a[0]) p[decodeURIComponent(a[0])] = decodeURIComponent(a[1] || "");
   });
-  if (p.doc && D.federal[p.doc]) docSel.value = p.doc;
+  if (p.doc && (D.federal[p.doc] || (D.documents && D.documents[p.doc]))) docSel.value = p.doc;
   if (p.state && D.states[p.state]) stSel.value = p.state;
   render();
   if (p.route) {
