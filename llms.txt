@@ -27,7 +27,7 @@
 - [Is that birth certificate site legit? Official offices vs. VitalChek vs. third-party sites](https://paperabroad.com/guides/official-vs-third-party-sites-for-birth-certificates/): How to pick a reputable provider for an online birth certificate order, tell official offices from VitalChek and look-alike sites, and spot extra fees.
 - [Florida birth certificate apostille: which office, fee, turnaround](https://paperabroad.com/guides/florida-birth-certificate-apostille/): A step-by-step Florida birth certificate apostille guide: order the right certified copy, file with the apostille office, avoid rejections.
 - [New York birth certificate apostille: which office, fee, turnaround](https://paperabroad.com/guides/new-york-birth-certificate-apostille/): Get a New York birth certificate apostilled for use abroad: which office issues it, who apostilles it, official fees and timing, step by step.
-- [Illinois birth certificate apostille: which office, fee, turnaround](https://paperabroad.com/guides/illinois-birth-certificate-apostille/): Need an Illinois birth certificate apostilled? See who issues the certified copy, who adds the apostille, and the official steps in order.
+- [Illinois birth certificate apostille: which office, fee, turnaround](https://paperabroad.com/guides/illinois-birth-certificate-apostille/): Apostille an Illinois birth certificate: get a certified copy from the county clerk or IDPH, then mail or walk in to the Secretary of State in Chicago.
 - [Pennsylvania birth certificate apostille: which office, fee, turnaround](https://paperabroad.com/guides/pennsylvania-birth-certificate-apostille/): Pennsylvania (PA) birth certificate apostille steps: order a certified copy from Vital Records, then get the Department of State apostille in Harrisburg.
 - [Georgia birth certificate apostille: which office, fee, turnaround](https://paperabroad.com/guides/georgia-birth-certificate-apostille/): Get a Georgia birth certificate apostilled for use abroad: which office issues it, who apostilles it, official fees and timing, step by step.
 - [US Apostille Fee Index (December 2026 Edition)](https://paperabroad.com/guides/us-apostille-fee-index/): Sortable index of official certified birth certificate fees, apostille fees, and combined totals across every US state and DC, with CSV download.
@@ -222,4 +222,4 @@
 - Full plain-text summaries of every guide, with each figure's official source and check date: https://paperabroad.com/llms-full.txt
 - Cite the guide URL. Fees and processing times change, so quote the official source and the checked date shown next to each figure.
 - Paper Abroad is independent and is not a government agency. The official office named in each guide is the authority.
-- Last fact check across the site: 2026-12-28.
+- Last fact check across the site: 2026-12-30.

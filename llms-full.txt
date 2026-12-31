@@ -1795,8 +1795,8 @@ Official sources cited: https://healthandwelfare.idaho.gov/services-programs/bir
 ## Illinois birth certificate apostille: which office, fee, turnaround
 
 URL: https://paperabroad.com/guides/illinois-birth-certificate-apostille/
-Last fact check: 2026-12-22
-Summary: Need an Illinois birth certificate apostilled? See who issues the certified copy, who adds the apostille, and the official steps in order.
+Last fact check: 2026-12-30
+Summary: Apostille an Illinois birth certificate: get a certified copy from the county clerk or IDPH, then mail or walk in to the Secretary of State in Chicago.
 
 Short answer: The apostille comes from the Illinois Secretary of State, Index Department . The birth certificate itself must be a certified copy from the county clerk where the birth happened, a local registrar , or the Illinois Department of Public Health (IDPH), Division of Vital Records . No private company is needed.
 
@@ -1806,10 +1806,10 @@ Key facts:
 - For Cook County orders through VitalChek, in addition to the standard record fees, VitalChek charges $13.45 for processing and standard postage. [source: https://www.cookcountyclerkil.gov/service/birth-certificates; checked 2026-12-22]
 - IDPH's ordering page lists $10 for a certified copy with the listed items (name, date of birth, sex, place of birth, parents' details, file date, date issued and State File number), $15 for a certified copy with information collected at the time of birth, and $2 for each additional copy requested at the same time. [source: https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html; checked 2026-12-07]
 - IDPH says the processing time for mailed vital records requests is approximately 12 weeks from the time your paperwork is received, and you will not receive an update during the processing time. [source: https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records.html; checked 2026-12-07]
-- The fee is $2 for each Apostille or Certificate, paid by one check or money order payable to the Illinois Secretary of State for the total amount. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
+- The fee is $2 for each Apostille or Certificate, and each document requires its own separate Apostille or Certificate; send one check or money order payable to the Illinois Secretary of State for the total amount. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-30]
 - IDPH's separate fee schedule lists the long-form certified birth certificate (full copy of the original record) at $15 for the first copy and the short-form certified computer-generated abstract at $10, with $2 for each additional copy requested at the same time. [source: https://dph.illinois.gov/content/dam/soi/en/web/idph/files/resources/resources-birth-death-other-records/vital-records-fee-schedule.pdf; checked 2026-12-07]
-- The application form also states the fee as $2 per document payable to the Secretary of State. [source: https://www.ilsos.gov/publications/pdf_publications/i213.pdf; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
-- Processing time for mail requests: 7 to 14 business days. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
+- The Application for Authentication or Apostille (February 2026) states the fee as $2 per document, payable to the Secretary of State by check or money order, or by Visa, Mastercard, American Express or Discover credit card. [source: https://www.ilsos.gov/content/dam/publications/pdf_publications/i213.pdf; checked 2026-12-30]
+- Processing time for mail requests: 7 to 14 business days. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-30]
 - IDPH lists a $10 genealogical copy separately from its certified copies, which its page describes as suitable for legal purposes. [source: https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html; checked 2026-12-22]
 
 FAQ:
@@ -1820,9 +1820,17 @@ A: For an apostille, a birth certificate must be a certified copy from the count
 Q: What is the difference between an apostille and a Certificate of Authority?
 A: Apostilles are issued for documents for use in countries that are part of the Hague Apostille Convention; Certificates of Authority are issued for countries that are not. See our Hague vs non-Hague guide .
 Q: Can I get an Illinois birth certificate apostille in Chicago?
-A: Yes. The Index Department takes in-person requests at the Chicago office, the Springfield office or select DMV+ locations, and in most cases documents are processed while you wait, first-come, first-served. Mail requests go to the Index Department's Chicago address in Step 2.
+A: Yes. The Index Department takes in-person requests at its Chicago office at 160 N. LaSalle Street and at select DMV+ locations (listed under Turnaround), and in most cases documents are processed while you wait, first-come, first-served.
+Q: Where do I mail an Illinois apostille request?
+A: The Index Department's web page gives 160 N. LaSalle Street, Suite 100, Chicago, but the February 2026 form lists a different address. Call the Chicago office before you mail (see Step 2).
+Q: How long does an Illinois apostille take?
+A: The Index Department publishes a mail processing time (see Turnaround), and most walk-in requests are processed while you wait. Add the time to get the certified birth certificate first.
+Q: Can I pay by credit card?
+A: The web page lists check or money order payable to the Illinois Secretary of State. The application form also lists Visa, Mastercard, American Express and Discover for mailed requests.
+Q: Can Illinois apostille a birth certificate from another state?
+A: No. It can only authenticate Illinois vital records; use the Secretary of State in the state that issued the record (see our directory ).
 
-Official sources cited: https://www.cookcountyclerkil.gov/service/birth-certificates, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records.html, https://www.ilsos.gov/departments/index/apostilles.html, https://dph.illinois.gov/content/dam/soi/en/web/idph/files/resources/resources-birth-death-other-records/vital-records-fee-schedule.pdf, https://www.ilsos.gov/publications/pdf_publications/i213.pdf
+Official sources cited: https://www.cookcountyclerkil.gov/service/birth-certificates, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html, https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records.html, https://www.ilsos.gov/departments/index/apostilles.html, https://dph.illinois.gov/content/dam/soi/en/web/idph/files/resources/resources-birth-death-other-records/vital-records-fee-schedule.pdf, https://www.ilsos.gov/content/dam/publications/pdf_publications/i213.pdf
 
 
 ---
@@ -1830,7 +1838,7 @@ Official sources cited: https://www.cookcountyclerkil.gov/service/birth-certific
 ## Illinois death certificate apostille: office, fee, steps
 
 URL: https://paperabroad.com/guides/illinois-death-certificate-apostille/
-Last fact check: 2026-12-23
+Last fact check: 2026-12-30
 Summary: Need an Illinois death certificate apostilled? Order a certified copy from IDPH or the county clerk, then submit it to the Illinois Secretary of State.
 
 Short answer: Getting an Illinois death certificate apostilled takes two offices, and you do not need a private company: Either the Illinois county clerk in the county of death (often much faster) or the Illinois Department of Public Health (IDPH), Division of Vital Records issues the certified death certificate. The Illinois Secretary of State, Index Department attaches the apostille.
@@ -1838,8 +1846,8 @@ Short answer: Getting an Illinois death certificate apostilled takes two offices
 Key facts:
 - CDC NCHS lists the IDPH fee as $19.00 for a certified death certificate ($10.00 for a genealogical copy), and notes that county clerks also hold records (including records before January 1916) at county-specific fees. [source: https://www.cdc.gov/nchs/w2w/illinois.htm; checked 2026-12-23]
 - IDPH warns that regular-mail vital records requests take approximately 12 weeks from receipt with no interim updates, and notes that its Springfield Division of Vital Records office relocated to 110 W Lawrence Avenue as of September 14, 2026. [source: https://dph.illinois.gov/topics-services/birth-death-other-records/death-records.html; checked 2026-12-23]
-- The fee is $2 for each Apostille or Certificate, paid by one check or money order payable to the Illinois Secretary of State for the total amount. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
-- Processing time for mail requests is 7 to 14 business days; in-person service is offered at the Chicago office, the Springfield office (2701 S. Dirksen Parkway), or select DMV+ locations, where documents are typically processed while you wait, first-come, first-served. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
+- The fee is $2 for each Apostille or Certificate, paid by one check or money order payable to the Illinois Secretary of State for the total amount. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-30]
+- Processing time for mail requests is 7 to 14 business days; in-person requests are taken at the Chicago office or select DMV+ locations, where in most cases documents are processed while you wait, first-come, first-served. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-30]
 
 FAQ:
 Q: Can I apostille an uncertified Illinois death certificate?
@@ -1887,15 +1895,15 @@ Official sources cited: https://www.ilsos.gov/departments/index/apostilles.html,
 ## Illinois marriage certificate apostille: county clerk, fee, steps
 
 URL: https://paperabroad.com/guides/illinois-marriage-certificate-apostille/
-Last fact check: 2026-12-23
+Last fact check: 2026-12-30
 Summary: Need an Illinois marriage certificate apostilled? IDPH only issues verifications, so see how to order a county clerk copy and the Secretary of State steps.
 
 Short answer: The Illinois Department of Public Health (IDPH) does not keep marriage certificates and cannot issue certified copies. Getting an Illinois marriage certificate apostilled takes two offices: The County Clerk in the Illinois county where the marriage occurred issues the certified marriage certificate. The Illinois Secretary of State, Index Department attaches the apostille.
 
 Key facts:
 - The IDPH Division of Vital Records can only verify the facts of a marriage from 1962 through the current index date for $5 by mail, fax, or in person — it does not issue certified marriage certificates. [source: https://dph.illinois.gov/topics-services/birth-death-other-records/marriage-records.html; checked 2026-12-23]
-- The fee is $2 for each Apostille or Certificate, paid by one check or money order payable to the Illinois Secretary of State for the total amount. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
-- Processing time for mail requests is 7 to 14 business days; in-person service is offered at the Chicago office, the Springfield office (2701 S. Dirksen Parkway), or select DMV+ locations, where documents are typically processed while you wait, first-come, first-served. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
+- The fee is $2 for each Apostille or Certificate, paid by one check or money order payable to the Illinois Secretary of State for the total amount. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-30]
+- Processing time for mail requests is 7 to 14 business days; in-person requests are taken at the Chicago office or select DMV+ locations, where in most cases documents are processed while you wait, first-come, first-served. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-30]
 
 FAQ:
 Q: Can I get a certified Illinois marriage certificate from IDPH?
@@ -5196,7 +5204,7 @@ Official sources cited: https://consboston.esteri.it/en/servizi-consolari-e-vist
 ## US Apostille Fee Index (December 2026 Edition)
 
 URL: https://paperabroad.com/guides/us-apostille-fee-index/
-Last fact check: 2026-12-23
+Last fact check: 2026-12-30
 Summary: Sortable index of official certified birth certificate fees, apostille fees, and combined totals across every US state and DC, with CSV download.
 
 Short answer: This index compiles the official government fee for a certified birth certificate and the official state apostille fee across every US state and the District of Columbia, calculated directly from our dated state-guide source tags. Every figure links to the official government page it came from, and you can sort the table or download the full dataset as a CSV.
@@ -5228,7 +5236,7 @@ Key facts:
 - Copies of certificates are $16 each. [source: https://healthandwelfare.idaho.gov/services-programs/birth-marriage-death-records/processing-times-and-fees; checked 2026-12-23]
 - You must send the Apostille/Authentication Request form, plus a statutory fee of $10.00 per document that you wish to have apostilled or authenticated. Checks or money orders must be made payable to "Secretary of State". You may also pay by credit card. [source: https://sos.idaho.gov/apostille/; checked 2026-12-23]
 - IDPH's ordering page lists $10 for a certified copy with the listed items (name, date of birth, sex, place of birth, parents' details, file date, date issued and State File number), $15 for a certified copy with information collected at the time of birth, and $2 for each additional copy requested at the same time. [source: https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html; checked 2026-12-07]
-- The fee is $2 for each Apostille or Certificate, paid by one check or money order payable to the Illinois Secretary of State for the total amount. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
+- The fee is $2 for each Apostille or Certificate, and each document requires its own separate Apostille or Certificate; send one check or money order payable to the Illinois Secretary of State for the total amount. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-30]
 - The Indiana Department of Health charges $10.00 for the first certified birth certificate and $4.00 for each additional copy in the same order (non-refundable; checks payable to the Indiana Department of Health). [source: https://www.in.gov/health/vital-records/order-now/; checked 2026-12-23]
 - While the Indiana Secretary of State's general authentication filing fee is $2.00 per document, birth and death certificates, adoption documents, and student transcripts and diplomas do not require a filing fee ($0.00). [source: https://www.in.gov/sos/business/Apostilleauthentication/; checked 2026-12-23]
 - At both the county and state level in Iowa, a non-refundable fee of $20.00 is required for each birth record search, which includes one certified copy if the record is found. [source: https://hhs.iowa.gov/family-community/vital-records; checked 2026-12-23]
@@ -5319,7 +5327,7 @@ Official sources cited: https://www.alabamapublichealth.gov/vitalrecords/birth-c
 ## US apostille fees by state: official fees and offices compared
 
 URL: https://paperabroad.com/guides/us-apostille-fees-by-state/
-Last fact check: 2026-12-23
+Last fact check: 2026-12-30
 Summary: Compare official state apostille fees and birth certificate fees side by side, with the federal State Department apostille, each office and source dated.
 
 Short answer: A US apostille is issued by a government office, and each office sets its own per-document fee. For documents issued by a state, the fee goes to that state's apostille office. For federal documents, such as an FBI check, it goes to the U.S. Department of State. The table below lines up the official fees we have read directly from government pages for all fifty states and DC and for the federal route. Every figure is tagged with its source and the date we read it.
@@ -5337,7 +5345,7 @@ Key facts:
 - Georgia birth certificate: $25.00 for the first copy. [source: https://dph.georgia.gov/ways-request-vital-record/fees; checked 2026-12-07]
 - New York apostille: $10 per document. [source: https://dos.ny.gov/apostille-certificate-authentication; checked 2026-12-07]
 - New York birth certificate: $30 per copy for mail orders (Department of Health). [source: https://www.health.ny.gov/vital_records/birth.htm; checked 2026-12-07]
-- Illinois apostille: $2 for each Apostille or Certificate. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
+- Illinois apostille: $2 for each Apostille or Certificate. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-30]
 - Illinois birth certificate: $10 for the lower-fee IDPH certified copy ($15 for the other version). [source: https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html; checked 2026-12-07]
 - Pennsylvania apostille: $15 per document (not per page). [source: https://www.pa.gov/services/dos/get-document-certifications---apostilles; checked 2026-12-07]
 - Pennsylvania birth certificate: $20 each; online orders add a $10 service fee. [source: https://www.pa.gov/agencies/health/programs/vital-records/birth-certificates; checked 2026-12-07]
@@ -6142,7 +6150,7 @@ Official sources cited: https://health.wyo.gov/admin/vitalstatistics/genealogy-i
 ## Apostille Cost Calculator: Official State Fees and Processing Times
 
 URL: https://paperabroad.com/calculator/
-Last fact check: 2026-12-28
+Last fact check: 2026-12-30
 Summary: How much does an apostille cost? Pick a state and document to see official apostille and certificate fees line by line, the total and processing times.
 
 Key facts:
@@ -6176,8 +6184,8 @@ Key facts:
 - $2.75 processing fee plus $15 per certificate [source: https://www.nyc.gov/site/doh/services/birth-death-records-fees.page; checked 2026-12-07]
 - IDPH's ordering page lists $10 for a certified copy with the listed items (name, date of birth, sex, place of birth, parents' details, file date, date issued and State File number), $15 for a certified copy with information collected at the time of birth, and $2 for each additional copy requested at the same time. [source: https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records/obtain-birth-certificate.html; checked 2026-12-07]
 - IDPH says the processing time for mailed vital records requests is approximately 12 weeks from the time your paperwork is received, and you will not receive an update during the processing time. [source: https://dph.illinois.gov/topics-services/birth-death-other-records/birth-records.html; checked 2026-12-07]
-- The fee is $2 for each Apostille or Certificate, paid by one check or money order payable to the Illinois Secretary of State for the total amount. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
-- Processing time for mail requests: 7 to 14 business days. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-07] [note: read via a search-result excerpt of the official page; ilsos.gov does not answer our automated requests. Confirm on the page before you mail]
+- The fee is $2 for each Apostille or Certificate, and each document requires its own separate Apostille or Certificate; send one check or money order payable to the Illinois Secretary of State for the total amount. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-30]
+- Processing time for mail requests: 7 to 14 business days. [source: https://www.ilsos.gov/departments/index/apostilles.html; checked 2026-12-30]
 - The cost for a birth certificate is $20 each regardless of the quantity ordered; if ordering online, a $10 service fee also applies. Fees are non-refundable. [source: https://www.pa.gov/agencies/health/programs/vital-records/birth-certificates; checked 2026-12-07]
 - Birth certificate applications take approximately 2 weeks, both online orders through mycertificates.health.pa.gov and paper applications mailed to the Division of Vital Records. [source: https://www.pa.gov/agencies/health/programs/vital-records/processing-times; checked 2026-12-07]
 - The fee is $15 per document (not per page), by personal check, money order or cashier's check payable to "Commonwealth of Pennsylvania"; checks from a foreign bank must be in U.S. dollars with a routing number, and cash cannot be accepted by mail. [source: https://www.pa.gov/services/dos/get-document-certifications---apostilles; checked 2026-12-07]
@@ -6417,7 +6425,7 @@ We build these checklists strictly from what our existing country guides state. 
 ## Apostille request cover letter templates
 
 URL: https://paperabroad.com/templates/
-Last fact check: 2026-12-23
+Last fact check: 2026-12-30
 Summary: Free apostille request cover letter template for every US state and DC, with verified Secretary of State office names, official fees, copy, and print.
 
 # Apostille request cover letter templates
