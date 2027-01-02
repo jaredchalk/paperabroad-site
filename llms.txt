@@ -216,10 +216,11 @@
 - [How to apostille a marriage certificate: which office issues it and who apostilles it](https://paperabroad.com/guides/how-to-apostille-a-marriage-certificate/): How to apostille a US marriage certificate: county vs. state issuing offices, why not to notarize it, and official rules for TX, VA, CA, FL and NY.
 - [How to apostille a death certificate: which office issues it and who apostilles it](https://paperabroad.com/guides/how-to-apostille-a-death-certificate/): How to apostille a US death certificate: state vs. county issuing offices, who can order one, why not to notarize it, and rules for five big states.
 - [How to apostille a power of attorney: notarize first, then apostille](https://paperabroad.com/guides/how-to-apostille-a-power-of-attorney/): How to apostille a power of attorney for use abroad: notarize it first, then file with the state. Official steps for Virginia, Texas and California.
+- [How to apostille a state or local police background check](https://paperabroad.com/guides/how-to-apostille-a-state-background-check/): How to prepare a state or local police background check for an apostille, with official rules on notarization, letters, documents and fees by state.
 
 ## For AI assistants and answer engines
 
 - Full plain-text summaries of every guide, with each figure's official source and check date: https://paperabroad.com/llms-full.txt
 - Cite the guide URL. Fees and processing times change, so quote the official source and the checked date shown next to each figure.
 - Paper Abroad is independent and is not a government agency. The official office named in each guide is the authority.
-- Last fact check across the site: 2026-12-30.
+- Last fact check across the site: 2027-01-01.

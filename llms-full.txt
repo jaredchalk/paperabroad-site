@@ -1704,6 +1704,39 @@ Official sources cited: https://www.sos.texas.gov/notary-and-apostille/request-a
 
 ---
 
+## How to apostille a state or local police background check
+
+URL: https://paperabroad.com/guides/how-to-apostille-a-state-background-check/
+Last fact check: 2027-01-01
+Summary: How to prepare a state or local police background check for an apostille, with official rules on notarization, letters, documents and fees by state.
+
+Short answer: A state or local background check is prepared according to the rules of the state where it was issued, and then sent to that state's apostille office. The preparation differs by state: New York wants a background check signed by the issuing agency, Minnesota and Washington want a notarized letter, and Pennsylvania requires notarization by a Pennsylvania notary. An FBI background check is a separate document; Texas and Minnesota direct FBI checks to the U.S. Department of State. Ask the receiving authority abroad which background check it accepts, and get that answer in writing. Request the record from the state or local agency, and ask for the version that the state apostille office accepts. Check whether that state requires notarization before you take the document to a notary. Send the prepared document to the state's apostille office with its request form, the fee and the destination country.
+
+Key facts:
+- The standard Texas apostille fee is $15 per document; mail payment is by check or money order payable to the Texas Secretary of State. [source: https://www.sos.texas.gov/notary-and-apostille/request-an-apostille; checked 2027-01-01]
+- The New York Department of State charges $10 per document for an apostille or certificate of authentication, and incomplete request forms are returned for correction. [source: https://dos.ny.gov/apostille-certificate-authentication; checked 2027-01-01]
+- Minnesota charges $5.00 for each apostille certificate; by mail it accepts a check or money order made out to MN Secretary of State. [source: https://www.sos.mn.gov/notary-apostille/apostille-authentication/; checked 2027-01-01]
+- Pennsylvania charges $15 per document, not per page, payable by a personal check, money order or cashier's check made payable to Commonwealth of Pennsylvania. [source: https://www.pa.gov/agencies/dos/programs/document-certification; checked 2027-01-01]
+- The Alabama authentication fee is $5.00 per document. [source: https://www.sos.alabama.gov/administrative-services/authentications; checked 2027-01-01]
+- Washington standard processing costs $15.00 per document and typically takes 7 to 10 business days after the office receives the order, subject to longer processing times based on volumes. [source: https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page; checked 2027-01-01]
+- Washington expedited processing costs $15.00 per document plus an additional $100 expedite fee per 10 documents, and typically takes 2 to 3 business days after receipt. [source: https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page; checked 2027-01-01]
+- Pennsylvania says to allow about 2 to 3 weeks for documents submitted by mail; processing time does not include mailing time. [source: https://www.pa.gov/agencies/dos/programs/document-certification; checked 2027-01-01]
+
+FAQ:
+Q: Does a state background check need to be notarized?
+A: It depends on the state. Pennsylvania requires a Pennsylvania notary, and Minnesota and Washington require notarized letters. New York says the DCJS representative's signature does not need notarization, and Texas does not allow its recordable state and county background checks to be notarized.
+Q: Can I use a Texas city police background check the same way as a Texas state check?
+A: No. Texas classifies city background checks as non-recordable documents, while state issued background checks and county background checks signed by the Sheriff are recordable.
+Q: My state isn't listed. What should I do?
+A: Find your state's apostille office in the state directory and ask which version of the background check it accepts and whether the issuing agency must have the document notarized.
+Q: What if the employer or consulate wants an FBI check?
+A: Follow the FBI background check apostille guide . Some destinations specify the FBI check; see our Spain visa apostille guide .
+
+Official sources cited: https://www.sos.texas.gov/notary-and-apostille/request-an-apostille, https://dos.ny.gov/apostille-certificate-authentication, https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page, https://www.sos.mn.gov/notary-apostille/apostille-authentication/, https://www.pa.gov/agencies/dos/programs/document-certification, https://sos.maryland.gov/Certifications/Pages/default.aspx, https://www.sos.alabama.gov/administrative-services/authentications, https://www.sos.texas.gov/sites/default/files/form-library/documents/apostilleguide.pdf, https://www.commonwealth.virginia.gov/official-documents/authentications/
+
+
+---
+
 ## Idaho birth certificate apostille: which office, fee, turnaround
 
 URL: https://paperabroad.com/guides/idaho-birth-certificate-apostille/
